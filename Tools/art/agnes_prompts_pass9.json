@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "provider": "Agnes",
+  "model": "agnes-image-2.5-flash",
+  "base_url": "https://api.agnes-ai.cn",
+  "archive_root": "ArtSource/AgnesPass9",
+  "items": [
+    {
+      "id": "texture_bridge_deck_grip",
+      "display_name": "双桥防滑甲板",
+      "kind": "texture",
+      "raw_output": "texture_bridge_deck_grip_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/BridgeDeckGrip.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "第 16 关双桥桥面铺装与隔离墩，补出防滑凸条、分段接缝和桥面排水槽。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral dark-grey bridge deck anti-slip steel plating, long rectangular modular deck plates, crisp raised traction ribs, recessed expansion seams, narrow drainage slots, small flush bolts, restrained traffic wear and fine dust near joints, matte coated steel with soft worn highlights, even diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable structure at long distance, no strong directional light, no cast shadows, no perspective, no borders, no people, no machinery, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machinery, no colored lights, no collage."
+    },
+    {
+      "id": "texture_foundry_basin_tile",
+      "display_name": "熔铸熔池耐热砖板",
+      "kind": "texture",
+      "raw_output": "texture_foundry_basin_tile_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/FoundryBasinTile.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "第 17 关中央熔池和斜向掩体，补出耐热铸铁板、热胀缝和局部熏黑。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral charcoal-grey heat-resistant foundry basin cast-iron tiles, heavy square refractory plates, deep expansion seams, recessed vent slots, small flush bolts, subtle soot staining and restrained scorch marks near joints, matte rough heat-resistant coating with soft worn highlights, even diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable structure, no glowing metal, no strong directional light, no cast shadows, no perspective, no borders, no people, no machinery, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machinery, no glowing metal, no colored lights, no collage."
+    },
+    {
+      "id": "texture_trench_grate_deck",
+      "display_name": "检修沟格栅走道",
+      "kind": "texture",
+      "raw_output": "texture_trench_grate_deck_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/TrenchGrateDeck.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "第 18 关横向检修沟主槽、侧廊和槽内掩体，补出承重格栅、盖板和排水暗槽。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral blue-grey industrial service walkway grating, heavy rectangular load-bearing grates, shallow recessed drainage channels, bolted access covers, narrow ventilation slots, small flush fasteners, restrained damp staining near seams, matte coated steel and composite finish with soft worn highlights, even diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable geometry, no strong directional light, no cast shadows, no perspective, no borders, no people, no machinery, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machinery, no colored lights, no collage."
+    },
+    {
+      "id": "texture_aegis_ring_inlay",
+      "display_name": "护盾环复合铺装",
+      "kind": "texture",
+      "raw_output": "texture_aegis_ring_inlay_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/AegisRingInlay.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "第 19 关环形铺装和弧形掩体，补出浅色复合甲板、分段压条和检修盖。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral light-grey composite armor deck inlay, large modular beveled composite plates, crisp recessed panel seams, narrow raised frame strips, small flush bolts, shallow service channels, restrained edge wear and fine dust, matte ceramic-composite coating with soft satin highlights, even diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable geometry, no strong directional light, no cast shadows, no perspective, no borders, no people, no machinery, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machinery, no colored lights, no collage."
+    },
+    {
+      "id": "texture_eclipse_obsidian_tile",
+      "display_name": "星蚀黑曜甲板",
+      "kind": "texture",
+      "raw_output": "texture_eclipse_obsidian_tile_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/EclipseObsidianTile.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "第 20 关星蚀中轴铺装、门墙和侧翼，补出深色石墨甲板、斜切拼缝和暗色金属压条。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral dark-graphite eclipse armor deck tiles, angular modular basalt-grey metal plates, sharp recessed diagonal seams, layered beveled edge strips, small flush fasteners, narrow maintenance channels, restrained scuffing and fine dust near joints, matte dark industrial coating with soft worn highlights, even diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable geometry, no strong directional light, no cast shadows, no perspective, no borders, no people, no machinery, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machinery, no colored lights, no collage."
+    }
+  ]
+}

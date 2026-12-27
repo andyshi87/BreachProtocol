@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "provider": "Agnes",
+  "model": "agnes-image-2.5-flash",
+  "base_url": "https://api.agnes-ai.cn",
+  "archive_root": "ArtSource/AgnesPass10Scenes",
+  "items": [
+    {
+      "id": "scene_stage16_split_bridge",
+      "display_name": "第 16 关：双桥分流",
+      "kind": "scene",
+      "raw_output": "scene_stage16_split_bridge_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Scenes/Stage16SplitBridge.png",
+      "ratio": "16:9",
+      "size": "2K",
+      "purpose": "第 16 关战役终端背景，同时作为双桥多层路线的视觉参考。",
+      "prompt": "Original semi-realistic sci-fi industrial shooter environment, eye-level first-person game scene looking north inside a high-ceiling training hall, two separated elevated steel bridges running north-south on the left and right, each bridge clearly connected to a long ribbed access ramp rising from the foreground, heavy modular safety railings with thin cold-blue and amber light strips, structural steel piers and cross bracing under the bridges, central lower combat lane with waist-high armored barricades, tall ribbed bulkhead walls, overhead trusses and practical lamp rigs, cold steel-blue fill light against restrained burnt-orange accents, thin atmospheric haze, matte painted metal and worn composite deck plates, strong depth and readable layered architecture, cinematic PC game environment concept art, realistic material response with stylized hard-surface forms. View from the south entry area, lower corners calm and dark for menu overlays. No people, no characters, no weapons, no readable text, no letters, no numbers, no signage, no logo, no watermark, no UI, no HUD, no border, no collage, no vehicles.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no HUD, no border, no collage, no people, no characters, no weapons, no vehicles."
+    },
+    {
+      "id": "scene_stage17_corner_foundry",
+      "display_name": "第 17 关：四角熔铸",
+      "kind": "scene",
+      "raw_output": "scene_stage17_corner_foundry_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Scenes/Stage17CornerFoundry.png",
+      "ratio": "16:9",
+      "size": "2K",
+      "purpose": "第 17 关战役终端背景，突出四角熔炉和北侧高位天桥。",
+      "prompt": "Original semi-realistic sci-fi industrial shooter environment, eye-level first-person game scene looking north inside a massive enclosed foundry arena, four corner furnace towers with dark armored shells and recessed molten-orange grilles, a sunken heat-resistant central basin made from heavy segmented cast plates, angular low cover blocks arranged around the basin, a long elevated north service gantry spanning the room with access ramps at both ends and industrial safety railings, vertical steel ribs and overhead pipe trays above clear sightlines, cold blue-grey ambient fill and controlled warm orange practical light, thin haze and soft heat glow, matte scorched metal, worn ceramic panels and realistic roughness, strong spatial layering and readable combat lanes, cinematic PC game environment concept art. View from the south entry side, lower corners calm and dark for menu overlays. No people, no characters, no weapons, no readable text, no letters, no numbers, no signage, no logo, no watermark, no UI, no HUD, no border, no collage, no vehicles.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no HUD, no border, no collage, no people, no characters, no weapons, no vehicles."
+    },
+    {
+      "id": "scene_stage18_service_trench",
+      "display_name": "第 18 关：检修廊",
+      "kind": "scene",
+      "raw_output": "scene_stage18_service_trench_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Scenes/Stage18ServiceTrench.png",
+      "ratio": "16:9",
+      "size": "2K",
+      "purpose": "第 18 关战役终端背景，展示横向检修沟和两条跨沟高位桥。",
+      "prompt": "Original semi-realistic sci-fi industrial shooter environment, eye-level first-person game scene inside a cavernous service and maintenance hall, a broad transverse inspection trench cutting across the middle of the room, two elevated narrow steel service bridges crossing the trench on the left and right, each bridge reached by ribbed ramps at both ends, heavy load-bearing grating, layered access covers and narrow drainage channels in the lower trench, turquoise-green indicator strips and pale cyan practical lighting, steel-blue ribbed walls, exposed pipe racks, cable trays and overhead trusses above clear sightlines, modular low cover along the trench edges, thin cool mist, matte coated steel and damp composite surfaces with realistic roughness, strong vertical and horizontal layering, cinematic PC game environment concept art. View from the south entry side, lower corners calm and dark for menu overlays. No people, no characters, no weapons, no readable text, no letters, no numbers, no signage, no logo, no watermark, no UI, no HUD, no border, no collage, no vehicles.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no HUD, no border, no collage, no people, no characters, no weapons, no vehicles."
+    },
+    {
+      "id": "scene_stage19_aegis_ring",
+      "display_name": "第 19 关：环形护盾",
+      "kind": "scene",
+      "raw_output": "scene_stage19_aegis_ring_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Scenes/Stage19AegisRing.png",
+      "ratio": "16:9",
+      "size": "2K",
+      "purpose": "第 19 关战役终端背景，突出环形护盾装置和两侧高位翼桥。",
+      "prompt": "Original semi-realistic sci-fi industrial shooter environment, eye-level first-person game scene inside a high-ceiling shield test chamber, a monumental circular aegis ring structure centered in the room with layered armored segments and restrained ice-blue luminous seams, two elevated wing bridges flanking the ring on the left and right, each wing bridge reached by narrow ribbed ramps from the south and north, modular safety railings with cyan light strips, curved armored low cover pieces arranged around the ring, pale composite deck inlays with recessed service channels, tall steel bulkheads, structural ribs, overhead gantries and pipe trays above clear sightlines, cold cyan-blue key light with a small amount of warm amber counter-light, thin atmospheric haze, satin ceramic-composite and brushed metal with realistic roughness, strong silhouette separation and layered depth, cinematic PC game environment concept art. View from the south entry side, lower corners calm and dark for menu overlays. No people, no characters, no weapons, no readable text, no letters, no numbers, no signage, no logo, no watermark, no UI, no HUD, no border, no collage, no vehicles.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no HUD, no border, no collage, no people, no characters, no weapons, no vehicles."
+    },
+    {
+      "id": "scene_stage20_eclipse_gate",
+      "display_name": "第 20 关：星蚀门廊",
+      "kind": "scene",
+      "raw_output": "scene_stage20_eclipse_gate_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Scenes/Stage20EclipseGate.png",
+      "ratio": "16:9",
+      "size": "2K",
+      "purpose": "第 20 关战役终端背景，展示星蚀门廊、中央坡道和高位星蚀桥。",
+      "prompt": "Original semi-realistic sci-fi industrial shooter environment, eye-level first-person game scene inside a monumental eclipse gate hall, a wide elevated armored bridge spanning the room at the upper level, a central ribbed access ramp rising toward the bridge through a heavy industrial support portal frame, layered dark graphite deck plates with angular seams, tall twin gate towers and a segmented ring structure framing the far end, restrained violet and ultraviolet luminous seams with cold blue rim light, low angular cover walls and side lanes below the bridge, deep ribbed walls, overhead trusses and controlled volumetric haze, matte dark metal, composite armor and worn painted steel with realistic roughness, clear foreground ramp, middle combat lane and upper route layers, strong cinematic depth, PC game environment concept art. View from the south entry side, lower corners calm and dark for menu overlays. No people, no characters, no weapons, no readable text, no letters, no numbers, no signage, no logo, no watermark, no UI, no HUD, no border, no collage, no vehicles.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no HUD, no border, no collage, no people, no characters, no weapons, no vehicles."
+    }
+  ]
+}

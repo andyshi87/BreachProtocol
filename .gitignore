@@ -1,0 +1,37 @@
+# Unity 生成目录
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# IDE 与本机工程文件
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.tmp
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+
+# 本机备份、测试产物和构建分发
+/Builds/
+/Dist/
+/Backups/
+/TestResults/
+
+# Unity 测试临时场景
+/Assets/InitTestScene*
+
+# Python 缓存
+__pycache__/
+*.pyc

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "provider": "Agnes",
+  "model": "agnes-image-2.5-flash",
+  "base_url": "https://api.agnes-ai.cn",
+  "archive_root": "ArtSource/AgnesPass6",
+  "items": [
+    {
+      "id": "texture_roof_panel",
+      "display_name": "屋面钢板",
+      "kind": "texture",
+      "raw_output": "texture_roof_panel_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/RoofPanel.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "两侧屋面板和高位屋面收边，补充远景屋面的钢板接缝、肋条与铆钉层次。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral cool-grey industrial roof cladding, long interlocking standing-seam steel sheets, narrow raised ribs, staggered panel joints, compact flush rivets, shallow drainage channels, restrained dust near seams and subtle paint wear at corners, matte powder-coated metal with low-contrast worn highlights, even soft diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable micro-detail from both close and long distance, no strong directional light, no cast shadows, no perspective, no borders, no people, no machinery, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machinery, no colored lights, no collage."
+    },
+    {
+      "id": "texture_pipe_jacket",
+      "display_name": "管线保温外壳",
+      "kind": "texture",
+      "raw_output": "texture_pipe_jacket_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/PipeJacket.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "高位主管、风管和垂直落管的表面，打破圆柱表面只有单一金属色的问题。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral grey insulated industrial pipe cladding, brushed aluminium jacket panels, repeated narrow clamp bands, shallow longitudinal seams, staggered rivets, small stamped inspection plates, light friction marks and restrained grime around joints, matte satin metal with soft worn highlights, even diffuse studio illumination, uniform mid-grey albedo for game-engine tinting, crisp micro-detail readable on cylindrical surfaces, no strong directional light, no cast shadows, no perspective, no borders, no people, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no colored lights, no collage."
+    },
+    {
+      "id": "texture_trench_cover",
+      "display_name": "检修沟盖板",
+      "kind": "texture",
+      "raw_output": "texture_trench_cover_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/TrenchCover.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "地面检修沟、设备基座和可踏金属板，补充防滑纹、边框与积水污渍。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral gunmetal-grey heavy industrial service trench covers, rectangular bolted steel plates, shallow raised diamond anti-slip tread, recessed lifting slots, compact hex bolts along panel frames, narrow drainage seams, restrained damp stains and fine scuffing around high-contact edges, painted steel with soft worn highlights, even diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable micro-detail, no strong directional light, no cast shadows, no perspective, no borders, no people, no machinery, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machinery, no colored lights, no collage."
+    },
+    {
+      "id": "texture_wall_louver",
+      "display_name": "墙面通风百叶",
+      "kind": "texture",
+      "raw_output": "texture_wall_louver_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/WallLouver.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "通风涡轮周边、高位墙面检修区和设备柜侧面，作为可重复的工业通风面板。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral steel-grey industrial wall ventilation louvers, wide repeated horizontal louver slats, recessed dark air gaps, thick mounting frame strips, small flush corner bolts, shallow stamped reinforcement ribs, matte factory paint with light dust and restrained edge wear, even soft diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable micro-detail at distance, no strong directional light, no cast shadows, no perspective, no borders, no people, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no colored lights, no collage."
+    },
+    {
+      "id": "texture_support_pier",
+      "display_name": "承重墩混凝土",
+      "kind": "texture",
+      "raw_output": "texture_support_pier_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/SupportPier.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "柱脚、墙基和设备基座，给金属工业场地增加混凝土与钢构件的材质对比。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral grey reinforced concrete support pier, modular cast formwork panels, narrow recessed pour seams, small circular tie holes, chamfered steel corner guards at panel joints, flush anchor bolts, subtle aggregate grain, light dust near seams and restrained chipped corners, matte mineral finish, even soft diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable micro-detail, no strong directional light, no cast shadows, no perspective, no borders, no people, no machinery, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machinery, no colored lights, no collage."
+    }
+  ]
+}

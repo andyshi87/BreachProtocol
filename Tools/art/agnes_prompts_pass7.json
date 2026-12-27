@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "provider": "Agnes",
+  "model": "agnes-image-2.5-flash",
+  "base_url": "https://api.agnes-ai.cn",
+  "archive_root": "ArtSource/AgnesPass7",
+  "items": [
+    {
+      "id": "texture_floor_slab",
+      "display_name": "主场地地板板块",
+      "kind": "texture",
+      "raw_output": "texture_floor_slab_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/FloorSlab.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "替换主场地基础地面，补出大尺度板块接缝、排水嵌条和磨损，让地面有更清楚的尺寸感。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral dark-grey industrial arena floor slabs, large rectangular heavy-duty floor plates, wide recessed expansion seams, narrow steel drainage inserts, shallow corner bolts, subtle fork-truck scuffing and restrained dust near seams, matte coated concrete and steel hybrid surface with soft worn highlights, even diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable detail without visual noise, no strong directional light, no cast shadows, no perspective, no borders, no people, no machinery, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machinery, no colored lights, no collage."
+    },
+    {
+      "id": "texture_cover_armor",
+      "display_name": "掩体装甲货箱",
+      "kind": "texture",
+      "raw_output": "texture_cover_armor_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/CoverArmor.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "近距离掩体和货箱外壳，补出加强筋、检修盖、铆钉和可读的受力结构。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral slate-grey armored industrial cover crates, modular painted steel shell panels, shallow reinforcing ribs, recessed service hatches, rows of flush rivets, compact lifting handles, restrained corner wear and faint grime near joints, matte powder-coated finish with soft worn highlights, even diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable micro-detail, no strong directional light, no cast shadows, no perspective, no borders, no people, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no colored lights, no collage."
+    },
+    {
+      "id": "texture_platform_deck",
+      "display_name": "中央平台甲板",
+      "kind": "texture",
+      "raw_output": "texture_platform_deck_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/PlatformDeck.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "中央平台顶面和侧面，补出大块可踏甲板、边框梁、检修盖和防滑细节。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral gunmetal-grey central platform deck, large modular heavy steel deck plates, bold shallow anti-slip tread, thick perimeter frame strips, recessed access covers, compact corner bolts, narrow drainage slots, restrained scuffing along plate edges, satin industrial coating with soft worn highlights, even diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable structure at both close and long distance, no strong directional light, no cast shadows, no perspective, no borders, no people, no machinery, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machinery, no colored lights, no collage."
+    },
+    {
+      "id": "texture_column_cladding",
+      "display_name": "承重柱包覆板",
+      "kind": "texture",
+      "raw_output": "texture_column_cladding_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/ColumnCladding.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "墙肋、屋架立柱和设备支柱，补出竖向拼板、螺栓压条、检修口与线槽。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral grey structural column cladding, tall modular steel casing panels, vertical recessed seams, narrow bolted cover strips, small flush inspection doors, shallow cable channels, restrained scuffing near lower edges, matte industrial coating with subtle worn highlights, even diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable micro-detail, no strong directional light, no cast shadows, no perspective, no borders, no people, no machinery, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machinery, no colored lights, no collage."
+    },
+    {
+      "id": "texture_lower_wall",
+      "display_name": "高墙下半部护板",
+      "kind": "texture",
+      "raw_output": "texture_lower_wall_raw.png",
+      "resource_path": "Assets/Resources/Art/Spare/Textures/LowerWallPanel.png",
+      "ratio": "1:1",
+      "size": "1K",
+      "tileable": true,
+      "purpose": "场地四周下半部墙体，连接地面与高位墙面，补出横向护板、检修盖和管线槽。",
+      "prompt": "Top-down orthographic seamless tileable game material texture of neutral cool-grey industrial lower wall cladding, wide horizontal armored wall panels, recessed modular maintenance hatches, thick bolted frame strips, shallow cable conduit channels, small flush vents, restrained dust and edge wear, matte factory paint with soft worn highlights, even diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable detail at close and long distance, no strong directional light, no cast shadows, no perspective, no borders, no people, no machinery, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.",
+      "negative_prompt": "No readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machinery, no colored lights, no collage."
+    }
+  ]
+}
