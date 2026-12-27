@@ -1,0 +1,24 @@
+{
+  "id": "operator_vanguard",
+  "generated_at": "2026-12-21T14:53:01.673904+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "2K",
+  "ratio": "3:4",
+  "prompt_used": "Original stylized semi-realistic low-poly hero shooter playable operator key art, fictional point-defense vanguard in compact heavy armor, broad rounded chest shell and faceted shoulder plates, thick forearm guards, dark undersuit joints, short deployable riot shield attached to one forearm, compact automatic carbine held low in the other hand, closed helmet with a narrow warm-amber visor, stable three-quarter full-body hero stance. Dark enclosed industrial transit hall background, cold steel-blue fog, restrained amber practical lights, clean silhouette separation, cinematic rim light, faceted hard-surface sci-fi design, matching a PC hero-shooter character-select roster. No text, no letters, no numbers, no logo, no watermark, no UI, no border, no extra limbs, no duplicate character, no collage.\n\nNo readable text, no letters, no numbers, no watermark, no logo, no UI, no border, no collage, no extra limbs, no duplicate character.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_FOzhI5yzNNk98OoVgn9tqWrUcvgfdXpq/output_8ffdf3bf1c7648508824e8b015de5eaf.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass5/raw/operator_vanguard_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_FOzhI5yzNNk98OoVgn9tqWrUcvgfdXpq/output_8ffdf3bf1c7648508824e8b015de5eaf.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797864782,
+    "task_id": "task_FOzhI5yzNNk98OoVgn9tqWrUcvgfdXpq"
+  }
+}

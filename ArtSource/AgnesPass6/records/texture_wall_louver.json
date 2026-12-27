@@ -1,0 +1,24 @@
+{
+  "id": "texture_wall_louver",
+  "generated_at": "2026-12-23T07:01:40.323497+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "1K",
+  "ratio": "1:1",
+  "prompt_used": "Top-down orthographic seamless tileable game material texture of neutral steel-grey industrial wall ventilation louvers, wide repeated horizontal louver slats, recessed dark air gaps, thick mounting frame strips, small flush corner bolts, shallow stamped reinforcement ribs, matte factory paint with light dust and restrained edge wear, even soft diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable micro-detail at distance, no strong directional light, no cast shadows, no perspective, no borders, no people, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.\n\nNo readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no colored lights, no collage.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_Gl64XJuBOmnkRU0S1ukMqTKsMUliQU9k/output_a194dc23d4f34765b998d06986305260.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass6/raw/texture_wall_louver_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_Gl64XJuBOmnkRU0S1ukMqTKsMUliQU9k/output_a194dc23d4f34765b998d06986305260.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1798009301,
+    "task_id": "task_Gl64XJuBOmnkRU0S1ukMqTKsMUliQU9k"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "scene_cryo_pump_station",
+  "generated_at": "2026-12-21T14:56:03.160700+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "2K",
+  "ratio": "16:9",
+  "prompt_used": "Original stylized semi-realistic low-poly industrial arena environment key art for a first-person hero shooter, enclosed cooling pump station, broad central inspection platform surrounded by low composite bulkheads, massive rounded turbine pump housings against the side walls, stacked horizontal coolant pipes with flange rings, overhead service braces and lamp rigs above clear sightlines, pale teal mist near the deck, cold cyan-green fill light and sparse burnt-orange beacon accents, matte painted metal, faceted hard-surface sci-fi design, strong depth, cinematic PC game environment concept art. Wide eye-level view from the entry side toward the main pump wall, lower corners kept dark and calm for UI overlays. No people, no readable text, no letters, no numbers, no signage, no logo, no watermark, no UI, no HUD, no border, no collage, no vehicles.\n\nNo readable text, no letters, no numbers, no watermark, no logo, no UI, no border, no collage, no people, no vehicles.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_V8fNfrD6G4N1gDmF6tqrgowFM3Sq1d3d/output_13313f84726843338417f2c1608b4661.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass5/raw/scene_cryo_pump_station_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_V8fNfrD6G4N1gDmF6tqrgowFM3Sq1d3d/output_13313f84726843338417f2c1608b4661.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797864964,
+    "task_id": "task_V8fNfrD6G4N1gDmF6tqrgowFM3Sq1d3d"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "boss_storm_marshal",
+  "generated_at": "2026-12-21T14:52:39.128188+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "2K",
+  "ratio": "3:4",
+  "prompt_used": "Original stylized semi-realistic low-poly hero shooter boss character key art, fictional agile armored marshal, slim athletic proportions, layered deep navy and slate armor, rounded faceted shoulder guards, high close helmet with narrow cyan visor, compact reactor backpack with twin coil fins, twin short rail carbines held low in a balanced ready stance, three-quarter full-body view from slightly below chest height. Dark enclosed industrial substation background with cold blue fog, restrained cyan electrical rim light and small warm orange service lamps, clean silhouette, faceted hard-surface sci-fi design, consistent with a PC hero-shooter roster. No text, no letters, no numbers, no logo, no watermark, no UI, no border, no extra limbs, no duplicate character, no collage.\n\nNo readable text, no letters, no numbers, no watermark, no logo, no UI, no border, no collage, no extra limbs, no duplicate character.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_EYnkvn8dfIwBbANMZDnBHWShvbv3a7SB/output_2e2b19e4fa58432e8b2b1495b026c547.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass5/raw/boss_storm_marshal_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_EYnkvn8dfIwBbANMZDnBHWShvbv3a7SB/output_2e2b19e4fa58432e8b2b1495b026c547.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797864760,
+    "task_id": "task_EYnkvn8dfIwBbANMZDnBHWShvbv3a7SB"
+  }
+}

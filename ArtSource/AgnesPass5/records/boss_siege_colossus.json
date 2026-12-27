@@ -1,0 +1,24 @@
+{
+  "id": "boss_siege_colossus",
+  "generated_at": "2026-12-21T14:52:27.946642+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "2K",
+  "ratio": "3:4",
+  "prompt_used": "Original stylized semi-realistic low-poly hero shooter boss character key art, colossal fictional siege commander in heavy layered armor, broad rounded shoulder shells, massive chest shield plate, thick tapered limbs, twin compact shoulder recoil cylinders, small amber visor beneath a wide armored cowl, one heavy breaching ram-cannon braced across the body, heavy planted stance, three-quarter full-body view from slightly below chest height. Dark enclosed steel foundry background with cold blue industrial haze and restrained burnt-orange light, cinematic rim light, clear readable silhouette, faceted hard-surface sci-fi design, consistent with a PC hero-shooter character-select roster. No text, no letters, no numbers, no logo, no watermark, no UI, no border, no extra limbs, no duplicate character, no collage.\n\nNo readable text, no letters, no numbers, no watermark, no logo, no UI, no border, no collage, no extra limbs, no duplicate character.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_pmSOrILzCKHN994PT8YtkvzCnBGZXzlp/output_0bf005c31dea4f44b45b6e8d8760a7a4.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass5/raw/boss_siege_colossus_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_pmSOrILzCKHN994PT8YtkvzCnBGZXzlp/output_0bf005c31dea4f44b45b6e8d8760a7a4.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797864748,
+    "task_id": "task_pmSOrILzCKHN994PT8YtkvzCnBGZXzlp"
+  }
+}

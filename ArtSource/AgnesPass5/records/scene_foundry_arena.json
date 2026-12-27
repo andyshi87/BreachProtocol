@@ -1,0 +1,24 @@
+{
+  "id": "scene_foundry_arena",
+  "generated_at": "2026-12-21T14:53:12.517857+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "2K",
+  "ratio": "16:9",
+  "prompt_used": "Original stylized semi-realistic low-poly industrial arena environment key art for a first-person hero shooter, enclosed high-ceiling foundry combat hall, sunken central octagonal platform, steel-blue bulkhead ribs with rounded shell junctions, overhead baffle beams and pipe trays above clear sightlines, recessed molten-orange forge channels behind strong railings, modular waist-high cover blocks and cargo crates, cold cyan fill light with restrained amber glow, thin atmospheric haze, matte painted metal, faceted hard-surface sci-fi design, strong depth, cinematic PC game environment concept art. Wide view from the south observation side looking north, lower corners kept dark and calm for UI overlays. No people, no readable text, no letters, no numbers, no signage, no logo, no watermark, no UI, no HUD, no border, no collage, no vehicles.\n\nNo readable text, no letters, no numbers, no watermark, no logo, no UI, no border, no collage, no people, no vehicles.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_3xw0fQ63fhxt3GSxyGn8H9dGkchS8qKX/output_1b9572b3380443b9a6718d4f5eee5a00.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass5/raw/scene_foundry_arena_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_3xw0fQ63fhxt3GSxyGn8H9dGkchS8qKX/output_1b9572b3380443b9a6718d4f5eee5a00.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797864793,
+    "task_id": "task_3xw0fQ63fhxt3GSxyGn8H9dGkchS8qKX"
+  }
+}

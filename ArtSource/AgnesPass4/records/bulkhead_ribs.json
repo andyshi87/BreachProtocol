@@ -1,0 +1,24 @@
+{
+  "id": "bulkhead_ribs",
+  "generated_at": "2026-12-21T14:48:29.509578+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "1K",
+  "ratio": "1:1",
+  "prompt_used": "Top-down orthographic seamless tileable game texture of neutral cool-grey reinforced industrial bulkhead plating, tall vertical structural ribs, recessed rectangular panels, clean weld seams, rows of flush rivets, shallow cable channels and small inspection hatches, matte painted steel with restrained wear, even diffuse studio illumination, uniform mid-grey values suitable for engine tinting, crisp micro-detail, no strong directional lighting, no cast shadows, no perspective, no borders, no people, no machines, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.\n\nNo readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machines, no collage.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_Wosjrmw7uahV4C6ptD0nF3XXVd3xSjdj/output_62e80c869a334b9bbc374849e560214b.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass4/raw/bulkhead_ribs_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_Wosjrmw7uahV4C6ptD0nF3XXVd3xSjdj/output_62e80c869a334b9bbc374849e560214b.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797864510,
+    "task_id": "task_Wosjrmw7uahV4C6ptD0nF3XXVd3xSjdj"
+  }
+}

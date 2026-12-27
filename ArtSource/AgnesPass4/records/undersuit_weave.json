@@ -1,0 +1,24 @@
+{
+  "id": "undersuit_weave",
+  "generated_at": "2026-12-21T14:48:47.827598+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "1K",
+  "ratio": "1:1",
+  "prompt_used": "Top-down orthographic seamless tileable game texture of dark technical undersuit fabric, dense compression-weave polymer yarn, fine ribbed stretch panels, small diamond ripstop reinforcement grid, narrow bonded seams and understated padding channels, matte charcoal grey with restrained handling wear, even diffuse studio illumination, consistent mid-dark neutral values for game-engine tinting, crisp micro-detail, no strong directional light, no cast shadows, no perspective, no borders, no people, no armor plates, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.\n\nNo readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no armor, no collage.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_y3ScmMU8RbtcR78rLol7lchsit5t6ZsS/output_00534925f8664701ade990bbc91af5d5.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass4/raw/undersuit_weave_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_y3ScmMU8RbtcR78rLol7lchsit5t6ZsS/output_00534925f8664701ade990bbc91af5d5.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797864528,
+    "task_id": "task_y3ScmMU8RbtcR78rLol7lchsit5t6ZsS"
+  }
+}

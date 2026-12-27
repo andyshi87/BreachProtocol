@@ -1,0 +1,24 @@
+{
+  "id": "operator_engineer",
+  "generated_at": "2026-12-21T14:52:50.065938+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "2K",
+  "ratio": "3:4",
+  "prompt_used": "Original stylized semi-realistic low-poly hero shooter playable operator key art, fictional combat engineer in practical modular armor, charcoal undersuit, slate-grey ceramic chest plates, rounded shoulder guards, compact tool backpack with spare coils and twin canisters, short utility carbine held low, closed helmet with a wide cyan face shield and a small burnt-orange vertical stripe, grounded three-quarter full-body hero stance. Dark enclosed industrial maintenance bay background, cold steel-blue haze, restrained orange work light, cinematic rim light, clear readable silhouette, faceted hard-surface sci-fi design, matching a PC hero-shooter character-select roster. No text, no letters, no numbers, no logo, no watermark, no UI, no border, no extra limbs, no duplicate character, no collage.\n\nNo readable text, no letters, no numbers, no watermark, no logo, no UI, no border, no collage, no extra limbs, no duplicate character.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_KkhX1GunjatNW6PwgUNWewcx7tN8YfT8/output_1dd739642cc14ea59be4c8171bb44abf.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass5/raw/operator_engineer_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_KkhX1GunjatNW6PwgUNWewcx7tN8YfT8/output_1dd739642cc14ea59be4c8171bb44abf.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797864771,
+    "task_id": "task_KkhX1GunjatNW6PwgUNWewcx7tN8YfT8"
+  }
+}
