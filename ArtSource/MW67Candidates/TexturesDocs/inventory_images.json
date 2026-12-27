@@ -1,0 +1,6911 @@
+[
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\F_Head_Faces_Face_HS_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 6.211,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\F_Head_Faces_Face_HS_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.613,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\F_Head_Faces_Face_HS_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.714,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\F_HS_Lower_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 7.79,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\F_HS_Lower_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.976,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\F_HS_Lower_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.304,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\F_HS_Upper_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 9.058,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\F_HS_Upper_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.241,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\F_HS_Upper_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.516,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\HDRI_Hen-Mpumalanga_Veld_4k.hdr",
+  "ext": ".hdr",
+  "mb": 25.252,
+  "w": null,
+  "h": null
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\iris08_leftEye_nml.tga",
+  "ext": ".tga",
+  "mb": 0.701,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Bottom_Pants_Pants_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.73,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Bottom_Pants_Pants_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.283,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Bottom_Pants_Pants_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.34,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Bottom_REIS_New_220_MRA.png",
+  "ext": ".png",
+  "mb": 2.655,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_DT_BOSS05_Body_C.png",
+  "ext": ".png",
+  "mb": 5.938,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_DT_BOSS05_Body_MRA.png",
+  "ext": ".png",
+  "mb": 3.438,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_DT_BOSS05_Body_N.png",
+  "ext": ".png",
+  "mb": 9.206,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_DT_BOSS05_Coat_C.png",
+  "ext": ".png",
+  "mb": 2.788,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_DT_BOSS05_Coat_MRA.png",
+  "ext": ".png",
+  "mb": 3.11,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_DT_BOSS05_Coat_N.png",
+  "ext": ".png",
+  "mb": 8.729,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_DT_BOSS05_Head_C.png",
+  "ext": ".png",
+  "mb": 4.421,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_DT_BOSS05_Head_CSAR.png",
+  "ext": ".png",
+  "mb": 7.933,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_DT_BOSS05_Head_MRA.png",
+  "ext": ".png",
+  "mb": 3.691,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 9.408,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.533,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.611,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Head_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 8.439,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Head_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.684,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Head_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.256,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Head_Faces_Face_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.065,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Head_Faces_Face_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 3.119,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Head_Faces_Face_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 7.345,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Face_C.tga",
+  "ext": ".tga",
+  "mb": 8.554,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Face_CSAR.tga",
+  "ext": ".tga",
+  "mb": 15.227,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.14,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 1.451,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 5.263,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 10.601,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 10.835,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 8.193,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 11.571,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 11.01,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.png",
+  "ext": ".png",
+  "mb": 5.029,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.tga",
+  "ext": ".tga",
+  "mb": 8.62,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.611,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.567,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.009,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.tga",
+  "ext": ".tga",
+  "mb": 8.195,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.03,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_M.tga",
+  "ext": ".tga",
+  "mb": 8.666,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.932,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.tga",
+  "ext": ".tga",
+  "mb": 11.559,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 8.526,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.887,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.221,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_TV_AV_HS_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 6.856,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_TV_AV_HS_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.45,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_Upper_TV_AV_HS_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 10.604,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\scleraBright_albedo_2k.tga",
+  "ext": ".tga",
+  "mb": 0.348,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\T_EyeIrisBaseColor.tga",
+  "ext": ".tga",
+  "mb": 0.303,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga",
+  "ext": ".tga",
+  "mb": 3.994,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\F_Head_Faces_Face_HS_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 6.211,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\F_Head_Faces_Face_HS_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.613,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\F_Head_Faces_Face_HS_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.714,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\F_HS_Lower_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 7.79,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\F_HS_Lower_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.976,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\F_HS_Lower_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.304,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\F_HS_Upper_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 9.058,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\F_HS_Upper_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.241,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\F_HS_Upper_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.516,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\HDRI_Hen-Mpumalanga_Veld_4k.hdr",
+  "ext": ".hdr",
+  "mb": 25.252,
+  "w": null,
+  "h": null
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\iris08_leftEye_nml.tga",
+  "ext": ".tga",
+  "mb": 0.701,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Bottom_Pants_Pants_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.73,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Bottom_Pants_Pants_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.283,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Bottom_Pants_Pants_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.34,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Bottom_REIS_New_220_MRA.png",
+  "ext": ".png",
+  "mb": 2.655,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Body_C.png",
+  "ext": ".png",
+  "mb": 5.938,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Body_MRA.png",
+  "ext": ".png",
+  "mb": 3.438,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Body_N.png",
+  "ext": ".png",
+  "mb": 9.206,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Coat_C.png",
+  "ext": ".png",
+  "mb": 2.788,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Coat_MRA.png",
+  "ext": ".png",
+  "mb": 3.11,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Coat_N.png",
+  "ext": ".png",
+  "mb": 8.729,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_C.png",
+  "ext": ".png",
+  "mb": 4.421,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_CSAR.png",
+  "ext": ".png",
+  "mb": 7.933,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_MRA.png",
+  "ext": ".png",
+  "mb": 3.691,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 9.408,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.533,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.611,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Head_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 8.439,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Head_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.684,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Head_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.256,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Head_Faces_Face_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.065,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Head_Faces_Face_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 3.119,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Head_Faces_Face_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 7.345,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_HS_Romytheus_Face_C.tga",
+  "ext": ".tga",
+  "mb": 8.554,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_HS_Romytheus_Face_CSAR.tga",
+  "ext": ".tga",
+  "mb": 15.227,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_HS_Romytheus_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.14,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_HS_Romytheus_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 1.451,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_HS_Romytheus_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 5.263,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_HS_Romytheus_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 10.601,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_HS_Romytheus_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_HS_Romytheus_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 10.835,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_HS_Romytheus_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 8.193,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_HS_Romytheus_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 11.571,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_HS_Romytheus_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 11.01,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.png",
+  "ext": ".png",
+  "mb": 5.029,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.tga",
+  "ext": ".tga",
+  "mb": 8.62,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.611,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.567,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.009,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.tga",
+  "ext": ".tga",
+  "mb": 8.195,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.03,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_M.tga",
+  "ext": ".tga",
+  "mb": 8.666,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.932,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.tga",
+  "ext": ".tga",
+  "mb": 11.559,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 8.526,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.887,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.221,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_TV_AV_HS_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 6.856,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_TV_AV_HS_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.45,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_Upper_TV_AV_HS_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 10.604,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\scleraBright_albedo_2k.tga",
+  "ext": ".tga",
+  "mb": 0.348,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\T_EyeIrisBaseColor.tga",
+  "ext": ".tga",
+  "mb": 0.303,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga",
+  "ext": ".tga",
+  "mb": 3.994,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_Head_Faces_Face_HS_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 6.211,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_Head_Faces_Face_HS_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.613,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_Head_Faces_Face_HS_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.714,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Lower_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 7.79,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Lower_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.976,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Lower_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.304,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Upper_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 9.058,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Upper_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.241,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Upper_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.516,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\HDRI_Hen-Mpumalanga_Veld_4k.hdr",
+  "ext": ".hdr",
+  "mb": 25.252,
+  "w": null,
+  "h": null
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\iris08_leftEye_nml.tga",
+  "ext": ".tga",
+  "mb": 0.701,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Bottom_Pants_Pants_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.73,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Bottom_Pants_Pants_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.283,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Bottom_Pants_Pants_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.34,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Bottom_REIS_New_220_MRA.png",
+  "ext": ".png",
+  "mb": 2.655,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_DT_BOSS05_Body_C.png",
+  "ext": ".png",
+  "mb": 5.938,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_DT_BOSS05_Body_MRA.png",
+  "ext": ".png",
+  "mb": 3.438,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_DT_BOSS05_Body_N.png",
+  "ext": ".png",
+  "mb": 9.206,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_DT_BOSS05_Coat_C.png",
+  "ext": ".png",
+  "mb": 2.788,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_DT_BOSS05_Coat_MRA.png",
+  "ext": ".png",
+  "mb": 3.11,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_DT_BOSS05_Coat_N.png",
+  "ext": ".png",
+  "mb": 8.729,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_DT_BOSS05_Head_C.png",
+  "ext": ".png",
+  "mb": 4.421,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_DT_BOSS05_Head_CSAR.png",
+  "ext": ".png",
+  "mb": 7.933,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_DT_BOSS05_Head_MRA.png",
+  "ext": ".png",
+  "mb": 3.691,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 9.408,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.533,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.611,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Head_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 8.439,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Head_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.684,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Head_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.256,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Head_Faces_Face_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.065,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Head_Faces_Face_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 3.119,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Head_Faces_Face_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 7.345,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_HS_Romytheus_Face_C.tga",
+  "ext": ".tga",
+  "mb": 8.554,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_HS_Romytheus_Face_CSAR.tga",
+  "ext": ".tga",
+  "mb": 15.227,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_HS_Romytheus_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.14,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_HS_Romytheus_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 1.451,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_HS_Romytheus_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 5.263,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_HS_Romytheus_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 10.601,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_HS_Romytheus_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_HS_Romytheus_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 10.835,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_HS_Romytheus_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 8.193,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_HS_Romytheus_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 11.571,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_HS_Romytheus_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 11.01,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.png",
+  "ext": ".png",
+  "mb": 5.029,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.tga",
+  "ext": ".tga",
+  "mb": 8.62,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.611,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.567,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.009,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.tga",
+  "ext": ".tga",
+  "mb": 8.195,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.03,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_M.tga",
+  "ext": ".tga",
+  "mb": 8.666,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.932,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.tga",
+  "ext": ".tga",
+  "mb": 11.559,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 8.526,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.887,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.221,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_TV_AV_HS_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 6.856,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_TV_AV_HS_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.45,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_TV_AV_HS_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 10.604,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\scleraBright_albedo_2k.tga",
+  "ext": ".tga",
+  "mb": 0.348,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\T_EyeIrisBaseColor.tga",
+  "ext": ".tga",
+  "mb": 0.303,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga",
+  "ext": ".tga",
+  "mb": 3.994,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\F_Head_Faces_Face_HS_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 6.211,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\F_Head_Faces_Face_HS_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.613,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\F_Head_Faces_Face_HS_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.714,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\F_HS_Lower_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 7.79,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\F_HS_Lower_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.976,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\F_HS_Lower_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.304,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\F_HS_Upper_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 9.058,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\F_HS_Upper_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.241,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\F_HS_Upper_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.516,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\HDRI_Hen-Mpumalanga_Veld_4k.hdr",
+  "ext": ".hdr",
+  "mb": 25.252,
+  "w": null,
+  "h": null
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\iris08_leftEye_nml.tga",
+  "ext": ".tga",
+  "mb": 0.701,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Bottom_Pants_Pants_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.73,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Bottom_Pants_Pants_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.283,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Bottom_Pants_Pants_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.34,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Bottom_REIS_New_220_MRA.png",
+  "ext": ".png",
+  "mb": 2.655,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_BOSS05_Body_C.png",
+  "ext": ".png",
+  "mb": 5.938,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_BOSS05_Body_MRA.png",
+  "ext": ".png",
+  "mb": 3.438,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_BOSS05_Body_N.png",
+  "ext": ".png",
+  "mb": 9.206,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_BOSS05_Coat_C.png",
+  "ext": ".png",
+  "mb": 2.788,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_BOSS05_Coat_MRA.png",
+  "ext": ".png",
+  "mb": 3.11,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_BOSS05_Coat_N.png",
+  "ext": ".png",
+  "mb": 8.729,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_BOSS05_Head_C.png",
+  "ext": ".png",
+  "mb": 4.421,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_BOSS05_Head_CSAR.png",
+  "ext": ".png",
+  "mb": 7.933,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_BOSS05_Head_MRA.png",
+  "ext": ".png",
+  "mb": 3.691,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 9.408,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.533,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.611,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Head_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 8.439,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Head_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.684,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Head_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.256,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Head_Faces_Face_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.065,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Head_Faces_Face_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 3.119,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Head_Faces_Face_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 7.345,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_HS_Romytheus_Face_C.tga",
+  "ext": ".tga",
+  "mb": 8.554,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_HS_Romytheus_Face_CSAR.tga",
+  "ext": ".tga",
+  "mb": 15.227,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_HS_Romytheus_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.14,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_HS_Romytheus_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 1.451,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_HS_Romytheus_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 5.263,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_HS_Romytheus_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 10.601,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_HS_Romytheus_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_HS_Romytheus_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 10.835,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_HS_Romytheus_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 8.193,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_HS_Romytheus_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 11.571,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_HS_Romytheus_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 11.01,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.png",
+  "ext": ".png",
+  "mb": 5.029,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.tga",
+  "ext": ".tga",
+  "mb": 8.62,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.611,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.567,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.009,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.tga",
+  "ext": ".tga",
+  "mb": 8.195,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.03,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_M.tga",
+  "ext": ".tga",
+  "mb": 8.666,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.932,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.tga",
+  "ext": ".tga",
+  "mb": 11.559,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 8.526,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.887,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.221,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_TV_AV_HS_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 6.856,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_TV_AV_HS_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.45,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_TV_AV_HS_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 10.604,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\scleraBright_albedo_2k.tga",
+  "ext": ".tga",
+  "mb": 0.348,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\T_EyeIrisBaseColor.tga",
+  "ext": ".tga",
+  "mb": 0.303,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga",
+  "ext": ".tga",
+  "mb": 3.994,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\F_Head_Faces_Face_HS_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 6.211,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\F_Head_Faces_Face_HS_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.613,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\F_Head_Faces_Face_HS_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.714,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\F_HS_Lower_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 7.79,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\F_HS_Lower_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.976,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\F_HS_Lower_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.304,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\F_HS_Upper_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 9.058,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\F_HS_Upper_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.241,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\F_HS_Upper_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.516,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\HDRI_Hen-Mpumalanga_Veld_4k.hdr",
+  "ext": ".hdr",
+  "mb": 25.252,
+  "w": null,
+  "h": null
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\iris08_leftEye_nml.tga",
+  "ext": ".tga",
+  "mb": 0.701,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Bottom_Pants_Pants_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.73,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Bottom_Pants_Pants_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.283,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Bottom_Pants_Pants_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.34,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Bottom_REIS_New_220_MRA.png",
+  "ext": ".png",
+  "mb": 2.655,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_DT_BOSS05_Body_C.png",
+  "ext": ".png",
+  "mb": 5.938,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_DT_BOSS05_Body_MRA.png",
+  "ext": ".png",
+  "mb": 3.438,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_DT_BOSS05_Body_N.png",
+  "ext": ".png",
+  "mb": 9.206,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_DT_BOSS05_Coat_C.png",
+  "ext": ".png",
+  "mb": 2.788,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_DT_BOSS05_Coat_MRA.png",
+  "ext": ".png",
+  "mb": 3.11,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_DT_BOSS05_Coat_N.png",
+  "ext": ".png",
+  "mb": 8.729,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_DT_BOSS05_Head_C.png",
+  "ext": ".png",
+  "mb": 4.421,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_DT_BOSS05_Head_CSAR.png",
+  "ext": ".png",
+  "mb": 7.933,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_DT_BOSS05_Head_MRA.png",
+  "ext": ".png",
+  "mb": 3.691,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 9.408,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.533,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.611,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Head_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 8.439,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Head_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.684,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Head_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.256,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Head_Faces_Face_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.065,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Head_Faces_Face_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 3.119,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Head_Faces_Face_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 7.345,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Face_C.tga",
+  "ext": ".tga",
+  "mb": 8.554,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Face_CSAR.tga",
+  "ext": ".tga",
+  "mb": 15.227,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.14,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 1.451,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 5.263,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 10.601,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 10.835,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 8.193,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 11.571,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 11.01,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.png",
+  "ext": ".png",
+  "mb": 5.029,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.tga",
+  "ext": ".tga",
+  "mb": 8.62,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.611,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.567,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.009,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.tga",
+  "ext": ".tga",
+  "mb": 8.195,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.03,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_M.tga",
+  "ext": ".tga",
+  "mb": 8.666,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.932,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.tga",
+  "ext": ".tga",
+  "mb": 11.559,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 8.526,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.887,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.221,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_TV_AV_HS_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 6.856,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_TV_AV_HS_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.45,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_TV_AV_HS_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 10.604,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\scleraBright_albedo_2k.tga",
+  "ext": ".tga",
+  "mb": 0.348,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\T_EyeIrisBaseColor.tga",
+  "ext": ".tga",
+  "mb": 0.303,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga",
+  "ext": ".tga",
+  "mb": 3.994,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\F_Hack_011_Face_C.tga",
+  "ext": ".tga",
+  "mb": 5.639,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\F_Hack_011_Face_CSAR.tga",
+  "ext": ".tga",
+  "mb": 13.996,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\F_Hack_011_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.229,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\F_Hack_011_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 18.65,
+  "w": 4096,
+  "h": 4096
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\F_Hack_011_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 10.751,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\F_Hack_011_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.652,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\F_Hack_011_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 10.937,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\F_Hack_011_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 6.416,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\F_Hack_011_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 11.129,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\F_Hack_011_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 10.853,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\F_Hack_011_Vest_C.tga",
+  "ext": ".tga",
+  "mb": 7.986,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\F_Hack_011_Vest_MRA.tga",
+  "ext": ".tga",
+  "mb": 12.127,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\F_Hack_011_Vest_N.tga",
+  "ext": ".tga",
+  "mb": 10.821,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_BP_C.tga",
+  "ext": ".tga",
+  "mb": 7.727,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_BP_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.809,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_BP_N.tga",
+  "ext": ".tga",
+  "mb": 11.538,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_CR_C.tga",
+  "ext": ".tga",
+  "mb": 7.976,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_CR_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.375,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_CR_N.tga",
+  "ext": ".tga",
+  "mb": 11.33,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_Face_C.tga",
+  "ext": ".tga",
+  "mb": 9.191,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_Face_CSAR.tga",
+  "ext": ".tga",
+  "mb": 14.92,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.816,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_Glasses_R.tga",
+  "ext": ".tga",
+  "mb": 1.912,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 5.676,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 8.137,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.727,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 10.971,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 8.925,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.794,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_David_027_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 11.641,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Elio_036_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 6.343,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Elio_Nightsuit_A_047_Headband_C.tga",
+  "ext": ".tga",
+  "mb": 10.362,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Elio_Nightsuit_A_047_Headband_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.211,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Elio_Nightsuit_A_047_Headband_N.tga",
+  "ext": ".tga",
+  "mb": 11.434,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Elio_Nightsuit_A_047_Helmet_C.tga",
+  "ext": ".tga",
+  "mb": 8.068,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Elio_Nightsuit_A_047_Helmet_MRA.tga",
+  "ext": ".tga",
+  "mb": 12.969,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Elio_Nightsuit_A_047_Helmet_N.tga",
+  "ext": ".tga",
+  "mb": 10.705,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Elio_Nightsuit_A_047_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 6.395,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Elio_Nightsuit_A_047_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 10.469,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Elio_Nightsuit_A_047_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 11.437,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Elio_Nightsuit_A_047_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 8.159,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Elio_Nightsuit_A_047_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 10.173,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Elio_Nightsuit_A_047_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 11.41,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_BP_3P_MobileUI_C.tga",
+  "ext": ".tga",
+  "mb": 6.859,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_BP_3P_MobileUI_MRA.tga",
+  "ext": ".tga",
+  "mb": 6.401,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_BP_3P_MobileUI_N.tga",
+  "ext": ".tga",
+  "mb": 9.362,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_Helmet_3P_MobileUI_C.tga",
+  "ext": ".tga",
+  "mb": 6.18,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_Helmet_3P_MobileUI_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.859,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_Helmet_3P_MobileUI_N.tga",
+  "ext": ".tga",
+  "mb": 10.761,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_Lower_3P_MobileUI_C.tga",
+  "ext": ".tga",
+  "mb": 8.189,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_Lower_3P_MobileUI_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.056,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_Lower_3P_MobileUI_N.tga",
+  "ext": ".tga",
+  "mb": 11.204,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_01_C.tga",
+  "ext": ".tga",
+  "mb": 8.098,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_01_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.461,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_01_N.tga",
+  "ext": ".tga",
+  "mb": 10.933,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_02_C.tga",
+  "ext": ".tga",
+  "mb": 6.93,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_02_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.778,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_02_N.tga",
+  "ext": ".tga",
+  "mb": 11.318,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Backpack_C.tga",
+  "ext": ".tga",
+  "mb": 9.168,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Backpack_MRA.tga",
+  "ext": ".tga",
+  "mb": 9.794,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Backpack_N.tga",
+  "ext": ".tga",
+  "mb": 11.39,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Face_C.tga",
+  "ext": ".tga",
+  "mb": 7.406,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Face_CSAR.tga",
+  "ext": ".tga",
+  "mb": 14.127,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.046,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Helmet_C.tga",
+  "ext": ".tga",
+  "mb": 7.361,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Helmet_MRA.tga",
+  "ext": ".tga",
+  "mb": 10.545,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Helmet_N.tga",
+  "ext": ".tga",
+  "mb": 10.859,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 7.918,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 10.992,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 11.116,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 8.641,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 11.156,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Sineva_034_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 11.517,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_Backpack_C.tga",
+  "ext": ".tga",
+  "mb": 6.116,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_Backpack_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.227,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_Backpack_N.tga",
+  "ext": ".tga",
+  "mb": 10.385,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 4.87,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_Head_C.tga",
+  "ext": ".tga",
+  "mb": 6.828,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_Head_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.808,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_Head_N.tga",
+  "ext": ".tga",
+  "mb": 11.331,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 9.062,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.983,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 11.606,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_N.tga",
+  "ext": ".tga",
+  "mb": 11.412,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_Upper_01_C.tga",
+  "ext": ".tga",
+  "mb": 10.016,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_Upper_01_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.397,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_Upper_01_N.tga",
+  "ext": ".tga",
+  "mb": 11.785,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\乌鲁鲁\\textures\\M_Terry_King_A_031_Upper_02_C.tga",
+  "ext": ".tga",
+  "mb": 7.848,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_CR_3P_C.png",
+  "ext": ".png",
+  "mb": 4.969,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_CR_3P_MRA.png",
+  "ext": ".png",
+  "mb": 3.02,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_CR_3P_N.png",
+  "ext": ".png",
+  "mb": 8.224,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_CR_C.png",
+  "ext": ".png",
+  "mb": 4.496,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_CR_N.png",
+  "ext": ".png",
+  "mb": 7.879,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_Face_C.png",
+  "ext": ".png",
+  "mb": 3.559,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_Face_CSAR.png",
+  "ext": ".png",
+  "mb": 9.053,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_Face_N.png",
+  "ext": ".png",
+  "mb": 9.666,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_Helmet_C.png",
+  "ext": ".png",
+  "mb": 2.885,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_Helmet_MRA.png",
+  "ext": ".png",
+  "mb": 5.538,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_Helmet_N.png",
+  "ext": ".png",
+  "mb": 6.696,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_Lower_C.png",
+  "ext": ".png",
+  "mb": 2.31,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_Lower_MRA.png",
+  "ext": ".png",
+  "mb": 5.061,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_Lower_N.png",
+  "ext": ".png",
+  "mb": 7.519,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_Upper_C.png",
+  "ext": ".png",
+  "mb": 3.863,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_Upper_MRA.png",
+  "ext": ".png",
+  "mb": 1.469,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_原皮\\textures\\M_Dragon_008_Upper_N.png",
+  "ext": ".png",
+  "mb": 11.389,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_Bag_C.png",
+  "ext": ".png",
+  "mb": 3.917,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_Bag_MRA.png",
+  "ext": ".png",
+  "mb": 3.775,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_Bag_N.png",
+  "ext": ".png",
+  "mb": 9.538,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 1.531,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_Head_C.png",
+  "ext": ".png",
+  "mb": 5.557,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_Head_CSAR.png",
+  "ext": ".png",
+  "mb": 8.57,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_Head_N.png",
+  "ext": ".png",
+  "mb": 6.122,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_Lower_C.png",
+  "ext": ".png",
+  "mb": 5.165,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_Lower_MRA.png",
+  "ext": ".png",
+  "mb": 3.857,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_Lower_N.png",
+  "ext": ".png",
+  "mb": 10.708,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_UpperAdd01_C.png",
+  "ext": ".png",
+  "mb": 3.354,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_UpperAdd01_MRA.png",
+  "ext": ".png",
+  "mb": 3.535,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_UpperAdd01_N.png",
+  "ext": ".png",
+  "mb": 8.182,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_Upper_C.png",
+  "ext": ".png",
+  "mb": 7.249,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_Upper_MRA.png",
+  "ext": ".png",
+  "mb": 4.308,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_吴彦祖\\textures\\T_Dragon_Daniel_A_048_Upper_N.png",
+  "ext": ".png",
+  "mb": 11.52,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_蛟龙\\textures\\M_Dragon_Long_A_042_Helmet_UI_MT_C.png",
+  "ext": ".png",
+  "mb": 2.512,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_蛟龙\\textures\\M_Dragon_Long_A_042_Helmet_UI_MT_MRO.png",
+  "ext": ".png",
+  "mb": 2.681,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_蛟龙\\textures\\M_Dragon_Long_A_042_Helmet_UI_MT_N.png",
+  "ext": ".png",
+  "mb": 9.232,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_蛟龙\\textures\\M_Dragon_Long_A_042_Lower_UI_MT_C.png",
+  "ext": ".png",
+  "mb": 3.427,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_蛟龙\\textures\\M_Dragon_Long_A_042_Lower_UI_MT_MRO.png",
+  "ext": ".png",
+  "mb": 3.837,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_蛟龙\\textures\\M_Dragon_Long_A_042_Lower_UI_MT_N.png",
+  "ext": ".png",
+  "mb": 10.464,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_蛟龙\\textures\\M_Dragon_Long_A_042_Upeer01_UI_MT_C.png",
+  "ext": ".png",
+  "mb": 2.998,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_蛟龙\\textures\\M_Dragon_Long_A_042_Upeer01_UI_MT_MRO.png",
+  "ext": ".png",
+  "mb": 3.538,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_蛟龙\\textures\\M_Dragon_Long_A_042_Upeer01_UI_MT_N.png",
+  "ext": ".png",
+  "mb": 10.976,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_蛟龙\\textures\\M_Dragon_Long_A_042_Upeer02_UI_MT_C.png",
+  "ext": ".png",
+  "mb": 3.228,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_蛟龙\\textures\\M_Dragon_Long_A_042_Upeer02_UI_MT_MRO.png",
+  "ext": ".png",
+  "mb": 3.112,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_蛟龙\\textures\\M_Dragon_Long_A_042_Upeer02_UI_MT_N.png",
+  "ext": ".png",
+  "mb": 9.138,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_蛟龙\\textures\\M_Dragon_Long_A_042_Upper_1P_PCUI_02_C.png",
+  "ext": ".png",
+  "mb": 2.94,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Bottom_Pants_Pants_MUTT_Dragon_Mythic_A_010_C_HD.png",
+  "ext": ".png",
+  "mb": 3.695,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Bottom_Pants_Pants_MUTT_Dragon_Mythic_A_010_MRO.png",
+  "ext": ".png",
+  "mb": 5.774,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Bottom_Pants_Pants_MUTT_Dragon_Mythic_A_010_N.png",
+  "ext": ".png",
+  "mb": 8.987,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Head_Faces_Face_MUTT_Dragon_Mythic_A_010_C.png",
+  "ext": ".png",
+  "mb": 3.432,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Head_Faces_Face_MUTT_Dragon_Mythic_A_010_MRO.png",
+  "ext": ".png",
+  "mb": 6.066,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Head_Faces_Face_MUTT_Dragon_Mythic_A_010_N.png",
+  "ext": ".png",
+  "mb": 8.628,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Head_Heads_EHelmet_MUTT_Dragon_Mythic_A_010_C.png",
+  "ext": ".png",
+  "mb": 2.706,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Head_Heads_EHelmet_MUTT_Dragon_Mythic_A_010_MRO.png",
+  "ext": ".png",
+  "mb": 5.441,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Head_Heads_EHelmet_MUTT_Dragon_Mythic_A_010_N.png",
+  "ext": ".png",
+  "mb": 7.543,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_MUTT_Dragon_Mythic_A_010_1P_01_C.png",
+  "ext": ".png",
+  "mb": 1.764,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_MUTT_Dragon_Mythic_A_010_1P_01_N.png",
+  "ext": ".png",
+  "mb": 7.72,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_MUTT_Dragon_Mythic_A_010_1P_02_C_HD.png",
+  "ext": ".png",
+  "mb": 2.706,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_MUTT_Dragon_Mythic_A_010_1P_02_MRO_HD.png",
+  "ext": ".png",
+  "mb": 3.804,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_MUTT_Dragon_Mythic_A_010_1P_02_N_HD.png",
+  "ext": ".png",
+  "mb": 8.431,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Upper_Clothes_Clothes_MUTT_Dragon_Mythic_A_010_01_C.png",
+  "ext": ".png",
+  "mb": 3.641,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Upper_Clothes_Clothes_MUTT_Dragon_Mythic_A_010_01_MRO.png",
+  "ext": ".png",
+  "mb": 4.089,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Upper_Clothes_Clothes_MUTT_Dragon_Mythic_A_010_01_N.png",
+  "ext": ".png",
+  "mb": 10.398,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Upper_Clothes_Clothes_MUTT_Dragon_Mythic_A_010_02_C.png",
+  "ext": ".png",
+  "mb": 2.048,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Upper_Clothes_Clothes_MUTT_Dragon_Mythic_A_010_02_E.png",
+  "ext": ".png",
+  "mb": 0.021,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Upper_Clothes_Clothes_MUTT_Dragon_Mythic_A_010_02_MRO.png",
+  "ext": ".png",
+  "mb": 4.854,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_铁面\\textures\\M_Upper_Clothes_Clothes_MUTT_Dragon_Mythic_A_010_02_N.png",
+  "ext": ".png",
+  "mb": 8.556,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\HS_FireFlamer_C_HD.tga",
+  "ext": ".tga",
+  "mb": 5.691,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\HS_FireFlamer_MRO_HD.tga",
+  "ext": ".tga",
+  "mb": 6.589,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\HS_FireFlamer_N_HD.tga",
+  "ext": ".tga",
+  "mb": 10.719,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Backpack_C.tga",
+  "ext": ".tga",
+  "mb": 8.752,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Backpack_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.391,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Backpack_N.tga",
+  "ext": ".tga",
+  "mb": 10.951,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Helmet_C.tga",
+  "ext": ".tga",
+  "mb": 6.917,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Helmet_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.073,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Helmet_N.tga",
+  "ext": ".tga",
+  "mb": 2.284,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 9.234,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.176,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 11.69,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Mask_C.tga",
+  "ext": ".tga",
+  "mb": 5.888,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Mask_MRA.tga",
+  "ext": ".tga",
+  "mb": 12.552,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Mask_N.tga",
+  "ext": ".tga",
+  "mb": 10.162,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 7.28,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.386,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\威龙_飞行员\\textures\\M_Dragon_Pilot_A_032_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 14.719,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\{13C60945-6770-410F-A927-F75FB53402DD}.png",
+  "ext": ".png",
+  "mb": 2.085,
+  "w": 2560,
+  "h": 1440
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\{4AA201CD-E3DE-4B4C-87CB-C605C0EA1FA9}.png",
+  "ext": ".png",
+  "mb": 2.506,
+  "w": 2560,
+  "h": 1440
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\{76F86E4E-DC5D-4B54-BBD4-B7E72CD9035E}.png",
+  "ext": ".png",
+  "mb": 2.525,
+  "w": 2560,
+  "h": 1440
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Dragon_Long_A_042_Helmet_UI_MT_C.tga",
+  "ext": ".tga",
+  "mb": 5.755,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_Face_C.tga",
+  "ext": ".tga",
+  "mb": 13.264,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_Face_CSAR.tga",
+  "ext": ".tga",
+  "mb": 14.877,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.481,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 6.343,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_Helmet_C.tga",
+  "ext": ".tga",
+  "mb": 7.37,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_Helmet_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.018,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_Helmet_N.tga",
+  "ext": ".tga",
+  "mb": 11.039,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 7.323,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.377,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 11.464,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_UpperAdd01_C.tga",
+  "ext": ".tga",
+  "mb": 7.985,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_UpperAdd01_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.653,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_UpperAdd01_N.tga",
+  "ext": ".tga",
+  "mb": 10.703,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 6.888,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 11.407,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\textures\\M_Elio_036_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 10.152,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_CR_3P_C.png",
+  "ext": ".png",
+  "mb": 4.969,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_CR_3P_MRA.png",
+  "ext": ".png",
+  "mb": 3.02,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_CR_3P_N.png",
+  "ext": ".png",
+  "mb": 8.224,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_CR_C.png",
+  "ext": ".png",
+  "mb": 4.496,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_CR_N.png",
+  "ext": ".png",
+  "mb": 7.879,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_Face_C.png",
+  "ext": ".png",
+  "mb": 3.559,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_Face_CSAR.png",
+  "ext": ".png",
+  "mb": 9.053,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_Face_N.png",
+  "ext": ".png",
+  "mb": 9.666,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_Helmet_C.png",
+  "ext": ".png",
+  "mb": 2.885,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_Helmet_MRA.png",
+  "ext": ".png",
+  "mb": 5.538,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_Helmet_N.png",
+  "ext": ".png",
+  "mb": 6.696,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_Lower_C.png",
+  "ext": ".png",
+  "mb": 2.31,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_Lower_MRA.png",
+  "ext": ".png",
+  "mb": 5.061,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_Lower_N.png",
+  "ext": ".png",
+  "mb": 7.519,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_Upper_C.png",
+  "ext": ".png",
+  "mb": 3.863,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_Upper_MRA.png",
+  "ext": ".png",
+  "mb": 1.469,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\威龙_原皮\\textures\\M_Dragon_008_Upper_N.png",
+  "ext": ".png",
+  "mb": 11.389,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\F_Head_Faces_Face_HS_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 6.211,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\F_Head_Faces_Face_HS_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.613,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\F_Head_Faces_Face_HS_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.714,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\F_HS_Lower_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 7.79,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\F_HS_Lower_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.976,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\F_HS_Lower_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.304,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\F_HS_Upper_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 9.058,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\F_HS_Upper_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.241,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\F_HS_Upper_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 11.516,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\HDRI_Hen-Mpumalanga_Veld_4k.hdr",
+  "ext": ".hdr",
+  "mb": 25.252,
+  "w": null,
+  "h": null
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\iris08_leftEye_nml.tga",
+  "ext": ".tga",
+  "mb": 0.701,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Bottom_Pants_Pants_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.73,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Bottom_Pants_Pants_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.283,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Bottom_Pants_Pants_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.34,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Bottom_REIS_New_220_MRA.png",
+  "ext": ".png",
+  "mb": 2.655,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_DT_BOSS05_Body_C.png",
+  "ext": ".png",
+  "mb": 5.938,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_DT_BOSS05_Body_MRA.png",
+  "ext": ".png",
+  "mb": 3.438,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_DT_BOSS05_Body_N.png",
+  "ext": ".png",
+  "mb": 9.206,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_DT_BOSS05_Coat_C.png",
+  "ext": ".png",
+  "mb": 2.788,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_DT_BOSS05_Coat_MRA.png",
+  "ext": ".png",
+  "mb": 3.11,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_DT_BOSS05_Coat_N.png",
+  "ext": ".png",
+  "mb": 8.729,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_DT_BOSS05_Head_C.png",
+  "ext": ".png",
+  "mb": 4.421,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_DT_BOSS05_Head_CSAR.png",
+  "ext": ".png",
+  "mb": 7.933,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_DT_BOSS05_Head_MRA.png",
+  "ext": ".png",
+  "mb": 3.691,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 9.408,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.533,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.611,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Head_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 8.439,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Head_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.684,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Head_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.256,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Head_Faces_Face_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.065,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Head_Faces_Face_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 3.119,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Head_Faces_Face_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 7.345,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_HS_Romytheus_Face_C.tga",
+  "ext": ".tga",
+  "mb": 8.554,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_HS_Romytheus_Face_CSAR.tga",
+  "ext": ".tga",
+  "mb": 15.227,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_HS_Romytheus_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.14,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_HS_Romytheus_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 1.451,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_HS_Romytheus_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 5.263,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_HS_Romytheus_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 10.601,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_HS_Romytheus_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_HS_Romytheus_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 10.835,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_HS_Romytheus_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 8.193,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_HS_Romytheus_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 11.571,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_HS_Romytheus_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 11.01,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.png",
+  "ext": ".png",
+  "mb": 5.029,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.tga",
+  "ext": ".tga",
+  "mb": 8.62,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.611,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.567,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.png",
+  "ext": ".png",
+  "mb": 4.009,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.tga",
+  "ext": ".tga",
+  "mb": 8.195,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_M.png",
+  "ext": ".png",
+  "mb": 4.03,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_M.tga",
+  "ext": ".tga",
+  "mb": 8.666,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.png",
+  "ext": ".png",
+  "mb": 8.932,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.tga",
+  "ext": ".tga",
+  "mb": 11.559,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_DT_Maurice_205_C.tga",
+  "ext": ".tga",
+  "mb": 8.526,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_DT_Maurice_205_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.887,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_DT_Maurice_205_N.tga",
+  "ext": ".tga",
+  "mb": 11.221,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_TV_AV_HS_BOSS03_C.tga",
+  "ext": ".tga",
+  "mb": 6.856,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_TV_AV_HS_BOSS03_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.45,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\M_Upper_TV_AV_HS_BOSS03_N.tga",
+  "ext": ".tga",
+  "mb": 10.604,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\scleraBright_albedo_2k.tga",
+  "ext": ".tga",
+  "mb": 0.348,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\T_EyeIrisBaseColor.tga",
+  "ext": ".tga",
+  "mb": 0.303,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\老太\\textures\\T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga",
+  "ext": ".tga",
+  "mb": 3.994,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_1P_a_C.png",
+  "ext": ".png",
+  "mb": 1.975,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_1P_a_CSAR.png",
+  "ext": ".png",
+  "mb": 5.786,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_1P_a_MRA.png",
+  "ext": ".png",
+  "mb": 3.674,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_1P_a_N.png",
+  "ext": ".png",
+  "mb": 5.416,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_1P_b_C.png",
+  "ext": ".png",
+  "mb": 4.783,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_1P_b_MRA.png",
+  "ext": ".png",
+  "mb": 4.102,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_1P_b_N.png",
+  "ext": ".png",
+  "mb": 9.319,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Hair_Basecolor.png",
+  "ext": ".png",
+  "mb": 0.829,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 1.863,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Head_C.png",
+  "ext": ".png",
+  "mb": 5.737,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Head_CSAR.png",
+  "ext": ".png",
+  "mb": 10.359,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Head_N.png",
+  "ext": ".png",
+  "mb": 8.531,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Lower_C.png",
+  "ext": ".png",
+  "mb": 5.02,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Lower_MRA.png",
+  "ext": ".png",
+  "mb": 4.121,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Lower_N.png",
+  "ext": ".png",
+  "mb": 10.519,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Upper_C.png",
+  "ext": ".png",
+  "mb": 4.67,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Upper_CSAR.png",
+  "ext": ".png",
+  "mb": 5.824,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Upper_MRA.png",
+  "ext": ".png",
+  "mb": 3.761,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Upper_N.png",
+  "ext": ".png",
+  "mb": 9.429,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Vest_C.png",
+  "ext": ".png",
+  "mb": 3.907,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Vest_MRA.png",
+  "ext": ".png",
+  "mb": 3.714,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\M_Landon_20_Vest_N.png",
+  "ext": ".png",
+  "mb": 8.558,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名\\银翼\\textures\\Zwishendrin-Fractalis_Innenraum_4k.hdr",
+  "ext": ".hdr",
+  "mb": 9.574,
+  "w": 4000,
+  "h": 2000
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Elio_036_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 6.343,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Elio_Nightsuit_A_047_Headband_C.tga",
+  "ext": ".tga",
+  "mb": 10.362,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Elio_Nightsuit_A_047_Headband_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.211,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Elio_Nightsuit_A_047_Headband_N.tga",
+  "ext": ".tga",
+  "mb": 11.434,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Elio_Nightsuit_A_047_Helmet_C.tga",
+  "ext": ".tga",
+  "mb": 8.068,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Elio_Nightsuit_A_047_Helmet_MRA.tga",
+  "ext": ".tga",
+  "mb": 12.969,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Elio_Nightsuit_A_047_Helmet_N.tga",
+  "ext": ".tga",
+  "mb": 10.705,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Elio_Nightsuit_A_047_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 6.395,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Elio_Nightsuit_A_047_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 10.469,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Elio_Nightsuit_A_047_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 11.437,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Elio_Nightsuit_A_047_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 8.159,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Elio_Nightsuit_A_047_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 10.173,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Elio_Nightsuit_A_047_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 11.41,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_BP_3P_MobileUI_C.tga",
+  "ext": ".tga",
+  "mb": 6.859,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_BP_3P_MobileUI_MRA.tga",
+  "ext": ".tga",
+  "mb": 6.401,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_BP_3P_MobileUI_N.tga",
+  "ext": ".tga",
+  "mb": 9.362,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_Helmet_3P_MobileUI_C.tga",
+  "ext": ".tga",
+  "mb": 6.18,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_Helmet_3P_MobileUI_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.859,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_Helmet_3P_MobileUI_N.tga",
+  "ext": ".tga",
+  "mb": 10.761,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_Lower_3P_MobileUI_C.tga",
+  "ext": ".tga",
+  "mb": 8.189,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_Lower_3P_MobileUI_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.056,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_Lower_3P_MobileUI_N.tga",
+  "ext": ".tga",
+  "mb": 11.204,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_01_C.tga",
+  "ext": ".tga",
+  "mb": 8.098,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_01_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.461,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_01_N.tga",
+  "ext": ".tga",
+  "mb": 10.933,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_02_C.tga",
+  "ext": ".tga",
+  "mb": 6.93,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_02_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.778,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\无名_皮肤\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_02_N.tga",
+  "ext": ".tga",
+  "mb": 11.318,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\F_Hack_011_Face_C.tga",
+  "ext": ".tga",
+  "mb": 5.639,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\F_Hack_011_Face_CSAR.tga",
+  "ext": ".tga",
+  "mb": 13.996,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\F_Hack_011_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.229,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\F_Hack_011_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 18.65,
+  "w": 4096,
+  "h": 4096
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\F_Hack_011_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 10.751,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\F_Hack_011_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.652,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\F_Hack_011_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 10.937,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\F_Hack_011_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 6.416,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\F_Hack_011_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 11.129,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\F_Hack_011_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 10.853,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\F_Hack_011_Vest_C.tga",
+  "ext": ".tga",
+  "mb": 7.986,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\F_Hack_011_Vest_MRA.tga",
+  "ext": ".tga",
+  "mb": 12.127,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\F_Hack_011_Vest_N.tga",
+  "ext": ".tga",
+  "mb": 10.821,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Elio_036_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 6.343,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Elio_Nightsuit_A_047_Headband_C.tga",
+  "ext": ".tga",
+  "mb": 10.362,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Elio_Nightsuit_A_047_Headband_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.211,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Elio_Nightsuit_A_047_Headband_N.tga",
+  "ext": ".tga",
+  "mb": 11.434,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Elio_Nightsuit_A_047_Helmet_C.tga",
+  "ext": ".tga",
+  "mb": 8.068,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Elio_Nightsuit_A_047_Helmet_MRA.tga",
+  "ext": ".tga",
+  "mb": 12.969,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Elio_Nightsuit_A_047_Helmet_N.tga",
+  "ext": ".tga",
+  "mb": 10.705,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Elio_Nightsuit_A_047_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 6.395,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Elio_Nightsuit_A_047_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 10.469,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Elio_Nightsuit_A_047_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 11.437,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Elio_Nightsuit_A_047_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 8.159,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Elio_Nightsuit_A_047_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 10.173,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Elio_Nightsuit_A_047_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 11.41,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_BP_3P_MobileUI_C.tga",
+  "ext": ".tga",
+  "mb": 6.859,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_BP_3P_MobileUI_MRA.tga",
+  "ext": ".tga",
+  "mb": 6.401,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_BP_3P_MobileUI_N.tga",
+  "ext": ".tga",
+  "mb": 9.362,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_Helmet_3P_MobileUI_C.tga",
+  "ext": ".tga",
+  "mb": 6.18,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_Helmet_3P_MobileUI_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.859,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_Helmet_3P_MobileUI_N.tga",
+  "ext": ".tga",
+  "mb": 10.761,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_Lower_3P_MobileUI_C.tga",
+  "ext": ".tga",
+  "mb": 8.189,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_Lower_3P_MobileUI_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.056,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_Lower_3P_MobileUI_N.tga",
+  "ext": ".tga",
+  "mb": 11.204,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_01_C.tga",
+  "ext": ".tga",
+  "mb": 8.098,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_01_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.461,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_01_N.tga",
+  "ext": ".tga",
+  "mb": 10.933,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_02_C.tga",
+  "ext": ".tga",
+  "mb": 6.93,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_02_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.778,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_02_N.tga",
+  "ext": ".tga",
+  "mb": 11.318,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Backpack_C.tga",
+  "ext": ".tga",
+  "mb": 9.168,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Backpack_MRA.tga",
+  "ext": ".tga",
+  "mb": 9.794,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Backpack_N.tga",
+  "ext": ".tga",
+  "mb": 11.39,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Face_C.tga",
+  "ext": ".tga",
+  "mb": 7.406,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Face_CSAR.tga",
+  "ext": ".tga",
+  "mb": 14.127,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.046,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Helmet_C.tga",
+  "ext": ".tga",
+  "mb": 7.361,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Helmet_MRA.tga",
+  "ext": ".tga",
+  "mb": 10.545,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Helmet_N.tga",
+  "ext": ".tga",
+  "mb": 10.859,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 7.918,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 10.992,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 11.116,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 8.641,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 11.156,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\深蓝\\textures\\M_Sineva_034_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 11.517,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\Arnaud_Lonys-Nature_4k.hdr",
+  "ext": ".hdr",
+  "mb": 24.165,
+  "w": 4000,
+  "h": 2000
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\Character11_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 2.613,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\F_Claire_062_Head_C.png",
+  "ext": ".png",
+  "mb": 2.253,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\F_Claire_062_Head_CSAR.png",
+  "ext": ".png",
+  "mb": 9.824,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\HDRI_Hen-Mpumalanga_Veld_4k.hdr",
+  "ext": ".hdr",
+  "mb": 25.252,
+  "w": null,
+  "h": null
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\M_Dragon_Long_A_042_Helmet_UI_MT_C.tga",
+  "ext": ".tga",
+  "mb": 5.755,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\T_F_Claire_062_Bp_3P_C.png",
+  "ext": ".png",
+  "mb": 1.775,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\T_F_Claire_062_Lower_C.png",
+  "ext": ".png",
+  "mb": 4.331,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\T_F_Claire_062_Lower_MRA.png",
+  "ext": ".png",
+  "mb": 3.951,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\T_F_Claire_062_Lower_N.png",
+  "ext": ".png",
+  "mb": 8.76,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\T_F_Claire_062_UpperAdd01_C.png",
+  "ext": ".png",
+  "mb": 4.151,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\T_F_Claire_062_UpperAdd01_MRA.png",
+  "ext": ".png",
+  "mb": 3.727,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\T_F_Claire_062_UpperAdd01_N.png",
+  "ext": ".png",
+  "mb": 7.736,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\T_F_Claire_062_Upper_C.png",
+  "ext": ".png",
+  "mb": 4.78,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\T_F_Claire_062_Upper_MRA.png",
+  "ext": ".png",
+  "mb": 3.867,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\T_F_Claire_062_Upper_N.png",
+  "ext": ".png",
+  "mb": 8.605,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\疾风\\textures\\T_Operator_11_Head_N.png",
+  "ext": ".png",
+  "mb": 7.235,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\红狼_玫瑰\\textures\\M_Dragon_Long_A_042_Helmet_UI_MT_C.tga",
+  "ext": ".tga",
+  "mb": 5.755,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\红狼_玫瑰\\textures\\M_Kai_Subrosa_S_006_Backpack_C.tga",
+  "ext": ".tga",
+  "mb": 6.807,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\红狼_玫瑰\\textures\\M_Kai_Subrosa_S_006_Backpack_N.tga",
+  "ext": ".tga",
+  "mb": 10.677,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\红狼_玫瑰\\textures\\M_Kai_Subrosa_S_006_Face_C.tga",
+  "ext": ".tga",
+  "mb": 7.506,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\红狼_玫瑰\\textures\\M_Kai_Subrosa_S_006_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.07,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\红狼_玫瑰\\textures\\M_Kai_Subrosa_S_006_Hair_IDRAMap.tga",
+  "ext": ".tga",
+  "mb": 4.523,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\红狼_玫瑰\\textures\\M_Kai_Subrosa_S_006_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 8.035,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\红狼_玫瑰\\textures\\M_Kai_Subrosa_S_006_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 11.215,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\红狼_玫瑰\\textures\\M_Kai_Subrosa_S_006_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 8.368,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\红狼_玫瑰\\textures\\M_Kai_Subrosa_S_006_Upper_E.tga",
+  "ext": ".tga",
+  "mb": 0.135,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\红狼_玫瑰\\textures\\M_Kai_Subrosa_S_006_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 11.233,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\74653.png",
+  "ext": ".png",
+  "mb": 4.55,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\B94E28239F2CF7AC21BB319EDE5D126A.png",
+  "ext": ".png",
+  "mb": 2.718,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\F_Luna_014_Cape_C.tga",
+  "ext": ".tga",
+  "mb": 6.305,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\F_Luna_014_Cape_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.333,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\F_Luna_014_Cape_N.tga",
+  "ext": ".tga",
+  "mb": 9.605,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\F_Luna_014_Face_C.tga",
+  "ext": ".tga",
+  "mb": 11.564,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\F_Luna_014_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.726,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\F_Luna_014_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 6.768,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\F_Luna_014_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 7.831,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\F_Luna_014_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.776,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\F_Luna_014_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 10.485,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\F_Luna_014_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 7.214,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\F_Luna_014_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 11.066,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\F_Luna_014_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 9.809,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\M_Dragon_Long_A_042_Helmet_UI_MT_C.tga",
+  "ext": ".tga",
+  "mb": 5.755,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\M_Dragon_Long_A_042_Helmet_UI_MT_N.tga",
+  "ext": ".tga",
+  "mb": 11.311,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\Signal_lamp_001_C_HD.tga",
+  "ext": ".tga",
+  "mb": 2.355,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜\\textures\\Signal_lamp_001_N_HD.tga",
+  "ext": ".tga",
+  "mb": 8.311,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Cloak_C.png",
+  "ext": ".png",
+  "mb": 3.244,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Cloak_MRA.png",
+  "ext": ".png",
+  "mb": 6.358,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Cloak_N.png",
+  "ext": ".png",
+  "mb": 3.004,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Face_C.png",
+  "ext": ".png",
+  "mb": 2.533,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Face_CSAR.png",
+  "ext": ".png",
+  "mb": 9.523,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Face_N.png",
+  "ext": ".png",
+  "mb": 7.942,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 1.57,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Lower_C.png",
+  "ext": ".png",
+  "mb": 2.764,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Lower_MRA.png",
+  "ext": ".png",
+  "mb": 5.306,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Lower_N.png",
+  "ext": ".png",
+  "mb": 2.782,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Mask_C.png",
+  "ext": ".png",
+  "mb": 2.927,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Mask_MRA.png",
+  "ext": ".png",
+  "mb": 4.907,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Mask_N.png",
+  "ext": ".png",
+  "mb": 5.301,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Upper_C.png",
+  "ext": ".png",
+  "mb": 4.981,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Upper_CSAR.png",
+  "ext": ".png",
+  "mb": 5.834,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Upper_MRA.png",
+  "ext": ".png",
+  "mb": 5.353,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\F_Luna_Black_S_044_Upper_N.png",
+  "ext": ".png",
+  "mb": 4.624,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\露娜_s5皮肤\\textures\\HDRI_Hen-Mpumalanga_Veld_4k.hdr",
+  "ext": ".hdr",
+  "mb": 25.252,
+  "w": null,
+  "h": null
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\74653.png",
+  "ext": ".png",
+  "mb": 4.55,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\74653.tga",
+  "ext": ".tga",
+  "mb": 16.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\M_Roy_016_Body_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 4.807,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\M_Roy_016_BP_C.tga",
+  "ext": ".tga",
+  "mb": 7.011,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\M_Roy_016_BP_MRA.tga",
+  "ext": ".tga",
+  "mb": 12.825,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\M_Roy_016_BP_N_LOD.tga",
+  "ext": ".tga",
+  "mb": 10.615,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\M_Roy_016_Face_C.tga",
+  "ext": ".tga",
+  "mb": 13.788,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\M_Roy_016_Face_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.161,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\M_Roy_016_Face_N_Lod0.tga",
+  "ext": ".tga",
+  "mb": 11.368,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\M_Roy_016_Lower_LOD_C.tga",
+  "ext": ".tga",
+  "mb": 7.888,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\M_Roy_016_Lower_LOD_N.tga",
+  "ext": ".tga",
+  "mb": 11.108,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\M_Roy_016_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.259,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\M_Roy_016_Upper_C_lod0.tga",
+  "ext": ".tga",
+  "mb": 7.551,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\M_Roy_016_Upper_MRA_lod0.tga",
+  "ext": ".tga",
+  "mb": 6.877,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣\\textures\\M_Roy_016_Upper_N_lod0.tga",
+  "ext": ".tga",
+  "mb": 11.363,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\fb\\textures\\74653.tga",
+  "ext": ".tga",
+  "mb": 16.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\fb\\textures\\M_Roy_016_Body_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 4.807,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\fb\\textures\\M_Roy_016_BP_C.tga",
+  "ext": ".tga",
+  "mb": 7.011,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\fb\\textures\\M_Roy_016_BP_N_LOD.tga",
+  "ext": ".tga",
+  "mb": 10.615,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\fb\\textures\\M_Roy_016_Face_N_Lod0.tga",
+  "ext": ".tga",
+  "mb": 11.368,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\fb\\textures\\M_Roy_016_Lower_LOD_C.tga",
+  "ext": ".tga",
+  "mb": 7.888,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\fb\\textures\\M_Roy_016_Lower_LOD_N.tga",
+  "ext": ".tga",
+  "mb": 11.108,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\fb\\textures\\M_Roy_016_Upper_C_lod0.tga",
+  "ext": ".tga",
+  "mb": 7.551,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\fb\\textures\\M_Roy_016_Upper_N_lod0.tga",
+  "ext": ".tga",
+  "mb": 11.363,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\fb\\textures\\T_HongLang_C.png",
+  "ext": ".png",
+  "mb": 17.686,
+  "w": 4096,
+  "h": 4096
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\fb\\textures\\T_HongLang_MaoFa_C.png",
+  "ext": ".png",
+  "mb": 0.796,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\HDRI_Hen-Mpumalanga_Veld_4k.hdr",
+  "ext": ".hdr",
+  "mb": 25.252,
+  "w": null,
+  "h": null
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Roy_mourners_A_046_Head_C_3P.png",
+  "ext": ".png",
+  "mb": 4.86,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Roy_mourners_A_046_Head_MRO.png",
+  "ext": ".png",
+  "mb": 5.896,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Roy_mourners_A_046_Head_N.png",
+  "ext": ".png",
+  "mb": 4.84,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Roy_mourners_A_046_Lower_C.png",
+  "ext": ".png",
+  "mb": 3.582,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Roy_mourners_A_046_Lower_MRO.png",
+  "ext": ".png",
+  "mb": 3.551,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Roy_mourners_A_046_Lower_N.png",
+  "ext": ".png",
+  "mb": 10.29,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Roy_mourners_A_046_UpperAdd01_C.png",
+  "ext": ".png",
+  "mb": 2.427,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Roy_mourners_A_046_UpperAdd01_MRO.png",
+  "ext": ".png",
+  "mb": 5.145,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Roy_mourners_A_046_UpperAdd01_N.png",
+  "ext": ".png",
+  "mb": 7.322,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Roy_mourners_A_046_Upper_C.png",
+  "ext": ".png",
+  "mb": 6.936,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Roy_mourners_A_046_Upper_MRO.png",
+  "ext": ".png",
+  "mb": 4.792,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Roy_mourners_A_046_Upper_N.png",
+  "ext": ".png",
+  "mb": 8.898,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Smee_mourners_A_046_Bag_C.png",
+  "ext": ".png",
+  "mb": 4.599,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Smee_mourners_A_046_Bag_MRO.png",
+  "ext": ".png",
+  "mb": 3.698,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\MI_M_Smee_mourners_A_046_Bag_N.png",
+  "ext": ".png",
+  "mb": 9.423,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\M_Roy_016_Body_Hair_C.png",
+  "ext": ".png",
+  "mb": 0.523,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_s5联动\\textures\\M_Roy_016_Body_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 4.807,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_BP_3P_MobileUI_C.tga",
+  "ext": ".tga",
+  "mb": 6.859,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_BP_3P_MobileUI_MRA.tga",
+  "ext": ".tga",
+  "mb": 6.401,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_BP_3P_MobileUI_N.tga",
+  "ext": ".tga",
+  "mb": 9.362,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_Helmet_3P_MobileUI_C.tga",
+  "ext": ".tga",
+  "mb": 6.18,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_Helmet_3P_MobileUI_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.859,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_Helmet_3P_MobileUI_N.tga",
+  "ext": ".tga",
+  "mb": 10.761,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_Lower_3P_MobileUI_C.tga",
+  "ext": ".tga",
+  "mb": 8.189,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_Lower_3P_MobileUI_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.056,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_Lower_3P_MobileUI_N.tga",
+  "ext": ".tga",
+  "mb": 11.204,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_01_C.tga",
+  "ext": ".tga",
+  "mb": 8.098,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_01_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.461,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_01_N.tga",
+  "ext": ".tga",
+  "mb": 10.933,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_02_C.tga",
+  "ext": ".tga",
+  "mb": 6.93,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_02_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.778,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\风衣_皮肤\\textures\\M_Roy_Doctor_030_Upper_3P_MobileUI_02_N.tga",
+  "ext": ".tga",
+  "mb": 11.318,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\Character11_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 2.613,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\eye_iris_clr.png",
+  "ext": ".png",
+  "mb": 0.181,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Claire_062_Head_C.png",
+  "ext": ".png",
+  "mb": 2.253,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Face_C.png",
+  "ext": ".png",
+  "mb": 1.502,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Face_CSAR.png",
+  "ext": ".png",
+  "mb": 8.792,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Face_MRA.png",
+  "ext": ".png",
+  "mb": 5.282,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Face_N.png",
+  "ext": ".png",
+  "mb": 7.068,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 3.395,
+  "w": 4096,
+  "h": 4096
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Lower_C.png",
+  "ext": ".png",
+  "mb": 4.44,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Lower_MRA.png",
+  "ext": ".png",
+  "mb": 5.785,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Lower_N.png",
+  "ext": ".png",
+  "mb": 6.067,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Upper_1P_b_C.png",
+  "ext": ".png",
+  "mb": 5.214,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Upper_C.png",
+  "ext": ".png",
+  "mb": 3.631,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Upper_MRA.png",
+  "ext": ".png",
+  "mb": 3.45,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Upper_N.png",
+  "ext": ".png",
+  "mb": 7.823,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Vest_C.png",
+  "ext": ".png",
+  "mb": 4.698,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Vest_MRA.png",
+  "ext": ".png",
+  "mb": 4.906,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_011_Vest_N.png",
+  "ext": ".png",
+  "mb": 8.265,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 2.196,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Head_C.png",
+  "ext": ".png",
+  "mb": 2.319,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Head_CSAR.png",
+  "ext": ".png",
+  "mb": 8.804,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Head_N.png",
+  "ext": ".png",
+  "mb": 4.86,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Lower_3P_Mobile_C.png",
+  "ext": ".png",
+  "mb": 0.518,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Lower_3P_Mobile_MRO.png",
+  "ext": ".png",
+  "mb": 0.909,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Lower_3P_Mobile_N.png",
+  "ext": ".png",
+  "mb": 1.614,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Mask_PCUI_C.png",
+  "ext": ".png",
+  "mb": 2.636,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Mask_PCUI_MRA.png",
+  "ext": ".png",
+  "mb": 2.449,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Mask_PCUI_N.png",
+  "ext": ".png",
+  "mb": 8.021,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_01_C.png",
+  "ext": ".png",
+  "mb": 3.059,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_01_MRA.png",
+  "ext": ".png",
+  "mb": 2.278,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_01_N.png",
+  "ext": ".png",
+  "mb": 10.259,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_02_C.png",
+  "ext": ".png",
+  "mb": 0.72,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_02_MRA.png",
+  "ext": ".png",
+  "mb": 1.457,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_02_N.png",
+  "ext": ".png",
+  "mb": 2.275,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\M_Dragon_Long_A_042_Helmet_UI_MT_C.tga",
+  "ext": ".tga",
+  "mb": 5.755,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\M_Dragon_Long_A_042_Helmet_UI_MT_N.tga",
+  "ext": ".tga",
+  "mb": 11.311,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\T_EyeIrisBaseColor.png",
+  "ext": ".png",
+  "mb": 0.119,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\T_Eye_Wet_N.png",
+  "ext": ".png",
+  "mb": 0.808,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\T_F_Claire_062_Lower_C.png",
+  "ext": ".png",
+  "mb": 4.331,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\T_F_Claire_062_Lower_N.png",
+  "ext": ".png",
+  "mb": 8.76,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\T_F_Claire_062_UpperAdd01_C.png",
+  "ext": ".png",
+  "mb": 4.151,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\T_F_Claire_062_UpperAdd01_N.png",
+  "ext": ".png",
+  "mb": 7.736,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\T_F_Claire_062_Upper_C.png",
+  "ext": ".png",
+  "mb": 4.78,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\T_F_Claire_062_Upper_N.png",
+  "ext": ".png",
+  "mb": 8.605,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\T_Hack_Haavk_054_Vest_C.png",
+  "ext": ".png",
+  "mb": 3.694,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯\\textures\\T_Operator_11_Head_N.png",
+  "ext": ".png",
+  "mb": 7.235,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\Character11_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 2.613,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\eye_iris_clr.png",
+  "ext": ".png",
+  "mb": 0.181,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Claire_062_Head_C.png",
+  "ext": ".png",
+  "mb": 2.253,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 2.196,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Head_C.png",
+  "ext": ".png",
+  "mb": 2.319,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Head_CSAR.png",
+  "ext": ".png",
+  "mb": 8.804,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Head_N.png",
+  "ext": ".png",
+  "mb": 4.86,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Lower_3P_Mobile_C.png",
+  "ext": ".png",
+  "mb": 0.518,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Lower_3P_Mobile_MRO.png",
+  "ext": ".png",
+  "mb": 0.909,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Lower_3P_Mobile_N.png",
+  "ext": ".png",
+  "mb": 1.614,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Mask_PCUI_C.png",
+  "ext": ".png",
+  "mb": 2.636,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Mask_PCUI_MRA.png",
+  "ext": ".png",
+  "mb": 2.449,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Mask_PCUI_N.png",
+  "ext": ".png",
+  "mb": 8.021,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_01_C.png",
+  "ext": ".png",
+  "mb": 3.059,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_01_MRA.png",
+  "ext": ".png",
+  "mb": 2.278,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_01_N.png",
+  "ext": ".png",
+  "mb": 10.259,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_02_C.png",
+  "ext": ".png",
+  "mb": 0.72,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_02_MRA.png",
+  "ext": ".png",
+  "mb": 1.457,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_02_N.png",
+  "ext": ".png",
+  "mb": 2.275,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\M_Dragon_Long_A_042_Helmet_UI_MT_C.tga",
+  "ext": ".tga",
+  "mb": 5.755,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\T_EyeIrisBaseColor.png",
+  "ext": ".png",
+  "mb": 0.119,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\T_Eye_Wet_N.png",
+  "ext": ".png",
+  "mb": 0.808,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\T_F_Claire_062_Lower_C.png",
+  "ext": ".png",
+  "mb": 4.331,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\T_F_Claire_062_Lower_N.png",
+  "ext": ".png",
+  "mb": 8.76,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\T_F_Claire_062_UpperAdd01_C.png",
+  "ext": ".png",
+  "mb": 4.151,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\T_F_Claire_062_UpperAdd01_N.png",
+  "ext": ".png",
+  "mb": 7.736,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\T_F_Claire_062_Upper_C.png",
+  "ext": ".png",
+  "mb": 4.78,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\T_F_Claire_062_Upper_N.png",
+  "ext": ".png",
+  "mb": 8.605,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\123\\textures\\T_Operator_11_Head_N.png",
+  "ext": ".png",
+  "mb": 7.235,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Hair_IDRA.png",
+  "ext": ".png",
+  "mb": 2.669,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Head_C.dds",
+  "ext": ".dds",
+  "mb": 2.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Head_C.png",
+  "ext": ".png",
+  "mb": 2.708,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Head_CSAR.dds",
+  "ext": ".dds",
+  "mb": 4.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Head_N.dds",
+  "ext": ".dds",
+  "mb": 4.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Lower_3P_Mobile_C.dds",
+  "ext": ".dds",
+  "mb": 0.5,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Lower_3P_Mobile_E.dds",
+  "ext": ".dds",
+  "mb": 0.5,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Lower_3P_Mobile_MRO.dds",
+  "ext": ".dds",
+  "mb": 0.5,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Lower_3P_Mobile_N.dds",
+  "ext": ".dds",
+  "mb": 1.0,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Lower_3P_PCUI_C.png",
+  "ext": ".png",
+  "mb": 2.135,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Mask_PCUI_C.dds",
+  "ext": ".dds",
+  "mb": 2.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Mask_PCUI_C.png",
+  "ext": ".png",
+  "mb": 2.506,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Mask_PCUI_E.png",
+  "ext": ".png",
+  "mb": 0.332,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Mask_PCUI_MRA.dds",
+  "ext": ".dds",
+  "mb": 2.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Mask_PCUI_MRA.png",
+  "ext": ".png",
+  "mb": 2.799,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Mask_PCUI_N.dds",
+  "ext": ".dds",
+  "mb": 4.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Mask_PCUI_N.png",
+  "ext": ".png",
+  "mb": 7.78,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Props_PCUI_C.png",
+  "ext": ".png",
+  "mb": 3.651,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Props_PCUI_MRA.png",
+  "ext": ".png",
+  "mb": 3.005,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Props_PCUI_N.png",
+  "ext": ".png",
+  "mb": 6.809,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_01_C.dds",
+  "ext": ".dds",
+  "mb": 2.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_01_MRA.dds",
+  "ext": ".dds",
+  "mb": 2.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_01_N.dds",
+  "ext": ".dds",
+  "mb": 4.0,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_02_C.dds",
+  "ext": ".dds",
+  "mb": 1.0,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_02_E.dds",
+  "ext": ".dds",
+  "mb": 0.5,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_02_MRA.png",
+  "ext": ".png",
+  "mb": 1.697,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Upper_3P_MobileUI_02_N.png",
+  "ext": ".png",
+  "mb": 2.167,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Upper_3P_PCUI_01_MT_C.png",
+  "ext": ".png",
+  "mb": 3.057,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Upper_3P_PCUI_01_MT_MRA.png",
+  "ext": ".png",
+  "mb": 5.027,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\F_Hack_ink_S_012_Upper_3P_PCUI_01_MT_N.png",
+  "ext": ".png",
+  "mb": 9.893,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\Iris Displacement A.png",
+  "ext": ".png",
+  "mb": 9.77,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\Iris Fibres.png",
+  "ext": ".png",
+  "mb": 3.54,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\Sclera Albedo.png",
+  "ext": ".png",
+  "mb": 1.268,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\Sclera Displacement.png",
+  "ext": ".png",
+  "mb": 0.499,
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\scleraBright_albedo_2k.png",
+  "ext": ".png",
+  "mb": 0.18,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\麦晓雯_水墨云图\\textures\\T_EyeIrisBaseColor.png",
+  "ext": ".png",
+  "mb": 0.135,
+  "w": 512,
+  "h": 512
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人\\textures\\M_Terry_018_Body_N.tga",
+  "ext": ".tga",
+  "mb": 11.108,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人\\textures\\M_Terry_018_BP_C.tga",
+  "ext": ".tga",
+  "mb": 6.951,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人\\textures\\M_Terry_018_BP_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.675,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人\\textures\\M_Terry_018_BP_N.tga",
+  "ext": ".tga",
+  "mb": 11.094,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人\\textures\\M_Terry_018_Face_C.tga",
+  "ext": ".tga",
+  "mb": 8.849,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人\\textures\\M_Terry_018_Face_MRA.tga",
+  "ext": ".tga",
+  "mb": 5.244,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人\\textures\\M_Terry_018_Face_N.tga",
+  "ext": ".tga",
+  "mb": 11.552,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人\\textures\\M_Terry_018_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 2.93,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人\\textures\\M_Terry_018_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 5.727,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人\\textures\\M_Terry_018_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.18,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人\\textures\\M_Terry_018_Lower_N_MB.tga",
+  "ext": ".tga",
+  "mb": 11.05,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人\\textures\\M_Terry_018_Upper_C.tga",
+  "ext": ".tga",
+  "mb": 6.52,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人\\textures\\M_Terry_018_Upper_MRA.tga",
+  "ext": ".tga",
+  "mb": 5.988,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人\\textures\\M_Terry_018_Upper_N.tga",
+  "ext": ".tga",
+  "mb": 11.053,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人_皮肤\\textures\\M_Terry_King_A_031_Backpack_C.tga",
+  "ext": ".tga",
+  "mb": 6.116,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人_皮肤\\textures\\M_Terry_King_A_031_Backpack_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.227,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人_皮肤\\textures\\M_Terry_King_A_031_Backpack_N.tga",
+  "ext": ".tga",
+  "mb": 10.385,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人_皮肤\\textures\\M_Terry_King_A_031_Hair_IDRA.tga",
+  "ext": ".tga",
+  "mb": 4.87,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人_皮肤\\textures\\M_Terry_King_A_031_Head_C.tga",
+  "ext": ".tga",
+  "mb": 6.828,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人_皮肤\\textures\\M_Terry_King_A_031_Head_MRA.tga",
+  "ext": ".tga",
+  "mb": 7.808,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人_皮肤\\textures\\M_Terry_King_A_031_Head_N.tga",
+  "ext": ".tga",
+  "mb": 11.331,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人_皮肤\\textures\\M_Terry_King_A_031_Lower_C.tga",
+  "ext": ".tga",
+  "mb": 9.062,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人_皮肤\\textures\\M_Terry_King_A_031_Lower_MRA.tga",
+  "ext": ".tga",
+  "mb": 13.983,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人_皮肤\\textures\\M_Terry_King_A_031_Lower_N.tga",
+  "ext": ".tga",
+  "mb": 11.606,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人_皮肤\\textures\\M_Terry_King_A_031_Upper_01_C.tga",
+  "ext": ".tga",
+  "mb": 10.016,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人_皮肤\\textures\\M_Terry_King_A_031_Upper_01_MRA.tga",
+  "ext": ".tga",
+  "mb": 14.397,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人_皮肤\\textures\\M_Terry_King_A_031_Upper_01_N.tga",
+  "ext": ".tga",
+  "mb": 11.785,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\全部干员模型\\黑人_皮肤\\textures\\M_Terry_King_A_031_Upper_02_C.tga",
+  "ext": ".tga",
+  "mb": 7.848,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_assaulter_01_C_HD.png",
+  "ext": ".png",
+  "mb": 3.152,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_assaulter_01_N_HD.png",
+  "ext": ".png",
+  "mb": 7.758,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_assaulter_01_S_HD.png",
+  "ext": ".png",
+  "mb": 3.487,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_FireFlamer_01_173_C_HD.tga",
+  "ext": ".tga",
+  "mb": 5.134,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_FireFlamer_01_173_M_HD.tga",
+  "ext": ".tga",
+  "mb": 12.692,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_FireFlamer_01_173_N_HD.tga",
+  "ext": ".tga",
+  "mb": 11.063,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215A_C_HD.tga",
+  "ext": ".tga",
+  "mb": 5.389,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215A_M_HD.tga",
+  "ext": ".tga",
+  "mb": 7.254,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215A_N_HD.tga",
+  "ext": ".tga",
+  "mb": 10.676,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215_C_HD.tga",
+  "ext": ".tga",
+  "mb": 5.989,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215_M_HD.tga",
+  "ext": ".tga",
+  "mb": 6.957,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215_N_HD.tga",
+  "ext": ".tga",
+  "mb": 10.864,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_FireFlamer_C_HD.tga",
+  "ext": ".tga",
+  "mb": 5.691,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_FireFlamer_MRO_HD.tga",
+  "ext": ".tga",
+  "mb": 6.589,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_FireFlamer_N_HD.tga",
+  "ext": ".tga",
+  "mb": 10.719,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_C_HD.png",
+  "ext": ".png",
+  "mb": 3.095,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_M_HD.png",
+  "ext": ".png",
+  "mb": 4.932,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_N_HD.png",
+  "ext": ".png",
+  "mb": 6.693,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_C_HD.png",
+  "ext": ".png",
+  "mb": 2.842,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_M_HD.png",
+  "ext": ".png",
+  "mb": 2.71,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_N_HD.png",
+  "ext": ".png",
+  "mb": 6.378,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_DT_sniper_01_172_C_HD.tga",
+  "ext": ".tga",
+  "mb": 6.507,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_DT_sniper_01_172_M_HD.tga",
+  "ext": ".tga",
+  "mb": 7.419,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_DT_sniper_01_172_N_HD.tga",
+  "ext": ".tga",
+  "mb": 11.273,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_Upper_Clothes_Clothes_DT_Shield_01_175_C_HD.tga",
+  "ext": ".tga",
+  "mb": 7.455,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_Upper_Clothes_Clothes_DT_Shield_01_175_M_HD.tga",
+  "ext": ".tga",
+  "mb": 14.047,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_Upper_Clothes_Clothes_DT_Shield_01_175_N_HD.tga",
+  "ext": ".tga",
+  "mb": 11.296,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\Raid_DT_FixedBody_01_3P_C.png",
+  "ext": ".png",
+  "mb": 3.027,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\Raid_DT_FixedBody_01_3P_MRA.png",
+  "ext": ".png",
+  "mb": 3.032,
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "rel": "三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\Raid_DT_FixedBody_01_3P_N.png",
+  "ext": ".png",
+  "mb": 7.174,
+  "w": 2048,
+  "h": 2048
+ }
+]

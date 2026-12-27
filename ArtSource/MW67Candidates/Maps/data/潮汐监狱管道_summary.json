@@ -1,0 +1,157 @@
+{
+  "tag": "潮汐监狱管道",
+  "file": "潮汐监狱管道区域.blend",
+  "size_gb": 10.29,
+  "scan_seconds": 1.4,
+  "object_blocks": 33242,
+  "object_count": 33242,
+  "type_hist": {
+    "MESH": 33242
+  },
+  "named_mesh_objects": 33242,
+  "top_tokens": [
+    [
+      "TIDE",
+      15863
+    ],
+    [
+      "GOVERNMENT",
+      12239
+    ],
+    [
+      "FUTURETECH",
+      7330
+    ],
+    [
+      "BUILDING",
+      3919
+    ],
+    [
+      "CONTINUOUS",
+      3375
+    ],
+    [
+      "METAL",
+      3365
+    ],
+    [
+      "PIPELINE",
+      2579
+    ],
+    [
+      "INDUSTRIAL",
+      2578
+    ],
+    [
+      "RING",
+      2230
+    ],
+    [
+      "LIGHTING",
+      2091
+    ],
+    [
+      "FURNITURE",
+      1910
+    ],
+    [
+      "MONITOR",
+      1890
+    ],
+    [
+      "MILITARY",
+      1768
+    ],
+    [
+      "OFFICE",
+      1438
+    ],
+    [
+      "AMMUNITIONBOX",
+      1331
+    ],
+    [
+      "PROPS",
+      1327
+    ],
+    [
+      "JAIL",
+      1126
+    ],
+    [
+      "DEEPJAIL",
+      1099
+    ],
+    [
+      "BRICK",
+      919
+    ],
+    [
+      "FOLDER",
+      900
+    ],
+    [
+      "ICELAND",
+      893
+    ],
+    [
+      "RAILING",
+      881
+    ],
+    [
+      "MEATL",
+      846
+    ],
+    [
+      "MACHINERY",
+      844
+    ],
+    [
+      "TOOLBOX",
+      835
+    ],
+    [
+      "CABINET",
+      805
+    ],
+    [
+      "GRAY",
+      759
+    ],
+    [
+      "CONTAINER",
+      677
+    ],
+    [
+      "COMMERCIAL",
+      645
+    ],
+    [
+      "BOX",
+      632
+    ],
+    [
+      "BOOK",
+      581
+    ],
+    [
+      "WALLLAMP",
+      567
+    ],
+    [
+      "DECORATIVELAMP",
+      565
+    ],
+    [
+      "TABLE",
+      549
+    ],
+    [
+      "GENERIC",
+      545
+    ]
+  ],
+  "rows_written": 33242,
+  "geometryStatsInvalid": true,
+  "validityWarning": "本文件由有偏移缺陷的 pass2 扫描生成：几何统计不可信。仅 top_tokens、样例对象名和坐标可用于主题参考，禁止把 verts/polys 当作真实面数。"
+}

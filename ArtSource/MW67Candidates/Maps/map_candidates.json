@@ -1,0 +1,446 @@
+{
+  "generatedAt": "2026-12-26",
+  "scope": "MW67 地图与建筑模型的只读盘点、块级统计和关卡结构参考",
+  "sourceRoot": "D:\\图形资产\\MW67\\blender+ue地图模型文件",
+  "outputRoot": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Maps",
+  "directUnityReadyModels": [],
+  "exportedDirectory": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Maps\\exported",
+  "exportCount": 0,
+  "summary": "6 个 .blend 均超过 4GB，未用 Blender 全量打开；4 个 .zip 为 UE 工程包，未解压；本轮没有导出 FBX，Unity 可直接复制的模型数量为 0。",
+  "totals": {
+    "blendFiles": 6,
+    "sizeGB": 54.66,
+    "blocks": 6864285,
+    "objects": 267595,
+    "meshes": 84508,
+    "materials": 21989,
+    "images": 37004,
+    "zipFiles": 4,
+    "zipCompressedGB": 18.48,
+    "zipUncompressedGB": 20.31,
+    "zipEntries": 59068,
+    "sevenZipFiles": 1,
+    "sevenZipInnerBlendUncompressedGB": 1.39
+  },
+  "blends": [
+    {
+      "file": "潮汐监狱管道区域.blend",
+      "title": "潮汐监狱管道",
+      "path": "D:\\图形资产\\MW67\\blender+ue地图模型文件\\潮汐监狱\\潮汐监狱管道区域.blend",
+      "sizeGB": 10.29,
+      "blocks": 1551286,
+      "scanSeconds": 29.11,
+      "objects": 33242,
+      "meshes": 33242,
+      "materials": 5098,
+      "images": 3544,
+      "dnaSize": 128212,
+      "maxBlockBytes": 10619456,
+      "useAsThemeReference": "工业管道、环形廊道、灯光与设备主题参考",
+      "directUnityReady": false
+    },
+    {
+      "file": "潮汐监狱主体区域.blend",
+      "title": "潮汐监狱主体",
+      "path": "D:\\图形资产\\MW67\\blender+ue地图模型文件\\潮汐监狱\\潮汐监狱主体区域.blend",
+      "sizeGB": 15.41,
+      "blocks": 2148370,
+      "scanSeconds": 23.24,
+      "objects": 33604,
+      "meshes": 33604,
+      "materials": 9628,
+      "images": 6605,
+      "dnaSize": 128212,
+      "maxBlockBytes": 16777236,
+      "useAsThemeReference": "监狱主体空间与室内隔间主题参考",
+      "directUnityReady": false
+    },
+    {
+      "file": "航天基地地图.blend",
+      "title": "航天基地",
+      "path": "D:\\图形资产\\MW67\\blender+ue地图模型文件\\航天基地\\航天基地地图.blend",
+      "sizeGB": 4.42,
+      "blocks": 790456,
+      "scanSeconds": 5.63,
+      "objects": 51520,
+      "meshes": 4208,
+      "materials": 1445,
+      "images": 4684,
+      "dnaSize": 130300,
+      "maxBlockBytes": 12851696,
+      "useAsThemeReference": "高台、开阔场地与侧向沟槽主题参考",
+      "directUnityReady": false
+    },
+    {
+      "file": "零号大坝.blend",
+      "title": "零号大坝",
+      "path": "D:\\图形资产\\MW67\\blender+ue地图模型文件\\零号大坝\\零号大坝.blend",
+      "sizeGB": 8.05,
+      "blocks": 914968,
+      "scanSeconds": 9.35,
+      "objects": 77295,
+      "meshes": 5983,
+      "materials": 1741,
+      "images": 6796,
+      "dnaSize": 130300,
+      "maxBlockBytes": 13051804,
+      "useAsThemeReference": "大坝高差、泄洪沟槽与上下层路线主题参考",
+      "directUnityReady": false
+    },
+    {
+      "file": "长弓_0325215757.blend",
+      "title": "长弓",
+      "path": "D:\\图形资产\\MW67\\blender+ue地图模型文件\\长弓\\长弓_0325215757.blend",
+      "sizeGB": 9.67,
+      "blocks": 771204,
+      "scanSeconds": 6.78,
+      "objects": 33890,
+      "meshes": 4038,
+      "materials": 2118,
+      "images": 8151,
+      "dnaSize": 130300,
+      "maxBlockBytes": 30131756,
+      "useAsThemeReference": "长视线仓储与廊道主题参考",
+      "directUnityReady": false
+    },
+    {
+      "file": "巴克什.blend",
+      "title": "巴克什",
+      "path": "D:\\图形资产\\MW67\\blender+ue地图模型文件\\巴克什\\巴克什.blend",
+      "sizeGB": 6.82,
+      "blocks": 688001,
+      "scanSeconds": 5.6,
+      "objects": 38044,
+      "meshes": 3433,
+      "materials": 1959,
+      "images": 7224,
+      "dnaSize": 130300,
+      "maxBlockBytes": 12422652,
+      "useAsThemeReference": "城镇巷道与室内隔间主题参考",
+      "directUnityReady": false
+    }
+  ],
+  "zips": [
+    {
+      "file": "巴克什.zip",
+      "path": "D:\\图形资产\\MW67\\blender+ue地图模型文件\\巴克什\\巴克什.zip",
+      "compressedGB": 8.01,
+      "uncompressedGB": 8.55,
+      "entries": 24088,
+      "uasset": 20138,
+      "umap": 671,
+      "fbx": 0,
+      "unityImportable": false,
+      "note": "中央目录显示为 UE 工程内容，含 bks/Content 路径；未解压"
+    },
+    {
+      "file": "航天基地.zip",
+      "path": "D:\\图形资产\\MW67\\blender+ue地图模型文件\\航天基地\\航天基地.zip",
+      "compressedGB": 3.22,
+      "uncompressedGB": 3.69,
+      "entries": 10867,
+      "uasset": 8238,
+      "umap": 842,
+      "fbx": 0,
+      "unityImportable": false,
+      "note": "中央目录显示为 UE 工程内容，含 SpaceCenter/Content 路径与 UniversalUmap 插件；未解压"
+    },
+    {
+      "file": "零号大坝.zip",
+      "path": "D:\\图形资产\\MW67\\blender+ue地图模型文件\\零号大坝\\零号大坝.zip",
+      "compressedGB": 5.76,
+      "uncompressedGB": 6.39,
+      "entries": 19511,
+      "uasset": 15661,
+      "umap": 741,
+      "fbx": 0,
+      "unityImportable": false,
+      "note": "中央目录显示为 UE 工程内容，含 dam/Content/DeltaForce 路径；未解压"
+    },
+    {
+      "file": "【完工】特勤处.zip",
+      "path": "D:\\图形资产\\MW67\\blender+ue地图模型文件\\特勤处\\【完工】特勤处.zip",
+      "compressedGB": 1.49,
+      "uncompressedGB": 1.68,
+      "entries": 4602,
+      "uasset": 3221,
+      "umap": 24,
+      "fbx": 0,
+      "unityImportable": false,
+      "note": "中央目录显示为 UE 工程内容，含 特勤处/Content 路径；未解压"
+    }
+  ],
+  "sevenZip": {
+    "file": "特勤处.7z",
+    "path": "D:\\图形资产\\MW67\\blender+ue地图模型文件\\特勤处\\特勤处.7z",
+    "compressedGB": 0.2,
+    "innerFile": "特勤处.blend",
+    "uncompressedBytes": 1392834304,
+    "uncompressedGB": 1.39,
+    "unityImportable": false,
+    "note": "7z l 只读确认内部仅有 1 个 特勤处.blend；未解压"
+  },
+  "referenceEvidence": {
+    "file": "潮汐监狱管道区域.blend",
+    "objectCount": 33242,
+    "topNameTokens": [
+      [
+        "TIDE",
+        15863
+      ],
+      [
+        "GOVERNMENT",
+        12239
+      ],
+      [
+        "FUTURETECH",
+        7330
+      ],
+      [
+        "BUILDING",
+        3919
+      ],
+      [
+        "CONTINUOUS",
+        3375
+      ],
+      [
+        "METAL",
+        3365
+      ],
+      [
+        "PIPELINE",
+        2579
+      ],
+      [
+        "INDUSTRIAL",
+        2578
+      ],
+      [
+        "RING",
+        2230
+      ],
+      [
+        "LIGHTING",
+        2091
+      ],
+      [
+        "FURNITURE",
+        1910
+      ],
+      [
+        "MONITOR",
+        1890
+      ],
+      [
+        "MILITARY",
+        1768
+      ],
+      [
+        "OFFICE",
+        1438
+      ],
+      [
+        "AMMUNITIONBOX",
+        1331
+      ],
+      [
+        "PROPS",
+        1327
+      ],
+      [
+        "JAIL",
+        1126
+      ],
+      [
+        "DEEPJAIL",
+        1099
+      ],
+      [
+        "RAILING",
+        881
+      ],
+      [
+        "MACHINERY",
+        844
+      ]
+    ],
+    "sampleObjects": [
+      {
+        "name": "SM_Agricultura_Farming_Plate_01_40",
+        "location": [
+          481.656,
+          406.754,
+          -84.728
+        ]
+      },
+      {
+        "name": "SM_Agricultura_Farming_Plate_01_101",
+        "location": [
+          479.182,
+          425.078,
+          -87.303
+        ]
+      },
+      {
+        "name": "SM_Branding_ConstructionsiteSign_22_0.001",
+        "location": [
+          509.298,
+          512.214,
+          -118.928
+        ]
+      },
+      {
+        "name": "SM_Branding_Sign_10_1293",
+        "location": [
+          623.951,
+          539.12,
+          -86.297
+        ]
+      },
+      {
+        "name": "SM_Branding_Sign_11_233",
+        "location": [
+          402.942,
+          543.457,
+          -21.711
+        ]
+      }
+    ],
+    "coordinateNote": "5 条样例坐标位于 Blender 世界坐标约 X=403~624、Y=405~543、Z=-119~-22；其中农业板材与工地标识集中在 X≈480~510、Y≈405~512、Z≈-119~-84。场景明显未按游戏单关中心归一化，导入 Unity 前必须重新定中、缩放与转换坐标系。",
+    "geometryNote": "pass2 的 ME 块偏移计算有缺陷，verts/polys 统计无效且被重复采样，不能引用为真实面数；本轮未验证对象包围盒、面数、UV、材质和完整空间几何。",
+    "reliability": "对象名称词元与样例坐标来自一次流式解码，可用于主题倾向判断；不足以证明完整玩法空间。"
+  },
+  "invalidOrUnverified": [
+    "pass2 输出的 verts=24、polys=6 为偏移错误后的重复值，数据文件中的 verts/polys 字段不可用",
+    "除潮汐监狱管道区域外，其余 5 个 .blend 的对象名称、位置与几何均未完成解码",
+    "未打开任何 .blend 渲染或检查层级，未验证模型单位、坐标轴、法线、UV、贴图路径与碰撞体",
+    "未导出任何 FBX、GLB 或贴图，exported 目录为空目录加说明文件"
+  ],
+  "sourceReadinessRanking": [
+    {
+      "rank": 1,
+      "candidate": "潮汐监狱管道区域.blend",
+      "reason": "唯一取得对象名称与位置样本的文件，PIPELINE、RING、METAL、INDUSTRIAL 等词元集中，最适合作为环形管道仓与工业廊道的主题参考"
+    },
+    {
+      "rank": 2,
+      "candidate": "航天基地地图.blend",
+      "reason": "6 个 .blend 中体积最小（4.42GB），ZIP 内含 SpaceCenter/Content 路径，适合作为高台与开阔场地的优先研究候选"
+    },
+    {
+      "rank": 3,
+      "candidate": "零号大坝.blend",
+      "reason": "ZIP 内含 dam/Content/DeltaForce 路径，适合大坝高差、泄洪沟槽与下沉检修路线的主题参考"
+    },
+    {
+      "rank": 4,
+      "candidate": "长弓_0325215757.blend",
+      "reason": "适合长视线仓储与廊道的主题参考，具体结构待后续局部解码确认"
+    },
+    {
+      "rank": 5,
+      "candidate": "巴克什.blend",
+      "reason": "ZIP 内含 bks/Content 路径，适合城镇巷道与室内隔间的主题参考"
+    },
+    {
+      "rank": 6,
+      "candidate": "特勤处.7z / 特勤处.blend",
+      "reason": "7z 内仅 1 个约 1.39GB 的 blend，是后续做受控导出试点的最小目标；当前未解压，主题按特勤室内隔间使用"
+    }
+  ],
+  "suggestedSkeletons": [
+    {
+      "id": "crossfire",
+      "name": "十字交叉火力",
+      "footprint": "54m × 45m",
+      "referenceTheme": "通用 P1 骨架，参考工业设施交叉口与监控节点",
+      "layout": "四条通道在中央交汇，四角布置独立掩体组",
+      "passageWidth": "四条主通道净宽均不小于 3.5m",
+      "cover": "四角低掩体高约 1.1m，高掩体约 2.2m",
+      "elevation": "地面基准，中央交叉点可做局部低洼或警示铺装",
+      "sightline": "两条长视线在中心交叉，四角掩体阻断直接对穿",
+      "navmeshAcceptance": "四条端点与中心点互相可达，路径状态为 PathComplete，净宽留出玩家半径余量",
+      "derivation": "设计建议，未从完整空间几何验证",
+      "validation": "需用项目玩家胶囊体高度、跳跃高度、冲刺速度与 NavMesh 实测校验"
+    },
+    {
+      "id": "twin_lane",
+      "name": "双巷货运通道",
+      "footprint": "54m × 45m",
+      "referenceTheme": "长弓、巴克什的仓储与城镇巷道主题",
+      "layout": "两条平行巷道，中间由 2 至 3 处横向连桥连接",
+      "passageWidth": "每条巷道净宽不小于 3.5m，连桥净宽不小于 2.0m",
+      "cover": "货箱掩体高约 1.1m 与 2.2m 两档",
+      "elevation": "地面基准，连桥可局部抬高 0.3 至 0.6m",
+      "sightline": "沿巷道形成长视线，通过货箱与连桥转角切断",
+      "navmeshAcceptance": "两条巷道的出入口、连桥两端之间均可寻路，桥下净高需通过胶囊体净空测试",
+      "derivation": "设计建议，未从完整空间几何验证",
+      "validation": "需用项目玩家胶囊体高度、跳跃高度、冲刺速度与 NavMesh 实测校验"
+    },
+    {
+      "id": "ring_pipeline",
+      "name": "环形管道仓",
+      "footprint": "54m × 45m",
+      "referenceTheme": "潮汐监狱管道区域的 PIPELINE / RING / METAL 名称证据",
+      "layout": "中央环形通道，外侧四个径向出入口，周边布置管架与罐体",
+      "passageWidth": "环廊净宽不小于 3.5m，径向出入口净宽不小于 2.5m",
+      "cover": "管架与罐体遮挡高约 2.2 至 2.8m，内圈设置 1.1m 低掩体",
+      "elevation": "地面基准，环形平台可局部抬升 0.3 至 0.8m",
+      "sightline": "环廊切线形成连续侧向视线，中心保留可穿行的内场",
+      "navmeshAcceptance": "四个出入口与环廊四象限均连通，管架碰撞体不切断环线，路径状态为 PathComplete",
+      "derivation": "设计建议，未从完整空间几何验证",
+      "validation": "需用项目玩家胶囊体高度、跳跃高度、冲刺速度与 NavMesh 实测校验"
+    },
+    {
+      "id": "l_hub",
+      "name": "L 型指挥枢纽",
+      "footprint": "54m × 45m",
+      "referenceTheme": "航天基地、特勤处的指挥与办公空间主题",
+      "layout": "东北高台与西南低场组成 L 型动线，两条坡道连接上下层",
+      "passageWidth": "上下层主通道净宽不小于 3.5m，坡道净宽约 2.5m",
+      "cover": "高台栏板高约 1.1m，低场设置 1.1m 与 2.2m 掩体",
+      "elevation": "东北高台相对基准抬高 2.0 至 2.4m，西南为基准低场",
+      "sightline": "高台可覆盖低场入口，低场侧翼通道绕开正面长枪线",
+      "navmeshAcceptance": "坡道坡度满足 NavMesh 通行，高台、低场、侧翼三点双向寻路成功",
+      "derivation": "设计建议，未从完整空间几何验证",
+      "validation": "需用项目玩家胶囊体高度、跳跃高度、冲刺速度与 NavMesh 实测校验"
+    },
+    {
+      "id": "sunken_trench",
+      "name": "下沉检修沟槽",
+      "footprint": "54m × 45m",
+      "referenceTheme": "零号大坝的泄洪沟槽与上下层检修路线主题",
+      "layout": "中央下沉沟槽，两侧跨桥与斜坡连接上层，沟沿布置边缘掩体",
+      "passageWidth": "沟槽净宽约 3.5 至 4.0m，跨桥净宽不小于 2.0m",
+      "cover": "上层边缘低掩体约 1.1m，沟底高掩体约 2.2m",
+      "elevation": "中央沟槽相对两侧地面下沉约 1.2 至 1.8m",
+      "sightline": "上层可俯视沟底但被边缘掩体分段遮挡，沟底可借桥墩阻断对穿视线",
+      "navmeshAcceptance": "沟底、两侧上层与各跨桥之间均可寻路，斜坡与桥端无断点",
+      "derivation": "设计建议，未从完整空间几何验证",
+      "validation": "需用项目玩家胶囊体高度、跳跃高度、冲刺速度与 NavMesh 实测校验"
+    },
+    {
+      "id": "offset_platform",
+      "name": "偏置高台平台",
+      "footprint": "54m × 45m",
+      "referenceTheme": "航天基地、零号大坝的高台与下方通道主题",
+      "layout": "西侧 2.2m 高台，下方保留穿行通道，四角掩体与侧翼楼梯",
+      "passageWidth": "高台下通道净宽不小于 3.5m，楼梯净宽不小于 2.0m",
+      "cover": "高台边缘低掩体约 1.1m，平台柱体作为 2.2m 以上遮挡",
+      "elevation": "西侧平台相对基准抬高约 2.2m",
+      "sightline": "平台获得东侧开阔视野，下方通道提供绕后路线，侧翼楼梯避开正面枪线",
+      "navmeshAcceptance": "平台上方、下方通道、侧翼楼梯互相连通，柱体与楼梯碰撞不产生卡点",
+      "derivation": "设计建议，未从完整空间几何验证",
+      "validation": "需用项目玩家胶囊体高度、跳跃高度、冲刺速度与 NavMesh 实测校验"
+    }
+  ],
+  "followUpExportPilot": [
+    "优先在更大内存或更长操作窗口下，从 特勤处.7z 解开 1.39GB 的 特勤处.blend 做单文件试点，确认 Blender 版本、集合层级与对象的真实尺寸",
+    "仅导出筛出的少量独立模块（墙、柱、管架、门、箱体、灯），逐对象导出而非整图导出，导出后立即减面、生成 LOD、合并材质并压缩贴图",
+    "对 潮汐监狱管道区域.blend 先按对象名关键词筛选环形廊道与管架类对象，抽取小集合后再进入 Blender 处理",
+    "把坐标统一到单关局部原点：导入 Unity 时执行 Y-up 转换、实测缩放比例（Blender 米到 Unity 米），按 54×45m 骨架裁剪，并在两端用真实玩家胶囊体做 NavMesh 验收",
+    "正式接入前为每个模块记录来源文件、对象名、面数、材质数、包围盒、碰撞体方案与许可证状态"
+  ],
+  "copyright": "源 ZIP 内含 DeltaForce 工程目录，素材权利归原权利人。仅可用于本地原型验证、关卡结构研究与内部测试；正式发行前必须替换为原创重制模型或取得明确授权。"
+}
