@@ -1,0 +1,24 @@
+{
+  "id": "arena_pass3_reference",
+  "generated_at": "2026-12-21T14:40:55.601847+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "2K",
+  "ratio": "16:9",
+  "prompt_used": "Original stylized semi-realistic low-poly industrial arena environment key art for a first-person hero shooter, enclosed 40 by 36 meter steel hall, tall tapered wall ribs, stacked horizontal pipes with round flange shells, three large circular ventilation turbines on the far wall, overhead baffle beams and conduit trays above clear sightlines, central raised platform and modular cover blocks, burnt-orange hazard lanes, cold cyan fill light and restrained amber practical lights, thin atmospheric haze, matte painted metal, faceted hard-surface sci-fi design, strong depth, cinematic PC game environment concept art. Wide view from the south observation side looking north, lower corners kept dark and calm for UI overlays. No people, no readable text, no letters, no numbers, no signage, no logo, no watermark, no UI, no HUD, no border, no collage, no vehicles.\n\nNo readable text, no letters, no watermark, no logo, no UI, no border, no collage.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_y4Qry2eF9Vy5phZ6Fs7Czez1dUBSnj76/output_a944ee923e444614af1b7a2070237761.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass3/raw/arena_pass3_reference.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_y4Qry2eF9Vy5phZ6Fs7Czez1dUBSnj76/output_a944ee923e444614af1b7a2070237761.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797864056,
+    "task_id": "task_y4Qry2eF9Vy5phZ6Fs7Czez1dUBSnj76"
+  }
+}

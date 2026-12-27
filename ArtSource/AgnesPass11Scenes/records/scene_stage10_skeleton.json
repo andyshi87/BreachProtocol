@@ -1,0 +1,24 @@
+{
+  "id": "scene_stage10_skeleton",
+  "generated_at": "2026-12-26T05:02:00.587862+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "2K",
+  "ratio": "16:9",
+  "prompt_used": "Original semi-realistic sci-fi industrial shooter environment, eye-level first-person game scene looking north inside a high-ceiling enclosed training hall, tall ribbed steel bulkhead walls, overhead trusses and pipe trays above clear sightlines, modular safety railings with thin cold-cyan and amber light strips, matte painted steel and worn composite deck plates, restrained burnt-orange accents against cold steel-blue fill light, thin atmospheric haze, realistic material response with stylized hard-surface forms, cinematic PC game environment concept art, strong depth and readable combat lanes. View from the south entry area, lower corners calm and dark for menu overlays. Layout of this specific arena: a circular molten foundry basin marked by concentric glowing orange heat rings and a cool cyan inner ring on the floor, six heavy cylindrical-and-boxy heat-radiator towers with glowing orange vents arranged in a broken ring around the center, low scorched cover walls in the south, two elevated furnace catwalks flanking the arena on the far left and far right. No readable text, no letters, no numbers, no logo, no watermark, no UI, no HUD, no border, no collage, no people, no characters, no weapons, no vehicles.\n\nNo readable text, no letters, no numbers, no logo, no watermark, no UI, no HUD, no border, no collage, no people, no characters, no weapons, no vehicles.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_ExWsddQuAmpY8jqsAEkCHmmW2K4fCH7o/output_f9b124fad38b41d39605cd3c08f953d0.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass11Scenes/raw/scene_stage10_skeleton_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_ExWsddQuAmpY8jqsAEkCHmmW2K4fCH7o/output_f9b124fad38b41d39605cd3c08f953d0.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1798261320,
+    "task_id": "task_ExWsddQuAmpY8jqsAEkCHmmW2K4fCH7o"
+  }
+}

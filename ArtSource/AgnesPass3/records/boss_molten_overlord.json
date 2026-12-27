@@ -1,0 +1,24 @@
+{
+  "id": "boss_molten_overlord",
+  "generated_at": "2026-12-21T14:40:44.411251+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "2K",
+  "ratio": "3:4",
+  "prompt_used": "Original stylized semi-realistic low-poly hero shooter final boss character key art, towering armored reactor guardian, blackened gunmetal and deep crimson layered armor, broad rounded shoulder shells, twin glowing furnace vents on the back, gold-orange conduit lines across chest and arms, molten amber reactor core, heavy angular helmet with narrow white-hot visor and asymmetric crown fins, oversized rotary cannon braced at the hip, dominant three-quarter full-body view from slightly below chest height. Dark molten reactor chamber, steel-blue industrial fog, restrained orange glow, clean silhouette separation, faceted hard-surface sci-fi design, cinematic PC game character-select key art. No text, no letters, no numbers, no logo, no watermark, no UI, no border, no extra limbs, no duplicate character, no collage.\n\nNo readable text, no letters, no watermark, no logo, no UI, no border, no collage.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_5kI14J077H4sytHdxbTyJd3XfVmPGmjy/output_07c2e152fd6e4c4791ecc1833738da0a.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass3/raw/boss_molten_overlord.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_5kI14J077H4sytHdxbTyJd3XfVmPGmjy/output_07c2e152fd6e4c4791ecc1833738da0a.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797864045,
+    "task_id": "task_5kI14J077H4sytHdxbTyJd3XfVmPGmjy"
+  }
+}
