@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aaeecc0a38ca0424ebc035f40632b4e7, type: 3}
+  m_Name: Boss
+  m_EditorClassIdentifier: 
+  kind: 3
+  displayName: "\u7834\u57CE\u9996\u9886"
+  maxHealth: 1100
+  moveSpeed: 3
+  burstCount: 7
+  damagePerShot: 8.5
+  burstSpacing: 0.085
+  burstInterval: 1.75
+  preferredMinRange: 8
+  preferredMaxRange: 22
+  windupDuration: 1.05
+  firstBurstSpreadDegrees: 4.8
+  regularSpreadDegrees: 2.2
+  reactionMin: 0.55
+  reactionMax: 0.85
+  visionRange: 60
+  visionHalfAngle: 82
+  isMelee: 0
+  element: 0
+  meleeRange: 0
+  meleeHalfAngle: 0
+  elementDps: 0
+  elementDuration: 0
+  elementSlowFraction: 0
+  lungeSpeed: 0
+  lungeDuration: 0

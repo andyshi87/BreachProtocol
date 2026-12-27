@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aaeecc0a38ca0424ebc035f40632b4e7, type: 3}
+  m_Name: FlameRaider
+  m_EditorClassIdentifier: 
+  kind: 4
+  displayName: "\u70BD\u5203\u7A81\u88AD\u5175"
+  maxHealth: 115
+  moveSpeed: 6.4
+  burstCount: 1
+  damagePerShot: 22
+  burstSpacing: 0.2
+  burstInterval: 1.85
+  preferredMinRange: 1.6
+  preferredMaxRange: 2.9
+  windupDuration: 0.68
+  firstBurstSpreadDegrees: 0
+  regularSpreadDegrees: 0
+  reactionMin: 0.35
+  reactionMax: 0.6
+  visionRange: 42
+  visionHalfAngle: 90
+  isMelee: 1
+  element: 1
+  meleeRange: 2.9
+  meleeHalfAngle: 62
+  elementDps: 9
+  elementDuration: 3
+  elementSlowFraction: 0
+  lungeSpeed: 12.5
+  lungeDuration: 0.22

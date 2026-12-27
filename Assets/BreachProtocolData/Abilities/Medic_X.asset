@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 821fffd0d1afcf24fb1adb719b5c5700, type: 3}
+  m_Name: Medic_X
+  m_EditorClassIdentifier: 
+  kind: 11
+  displayName: "\u751F\u547D\u8D85\u8F7D"
+  description: "10 \u79D2\u5185\u81EA\u8EAB\u83B7\u5F97 100 \u70B9\u4E34\u65F6\u751F\u547D\uFF0C6m
+    \u5185\u53CB\u519B\u83B7\u5F97 50 \u70B9\uFF1B\u6362\u5F39\u8017\u65F6\u7F29\u77ED
+    25%\uFF0CQ \u51B7\u5374\u6062\u590D\u901F\u5EA6\u63D0\u9AD8 50%\u3002"
+  cooldown: 0
+  duration: 10
+  radius: 6
+  speed: 0
+  fuseDuration: 0
+  amount: 100
+  secondaryAmount: 50
+  tertiaryAmount: 0
+  secondaryDuration: 0
+  slowFraction: 0
+  reloadMultiplier: 0.75
+  damageReduction: 0
+  fireRateMultiplier: 1
+  cooldownRecoveryMultiplier: 1.5
+  flatCooldownRefund: 0
+  headshotBonusMultiplier: 1
+  adsMoveMultiplier: 1
+  shieldDurability: 0
+  placementDistance: 0
+  maximumPlacementDistance: 0
+  maximumHeightDifference: 0

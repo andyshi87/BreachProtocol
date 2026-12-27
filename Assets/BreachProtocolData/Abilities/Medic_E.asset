@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 821fffd0d1afcf24fb1adb719b5c5700, type: 3}
+  m_Name: Medic_E
+  m_EditorClassIdentifier: 
+  kind: 10
+  displayName: "\u6CBB\u7597\u4FE1\u6807"
+  description: "\u5728\u9762\u524D 2 \u5230 6m \u7684\u5408\u6CD5\u5730\u9762\u653E\u7F6E\u6301\u7EED
+    8 \u79D2\u7684\u4FE1\u6807\uFF0C5m \u5185\u6BCF\u79D2\u6062\u590D 15 \u70B9\u751F\u547D\u503C\uFF0C\u6700\u591A\u5B58\u5728
+    1 \u4E2A\u3002"
+  cooldown: 16
+  duration: 8
+  radius: 5
+  speed: 0
+  fuseDuration: 0
+  amount: 15
+  secondaryAmount: 0
+  tertiaryAmount: 0
+  secondaryDuration: 0
+  slowFraction: 0
+  reloadMultiplier: 1
+  damageReduction: 0
+  fireRateMultiplier: 1
+  cooldownRecoveryMultiplier: 1
+  flatCooldownRefund: 0
+  headshotBonusMultiplier: 1
+  adsMoveMultiplier: 1
+  shieldDurability: 0
+  placementDistance: 2
+  maximumPlacementDistance: 6
+  maximumHeightDifference: 0

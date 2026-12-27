@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 821fffd0d1afcf24fb1adb719b5c5700, type: 3}
+  m_Name: Fortress_E
+  m_EditorClassIdentifier: 
+  kind: 7
+  displayName: "\u9707\u5730\u91CD\u8E0F"
+  description: "\u5BF9\u81EA\u8EAB 4m \u5185\u3001\u9AD8\u4F4E\u5DEE\u4E0D\u8D85\u8FC7
+    1.5m \u7684\u654C\u4EBA\u9020\u6210 45 \u4F24\u5BB3\u5E76\u51CF\u901F 30%\uFF0C\u6301\u7EED
+    2 \u79D2\u3002"
+  cooldown: 9
+  duration: 0
+  radius: 4
+  speed: 0
+  fuseDuration: 0
+  amount: 45
+  secondaryAmount: 0
+  tertiaryAmount: 0
+  secondaryDuration: 2
+  slowFraction: 0.3
+  reloadMultiplier: 1
+  damageReduction: 0
+  fireRateMultiplier: 1
+  cooldownRecoveryMultiplier: 1
+  flatCooldownRefund: 0
+  headshotBonusMultiplier: 1
+  adsMoveMultiplier: 1
+  shieldDurability: 0
+  placementDistance: 0
+  maximumPlacementDistance: 0
+  maximumHeightDifference: 1.5

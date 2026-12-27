@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0505813f5989d1744b2e61d0902355d1, type: 3}
+  m_Name: Fortress
+  m_EditorClassIdentifier: 
+  id: 2
+  displayName: "\u5821\u5792"
+  role: "\u91CD\u88C5\u4F4D"
+  maxHealth: 220
+  maxShield: 70
+  moveSpeedMultiplier: 0.9
+  passiveName: "\u91CD\u578B\u62A4\u76FE"
+  passiveDescription: "70 \u70B9\u62A4\u76FE\u5728 3.8 \u79D2\u672A\u53D7\u4F24\u540E\u4EE5\u6BCF\u79D2
+    30 \u70B9\u6062\u590D\uFF0C\u751F\u547D\u4E0A\u9650 220\u3002"
+  passiveReloadMultiplier: 1
+  passiveFlatCooldownRefund: 0
+  passiveKillWindow: 0
+  passiveShieldDelay: 3.8
+  passiveShieldRegenPerSecond: 30
+  passiveHealthDelay: 0
+  passiveHealthRegenPerSecond: 0
+  accentColor: {r: 0.55, g: 0.65, b: 1, a: 1}
+  q: {fileID: 11400000, guid: d41e73343cb24ea44bc429964e85fc5c, type: 2}
+  e: {fileID: 11400000, guid: 5f67cdc729f69454f88192a23f2c604b, type: 2}
+  x: {fileID: 11400000, guid: 333f8dc3a27d04a43ba7692e0dcd6937, type: 2}

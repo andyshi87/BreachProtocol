@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0505813f5989d1744b2e61d0902355d1, type: 3}
+  m_Name: Hunter
+  m_EditorClassIdentifier: 
+  id: 1
+  displayName: "\u730E\u96BC"
+  role: "\u4FA6\u5BDF\u4F4D"
+  maxHealth: 155
+  maxShield: 45
+  moveSpeedMultiplier: 1.08
+  passiveName: "\u8F7B\u88C5"
+  passiveDescription: "\u79FB\u52A8\u901F\u5EA6\u63D0\u9AD8 8%\uFF0C45 \u70B9\u8F7B\u91CF\u62A4\u76FE\u5728
+    4.5 \u79D2\u672A\u53D7\u4F24\u540E\u4EE5\u6BCF\u79D2 22 \u70B9\u6062\u590D\u3002"
+  passiveReloadMultiplier: 1
+  passiveFlatCooldownRefund: 0
+  passiveKillWindow: 0
+  passiveShieldDelay: 4.5
+  passiveShieldRegenPerSecond: 22
+  passiveHealthDelay: 0
+  passiveHealthRegenPerSecond: 0
+  accentColor: {r: 0.2, g: 0.8, b: 1, a: 1}
+  q: {fileID: 11400000, guid: 26c17ba733cc87042ad07b10c3711168, type: 2}
+  e: {fileID: 11400000, guid: 3155cb0f4e407274a82e2088ef54e9a8, type: 2}
+  x: {fileID: 11400000, guid: 3dc0a668faccf2043acd2349b6ffcf42, type: 2}

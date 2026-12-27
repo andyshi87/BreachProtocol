@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 821fffd0d1afcf24fb1adb719b5c5700, type: 3}
+  m_Name: Pozhen_E
+  m_EditorClassIdentifier: 
+  kind: 1
+  displayName: "\u6218\u672F\u7A81\u8FDB"
+  description: "0.2 \u79D2\u5185\u6CBF\u8F93\u5165\u65B9\u5411\u79FB\u52A8 6m\uFF0C\u65E0\u8F93\u5165\u5219\u5411\u524D\uFF1B\u671F\u95F4\u51CF\u4F24
+    30%\u3002"
+  cooldown: 6
+  duration: 0.2
+  radius: 0
+  speed: 0
+  fuseDuration: 0
+  amount: 6
+  secondaryAmount: 0
+  tertiaryAmount: 0
+  secondaryDuration: 0
+  slowFraction: 0
+  reloadMultiplier: 1
+  damageReduction: 0.3
+  fireRateMultiplier: 1
+  cooldownRecoveryMultiplier: 1
+  flatCooldownRefund: 0
+  headshotBonusMultiplier: 1
+  adsMoveMultiplier: 1
+  shieldDurability: 0
+  placementDistance: 0
+  maximumPlacementDistance: 0
+  maximumHeightDifference: 0

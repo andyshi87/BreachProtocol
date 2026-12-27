@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 821fffd0d1afcf24fb1adb719b5c5700, type: 3}
+  m_Name: Hunter_E
+  m_EditorClassIdentifier: 
+  kind: 4
+  displayName: "\u9707\u8361\u96F7"
+  description: "\u53D1\u5C04 18m/s \u5F39\u4F53\uFF0C\u547D\u4E2D\u6216 0.8 \u79D2\u540E\u7206\u70B8\u30025m
+    \u5185\u654C\u4EBA\u79FB\u901F\u964D\u4F4E 35% \u6301\u7EED 3 \u79D2\uFF0C\u5E76\u6253\u65AD\u5F00\u706B\u3002"
+  cooldown: 11
+  duration: 0
+  radius: 5
+  speed: 18
+  fuseDuration: 0.8
+  amount: 0
+  secondaryAmount: 0
+  tertiaryAmount: 0
+  secondaryDuration: 3
+  slowFraction: 0.35
+  reloadMultiplier: 1
+  damageReduction: 0
+  fireRateMultiplier: 1
+  cooldownRecoveryMultiplier: 1
+  flatCooldownRefund: 0
+  headshotBonusMultiplier: 1
+  adsMoveMultiplier: 1
+  shieldDurability: 0
+  placementDistance: 0
+  maximumPlacementDistance: 0
+  maximumHeightDifference: 0

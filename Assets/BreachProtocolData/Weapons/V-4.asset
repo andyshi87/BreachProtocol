@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15647441f5ad30d40bebcef269fdd345, type: 3}
+  m_Name: V-4
+  m_EditorClassIdentifier: 
+  id: v4
+  displayName: "V-4 \u8F68\u9053\u6B65\u67AA"
+  automatic: 0
+  baseDamage: 170
+  pelletCount: 1
+  fireRate: 1.7
+  magazineSize: 5
+  reserveAmmo: 35
+  reloadDuration: 2.2
+  falloffStart: 65
+  falloffEnd: 110
+  falloffMinimum: 0.85
+  headMultiplier: 2.3
+  limbMultiplier: 0.85
+  firstSpreadDegrees: 0.03
+  maxSpreadDegrees: 1
+  movementSpreadDegrees: 0.9
+  adsSpreadMultiplier: 0.25
+  adsFovScale: 0.65
+  recoilPitch:
+  - 2.25
+  - 1.85
+  - 1.45
+  - 1.3
+  recoilYaw:
+  - 0.24
+  - -0.42
+  - 0.34
+  - -0.26

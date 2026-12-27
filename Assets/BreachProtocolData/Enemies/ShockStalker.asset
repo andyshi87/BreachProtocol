@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aaeecc0a38ca0424ebc035f40632b4e7, type: 3}
+  m_Name: ShockStalker
+  m_EditorClassIdentifier: 
+  kind: 6
+  displayName: "\u96F7\u5F71\u53CC\u5203"
+  maxHealth: 135
+  moveSpeed: 6.8
+  burstCount: 1
+  damagePerShot: 17
+  burstSpacing: 0.2
+  burstInterval: 1.9
+  preferredMinRange: 1.45
+  preferredMaxRange: 2.75
+  windupDuration: 0.52
+  firstBurstSpreadDegrees: 0
+  regularSpreadDegrees: 0
+  reactionMin: 0.35
+  reactionMax: 0.6
+  visionRange: 42
+  visionHalfAngle: 90
+  isMelee: 1
+  element: 3
+  meleeRange: 2.75
+  meleeHalfAngle: 70
+  elementDps: 5
+  elementDuration: 2.8
+  elementSlowFraction: 0.22
+  lungeSpeed: 18
+  lungeDuration: 0.2

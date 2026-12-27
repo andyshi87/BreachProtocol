@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15647441f5ad30d40bebcef269fdd345, type: 3}
+  m_Name: R-7
+  m_EditorClassIdentifier: 
+  id: r7
+  displayName: "R-7 \u7A81\u51FB\u6B65\u67AA"
+  automatic: 1
+  baseDamage: 28
+  pelletCount: 1
+  fireRate: 10
+  magazineSize: 30
+  reserveAmmo: 120
+  reloadDuration: 2
+  falloffStart: 25
+  falloffEnd: 55
+  falloffMinimum: 0.7
+  headMultiplier: 2
+  limbMultiplier: 0.75
+  firstSpreadDegrees: 0.15
+  maxSpreadDegrees: 1.2
+  movementSpreadDegrees: 1
+  adsSpreadMultiplier: 0.5
+  adsFovScale: 0.65
+  recoilPitch:
+  - 0.38
+  - 0.45
+  - 0.52
+  - 0.58
+  - 0.62
+  - 0.57
+  - 0.53
+  - 0.49
+  - 0.46
+  - 0.44
+  recoilYaw:
+  - 0
+  - 0.12
+  - -0.16
+  - 0.2
+  - -0.11
+  - 0.24
+  - -0.22
+  - 0.14
+  - -0.18
+  - 0.1
