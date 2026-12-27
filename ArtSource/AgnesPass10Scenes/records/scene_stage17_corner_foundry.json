@@ -1,0 +1,24 @@
+{
+  "id": "scene_stage17_corner_foundry",
+  "generated_at": "2026-12-23T14:15:24.896149+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "2K",
+  "ratio": "16:9",
+  "prompt_used": "Original semi-realistic sci-fi industrial shooter environment, eye-level first-person game scene looking north inside a massive enclosed foundry arena, four corner furnace towers with dark armored shells and recessed molten-orange grilles, a sunken heat-resistant central basin made from heavy segmented cast plates, angular low cover blocks arranged around the basin, a long elevated north service gantry spanning the room with access ramps at both ends and industrial safety railings, vertical steel ribs and overhead pipe trays above clear sightlines, cold blue-grey ambient fill and controlled warm orange practical light, thin haze and soft heat glow, matte scorched metal, worn ceramic panels and realistic roughness, strong spatial layering and readable combat lanes, cinematic PC game environment concept art. View from the south entry side, lower corners calm and dark for menu overlays. No people, no characters, no weapons, no readable text, no letters, no numbers, no signage, no logo, no watermark, no UI, no HUD, no border, no collage, no vehicles.\n\nNo readable text, no letters, no numbers, no logo, no watermark, no UI, no HUD, no border, no collage, no people, no characters, no weapons, no vehicles.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_SC0dRvBLluQuQo4W45hY7W7U8qcrX4OI/output_87b41996a1bd41838c6f81b2083a5bd6.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass10Scenes/raw/scene_stage17_corner_foundry_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_SC0dRvBLluQuQo4W45hY7W7U8qcrX4OI/output_87b41996a1bd41838c6f81b2083a5bd6.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1798035326,
+    "task_id": "task_SC0dRvBLluQuQo4W45hY7W7U8qcrX4OI"
+  }
+}

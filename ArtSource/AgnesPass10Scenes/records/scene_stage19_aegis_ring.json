@@ -1,0 +1,24 @@
+{
+  "id": "scene_stage19_aegis_ring",
+  "generated_at": "2026-12-23T14:15:47.122956+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "2K",
+  "ratio": "16:9",
+  "prompt_used": "Original semi-realistic sci-fi industrial shooter environment, eye-level first-person game scene inside a high-ceiling shield test chamber, a monumental circular aegis ring structure centered in the room with layered armored segments and restrained ice-blue luminous seams, two elevated wing bridges flanking the ring on the left and right, each wing bridge reached by narrow ribbed ramps from the south and north, modular safety railings with cyan light strips, curved armored low cover pieces arranged around the ring, pale composite deck inlays with recessed service channels, tall steel bulkheads, structural ribs, overhead gantries and pipe trays above clear sightlines, cold cyan-blue key light with a small amount of warm amber counter-light, thin atmospheric haze, satin ceramic-composite and brushed metal with realistic roughness, strong silhouette separation and layered depth, cinematic PC game environment concept art. View from the south entry side, lower corners calm and dark for menu overlays. No people, no characters, no weapons, no readable text, no letters, no numbers, no signage, no logo, no watermark, no UI, no HUD, no border, no collage, no vehicles.\n\nNo readable text, no letters, no numbers, no logo, no watermark, no UI, no HUD, no border, no collage, no people, no characters, no weapons, no vehicles.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_ic1kRmmv6DdIwjJhJqAIQRg9iC58YJHm/output_781305d1da0d4bb9ab69b74f53e3f2fe.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass10Scenes/raw/scene_stage19_aegis_ring_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_ic1kRmmv6DdIwjJhJqAIQRg9iC58YJHm/output_781305d1da0d4bb9ab69b74f53e3f2fe.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1798035348,
+    "task_id": "task_ic1kRmmv6DdIwjJhJqAIQRg9iC58YJHm"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "scene_stage16_split_bridge",
+  "generated_at": "2026-12-23T14:15:02.214790+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "2K",
+  "ratio": "16:9",
+  "prompt_used": "Original semi-realistic sci-fi industrial shooter environment, eye-level first-person game scene looking north inside a high-ceiling training hall, two separated elevated steel bridges running north-south on the left and right, each bridge clearly connected to a long ribbed access ramp rising from the foreground, heavy modular safety railings with thin cold-blue and amber light strips, structural steel piers and cross bracing under the bridges, central lower combat lane with waist-high armored barricades, tall ribbed bulkhead walls, overhead trusses and practical lamp rigs, cold steel-blue fill light against restrained burnt-orange accents, thin atmospheric haze, matte painted metal and worn composite deck plates, strong depth and readable layered architecture, cinematic PC game environment concept art, realistic material response with stylized hard-surface forms. View from the south entry area, lower corners calm and dark for menu overlays. No people, no characters, no weapons, no readable text, no letters, no numbers, no signage, no logo, no watermark, no UI, no HUD, no border, no collage, no vehicles.\n\nNo readable text, no letters, no numbers, no logo, no watermark, no UI, no HUD, no border, no collage, no people, no characters, no weapons, no vehicles.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_SPukuEXCmcint1EjVGzcnrBWJ930mK4A/output_d4c5b6ce156846f6be97e469b3a03ac5.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass10Scenes/raw/scene_stage16_split_bridge_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_SPukuEXCmcint1EjVGzcnrBWJ930mK4A/output_d4c5b6ce156846f6be97e469b3a03ac5.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1798035303,
+    "task_id": "task_SPukuEXCmcint1EjVGzcnrBWJ930mK4A"
+  }
+}
