@@ -1,0 +1,18 @@
+{
+  "type": "text-to-image",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_QN9g3A1tyLzj4XYu5q3c99wjWnK0VsCC/output_60614554149e40798fad26ce3810451a.png"
+  ],
+  "prompt_used": "Seamless tileable industrial wall panel detail texture, neutral charcoal gray painted steel, rectangular modular armor plates with beveled recessed seams, slim vertical reinforcing ribs, small flush rivets along panel edges, brushed metal grain, light scratches and subtle paint wear, semi-matte surface, low contrast. Orthographic top-down or front view, flat even diffuse lighting, no perspective, no cast shadows, neutral grayscale values so the texture can be color-tinted in engine, fills the entire square frame edge to edge, abstract seamless repeating material tile, centered composition, no border, no vignette, no text, no letters, no numbers, no symbols, no logo, no watermark, no UI, no objects, no people.",
+  "raw": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_QN9g3A1tyLzj4XYu5q3c99wjWnK0VsCC/output_60614554149e40798fad26ce3810451a.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797785164,
+    "task_id": "task_QN9g3A1tyLzj4XYu5q3c99wjWnK0VsCC"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "text-to-image",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_j3v10Kam9eClnjaLowwCYHvUGpwXPr4I/output_c3bf7c059b534bc0bad6e8b9445b3099.png"
+  ],
+  "prompt_used": "Original stylized semi-realistic low-poly hero shooter character key art, faceted hard-surface armor with matte painted metal, tactical industrial sci-fi design, dark slate and gunmetal base palette, restrained cold cyan rim light and warm amber practical light, soft atmospheric haze, strong readable silhouette, cinematic PC game character-select portrait. No text, no letters, no signage, no logo, no watermark, no UI, no frame, no extra limbs, no deformed hands, no duplicate character, no collage. Fictional broad-shouldered East Asian man in his early forties, weathered square face, short buzz cut and a neatly trimmed dark beard with a few gray strands, calm resolute expression. Heavy industrial exosuit built from charcoal steel and steel-blue armor plates, oversized layered pauldrons, a chest-mounted shield generator core with a soft blue glow, thick hydraulic arms, and one deployable energy-wall emitter mounted on his left gauntlet. He stands open-footed and square with both hands relaxed near his belt, body turned slightly left, eyes looking just off camera. Three-quarter body, slightly low camera at waist height. Out-of-focus dark factory test bay behind him, cool steel-blue volumetric light from behind, faint orange hazard lamps on the left. Character accent color is steel blue.",
+  "raw": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_j3v10Kam9eClnjaLowwCYHvUGpwXPr4I/output_c3bf7c059b534bc0bad6e8b9445b3099.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797784563,
+    "task_id": "task_j3v10Kam9eClnjaLowwCYHvUGpwXPr4I"
+  }
+}

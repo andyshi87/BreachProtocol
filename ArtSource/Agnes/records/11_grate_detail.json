@@ -1,0 +1,18 @@
+{
+  "type": "text-to-image",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_0ULn5QjR5GOVYNJJHEAAMnnr46Qt3Ba6/output_4a79698ed17b4deea4dc53f7c0e5d637.png"
+  ],
+  "prompt_used": "Seamless tileable industrial steel catwalk grating viewed directly from above, neutral dark gray, regular rectangular bar grating with small dark openings and thick cross supports, painted metal, slight wear, matte surface, low contrast. Orthographic top-down or front view, flat even diffuse lighting, no perspective, no cast shadows, neutral grayscale values so the texture can be color-tinted in engine, fills the entire square frame edge to edge, abstract seamless repeating material tile, centered composition, no border, no vignette, no text, no letters, no numbers, no symbols, no logo, no watermark, no UI, no objects, no people.",
+  "raw": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_0ULn5QjR5GOVYNJJHEAAMnnr46Qt3Ba6/output_4a79698ed17b4deea4dc53f7c0e5d637.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797785194,
+    "task_id": "task_0ULn5QjR5GOVYNJJHEAAMnnr46Qt3Ba6"
+  }
+}

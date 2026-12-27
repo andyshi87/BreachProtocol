@@ -1,0 +1,18 @@
+{
+  "type": "text-to-image",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_mn8wC8vvgX2H5vuE8lAZxaxiDHevyA2q/output_00a5dd2832784c369809ac687917e775.png"
+  ],
+  "prompt_used": "Original stylized semi-realistic low-poly hero shooter character key art, faceted hard-surface armor with matte painted metal, tactical industrial sci-fi design, dark slate and gunmetal base palette, restrained cold cyan rim light and warm amber practical light, soft atmospheric haze, strong readable silhouette, cinematic PC game character-select portrait. No text, no letters, no signage, no logo, no watermark, no UI, no frame, no extra limbs, no deformed hands, no duplicate character, no collage. Fictional East Asian woman in her early thirties, warm composed expression, dark hair in a loose practical braid, a few light freckles. Field support suit in off-white grey, deep charcoal and emerald green modular armor plates, a compact backpack with two softly glowing green medical canisters, a slim beacon emitter clipped at her waist, no red cross and no religious symbols. She holds a compact cylindrical healing beacon device upright in one hand at chest level, the other hand relaxed, body turned slightly left, eyes looking just off camera. Three-quarter body, camera at chest height. Out-of-focus dark field station behind her, gentle emerald green practical light on the left, cold steel-blue light on the right, thin clean mist. Character accent color is emerald green.",
+  "raw": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_mn8wC8vvgX2H5vuE8lAZxaxiDHevyA2q/output_00a5dd2832784c369809ac687917e775.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797784575,
+    "task_id": "task_mn8wC8vvgX2H5vuE8lAZxaxiDHevyA2q"
+  }
+}

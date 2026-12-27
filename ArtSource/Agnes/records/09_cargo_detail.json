@@ -1,0 +1,18 @@
+{
+  "type": "text-to-image",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_lIaxKiMRN0zeWTMDyhKUXtEBzTjjgF29/output_08e897081f5e4cc388a3c11fa7b8c2e6.png"
+  ],
+  "prompt_used": "Seamless tileable heavy cargo crate shell detail texture, neutral medium gray painted steel, industrial diamond tread plate pattern blended with broad reinforced frame lines, recessed rivets, edge wear, matte coating, low contrast. Orthographic top-down or front view, flat even diffuse lighting, no perspective, no cast shadows, neutral grayscale values so the texture can be color-tinted in engine, fills the entire square frame edge to edge, abstract seamless repeating material tile, centered composition, no border, no vignette, no text, no letters, no numbers, no symbols, no logo, no watermark, no UI, no objects, no people.",
+  "raw": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_lIaxKiMRN0zeWTMDyhKUXtEBzTjjgF29/output_08e897081f5e4cc388a3c11fa7b8c2e6.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797785174,
+    "task_id": "task_lIaxKiMRN0zeWTMDyhKUXtEBzTjjgF29"
+  }
+}

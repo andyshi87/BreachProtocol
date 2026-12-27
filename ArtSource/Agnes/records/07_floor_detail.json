@@ -1,0 +1,18 @@
+{
+  "type": "text-to-image",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_ftPt3UKfTlXEjMC1U1fh5CY1WIlEI6eA/output_bc1ddb4639c44190880922e861590f53.png"
+  ],
+  "prompt_used": "Seamless tileable industrial floor detail texture, dark neutral gray sealed concrete and steel deck panels, large square modular plates separated by thin recessed expansion seams, four small recessed bolt heads per plate, fine aggregate grain, faint worn traffic scuffs and restrained cracks, matte surface, low contrast. Orthographic top-down or front view, flat even diffuse lighting, no perspective, no cast shadows, neutral grayscale values so the texture can be color-tinted in engine, fills the entire square frame edge to edge, abstract seamless repeating material tile, centered composition, no border, no vignette, no text, no letters, no numbers, no symbols, no logo, no watermark, no UI, no objects, no people.",
+  "raw": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_ftPt3UKfTlXEjMC1U1fh5CY1WIlEI6eA/output_bc1ddb4639c44190880922e861590f53.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797785154,
+    "task_id": "task_ftPt3UKfTlXEjMC1U1fh5CY1WIlEI6eA"
+  }
+}

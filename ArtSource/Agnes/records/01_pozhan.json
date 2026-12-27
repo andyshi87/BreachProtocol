@@ -1,0 +1,19 @@
+﻿{
+  "type": "text-to-image",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_zYRddREOeQpdNNDwEwCygvorZ7OuUSjK/output_1fd0adc2383f484bbd9c443fbc533000.png"
+  ],
+  "prompt_used": "Original stylized semi-realistic low-poly hero shooter character key art, fictional East Asian man in his late twenties, short black hair, a small old burn scar on one cheek, focused confident expression, athletic build. Asymmetric compact assault exosuit in charcoal graphite and scorched orange ceramic plates over black technical fabric, one reinforced left forearm gauntlet with a compact incendiary grenade breech, a small orange status light, utility belt, no helmet. He holds a compact futuristic grenade-launcher device diagonally across his chest in a relaxed ready pose. Three-quarter body, camera at chest height, body turned slightly left, head looking just off camera. Out-of-focus dark industrial training hall background, warm orange heat haze and a few drifting embers on the left, cold blue steel corridor on the right. Faceted hard-surface armor, matte painted metal, tactical industrial sci-fi design, dark slate and gunmetal base palette, restrained cold cyan rim light, warm amber practical light, soft atmospheric haze, strong readable silhouette, cinematic PC game character-select portrait. No text, no letters, no signage, no logo, no watermark, no UI, no frame, no extra limbs, no deformed hands, no duplicate character, no collage, no helmet covering face.",
+  "raw": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_zYRddREOeQpdNNDwEwCygvorZ7OuUSjK/output_1fd0adc2383f484bbd9c443fbc533000.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1797784512,
+    "task_id": "task_zYRddREOeQpdNNDwEwCygvorZ7OuUSjK"
+  }
+}
+

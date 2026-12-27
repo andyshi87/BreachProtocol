@@ -1,0 +1,24 @@
+{
+  "id": "boss_eclipse_warden",
+  "generated_at": "2026-12-23T18:21:35.663891+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "2K",
+  "ratio": "3:4",
+  "prompt_used": "Original stylized semi-realistic low-poly sci-fi boss portrait key art for a first-person hero shooter, faceted hard-surface armor with matte painted metal, dark slate and gunmetal base palette, restrained violet rim light, soft atmospheric haze, strong readable silhouette, cinematic PC game boss dossier portrait. A towering, imposing masked warden in heavy violet-black obsidian armor, standing full body in the center, feet fully visible, frontal three-quarter stance. A tall asymmetric crown-shaped enclosed helmet with narrow glowing violet visor slits, no exposed face. A brilliant purple eclipse energy core in the center of the chest. Two overlapping translucent violet-white orbital halo discs mounted behind the shoulders like an eclipse astrolabe. Sharp outward-flaring layered pauldrons with compact shoulder rail cannons, heavy gauntlets, angular greaves. Dark blue-violet industrial eclipse gate background with thin violet light strips, distant fog, faceted steel ribs. Cool violet key light, cold silver rim light, restrained cyan fill. Heroic low camera angle at waist height, complete head-to-toe figure, no cropping, no extra limbs, no duplicate character. No text, no letters, no signage, no logo, no watermark, no UI, no frame, no collage.\n\nNo readable text, no letters, no watermark, no logo, no UI, no border, no collage, no cropped feet, no extra limbs.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_WrHW4tszzxlBa7FFi5oCTDqc6Xq96brF/output_a5e54ccbec8849a98452c7934303a8de.png"
+  ],
+  "raw_file": "ArtSource/Agnes/raw/boss_eclipse_warden.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_WrHW4tszzxlBa7FFi5oCTDqc6Xq96brF/output_a5e54ccbec8849a98452c7934303a8de.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1798050096,
+    "task_id": "task_WrHW4tszzxlBa7FFi5oCTDqc6Xq96brF"
+  }
+}
