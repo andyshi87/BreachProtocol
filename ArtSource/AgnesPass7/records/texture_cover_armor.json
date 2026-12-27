@@ -1,0 +1,24 @@
+{
+  "id": "texture_cover_armor",
+  "generated_at": "2026-12-23T07:59:53.446248+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "1K",
+  "ratio": "1:1",
+  "prompt_used": "Top-down orthographic seamless tileable game material texture of neutral slate-grey armored industrial cover crates, modular painted steel shell panels, shallow reinforcing ribs, recessed service hatches, rows of flush rivets, compact lifting handles, restrained corner wear and faint grime near joints, matte powder-coated finish with soft worn highlights, even diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable micro-detail, no strong directional light, no cast shadows, no perspective, no borders, no people, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.\n\nNo readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no colored lights, no collage.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_i0KIqAnVNvt6jUqxPYrv01T0K5RfUvep/output_096697f4bb924d7ea1b468c12dfdadc0.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass7/raw/texture_cover_armor_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_i0KIqAnVNvt6jUqxPYrv01T0K5RfUvep/output_096697f4bb924d7ea1b468c12dfdadc0.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1798012794,
+    "task_id": "task_i0KIqAnVNvt6jUqxPYrv01T0K5RfUvep"
+  }
+}

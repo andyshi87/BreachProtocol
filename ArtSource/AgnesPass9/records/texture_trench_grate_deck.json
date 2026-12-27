@@ -1,0 +1,24 @@
+{
+  "id": "texture_trench_grate_deck",
+  "generated_at": "2026-12-23T13:24:52.018805+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "1K",
+  "ratio": "1:1",
+  "prompt_used": "Top-down orthographic seamless tileable game material texture of neutral blue-grey industrial service walkway grating, heavy rectangular load-bearing grates, shallow recessed drainage channels, bolted access covers, narrow ventilation slots, small flush fasteners, restrained damp staining near seams, matte coated steel and composite finish with soft worn highlights, even diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable geometry, no strong directional light, no cast shadows, no perspective, no borders, no people, no machinery, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.\n\nNo readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machinery, no colored lights, no collage.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_1qBMkceHmZJoR0x6xPrC3vGhOJY84Vtd/output_1078639e13a3403fbc9fc2682672aa45.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass9/raw/texture_trench_grate_deck_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_1qBMkceHmZJoR0x6xPrC3vGhOJY84Vtd/output_1078639e13a3403fbc9fc2682672aa45.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1798032293,
+    "task_id": "task_1qBMkceHmZJoR0x6xPrC3vGhOJY84Vtd"
+  }
+}

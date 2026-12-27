@@ -1,0 +1,24 @@
+{
+  "id": "texture_platform_deck",
+  "generated_at": "2026-12-23T08:00:04.424750+00:00",
+  "base_url": "https://api.agnes-ai.cn",
+  "model": "agnes-image-2.5-flash",
+  "size": "1K",
+  "ratio": "1:1",
+  "prompt_used": "Top-down orthographic seamless tileable game material texture of neutral gunmetal-grey central platform deck, large modular heavy steel deck plates, bold shallow anti-slip tread, thick perimeter frame strips, recessed access covers, compact corner bolts, narrow drainage slots, restrained scuffing along plate edges, satin industrial coating with soft worn highlights, even diffuse studio illumination, uniform mid-grey values for game-engine tinting, crisp readable structure at both close and long distance, no strong directional light, no cast shadows, no perspective, no borders, no people, no machinery, no text, no letters, no numbers, no logos, no symbols, no colored lights, no collage.\n\nNo readable text, no letters, no numbers, no logo, no watermark, no UI, no border, no perspective, no strong shadows, no people, no machinery, no colored lights, no collage.",
+  "urls": [
+    "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_ziDqnEOpXqcCqCrxC7Hr6sKv3XpTk1rF/output_464855035b5242dc87e91dfcef3a80fd.png"
+  ],
+  "raw_file": "ArtSource/AgnesPass7/raw/texture_platform_deck_raw.png",
+  "response": {
+    "data": [
+      {
+        "url": "https://cos-platform-outputs.agnes-ai.cn/images/t2i/task_ziDqnEOpXqcCqCrxC7Hr6sKv3XpTk1rF/output_464855035b5242dc87e91dfcef3a80fd.png",
+        "b64_json": "",
+        "revised_prompt": ""
+      }
+    ],
+    "created": 1798012805,
+    "task_id": "task_ziDqnEOpXqcCqCrxC7Hr6sKv3XpTk1rF"
+  }
+}
