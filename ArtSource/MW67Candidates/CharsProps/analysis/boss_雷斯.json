@@ -1,0 +1,823 @@
+{
+ "file": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\无标题.blend",
+ "objects": [
+  {
+   "name": "M_Reis_220_3P_HD.ao",
+   "type": "ARMATURE",
+   "parent": null,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.4293,
+    0.5546,
+    1.7063
+   ],
+   "bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_1",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "Weapon_RightHand_Joint",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightArmTwist",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "Bone055",
+    "Bone057",
+    "Bone056",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftForeArmTwist_2",
+    "LeftForeArmTwist_1",
+    "LeftHand",
+    "LeftHandThumb1",
+    "LeftHandThumb2",
+    "LeftHandThumb3",
+    "Weapon_LeftHand_Joint",
+    "LeftInHandRing",
+    "LeftHandRing1",
+    "LeftHandRing2",
+    "LeftHandRing3",
+    "LeftInHandPinky",
+    "LeftHandPinky1",
+    "LeftHandPinky2",
+    "LeftHandPinky3",
+    "LeftHandMiddle1",
+    "LeftHandMiddle2",
+    "LeftHandMiddle3",
+    "LeftHandIndex1",
+    "LeftHandIndex2",
+    "LeftHandIndex3",
+    "LeftArmTwist",
+    "Bone020",
+    "Bone021",
+    "Bone035",
+    "Bone022",
+    "Bone023",
+    "Bone024",
+    "Bone025",
+    "Bone037",
+    "Bone026",
+    "Bone027",
+    "Bone016",
+    "Bone017",
+    "Bone036",
+    "Bone018",
+    "Bone019",
+    "Bone012",
+    "Bone013",
+    "Bone039",
+    "Bone014",
+    "Bone015",
+    "Bone008",
+    "Bone009",
+    "Bone038",
+    "Bone010",
+    "Bone011",
+    "Bone040",
+    "Bone042",
+    "Bone043",
+    "Bone041",
+    "Bone044",
+    "Bone046",
+    "Bone047",
+    "Bone045",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "Bone029",
+    "Bone028",
+    "b_IK_Hand_Root",
+    "b_IK_Gun",
+    "b_IK_Hand_R",
+    "b_IK_Hand_L",
+    "Camera_Root",
+    "Camera_Joint",
+    "b_IK_Foot_Root",
+    "b_IK_Foot_L",
+    "b_IK_Foot_R"
+   ]
+  },
+  {
+   "name": "M_Reis_220_3P_HD.mo",
+   "type": "MESH",
+   "parent": "M_Reis_220_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.2666,
+    0.354,
+    0.5555
+   ],
+   "verts": 9013,
+   "tris": 16396,
+   "materials": [
+    "VM_HDCharacter_skin_Master_V2_Inst.001"
+   ],
+   "vertex_groups": 88,
+   "modifiers": [
+    "ARMATURE",
+    "NODES"
+   ],
+   "uv_layers": [
+    "UV_SINGLE"
+   ]
+  },
+  {
+   "name": "M_Reis_220_3P_HD.mo.001",
+   "type": "MESH",
+   "parent": "M_Reis_220_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.5339,
+    0.3835,
+    1.1037
+   ],
+   "verts": 7788,
+   "tris": 13333,
+   "materials": [
+    "材质.015"
+   ],
+   "vertex_groups": 88,
+   "modifiers": [
+    "ARMATURE",
+    "NODES"
+   ],
+   "uv_layers": [
+    "UV_SINGLE"
+   ]
+  },
+  {
+   "name": "M_Reis_220_3P_HD.mo.002",
+   "type": "MESH",
+   "parent": "M_Reis_220_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.3934,
+    0.4727,
+    0.6271
+   ],
+   "verts": 6892,
+   "tris": 11022,
+   "materials": [
+    "材质.013"
+   ],
+   "vertex_groups": 88,
+   "modifiers": [
+    "ARMATURE",
+    "NODES"
+   ],
+   "uv_layers": [
+    "UV_SINGLE"
+   ]
+  },
+  {
+   "name": "M_Reis_220_3P_HD.mo.003",
+   "type": "MESH",
+   "parent": "M_Reis_220_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.85,
+    0.3733,
+    0.806
+   ],
+   "verts": 4836,
+   "tris": 7560,
+   "materials": [
+    "材质.014"
+   ],
+   "vertex_groups": 88,
+   "modifiers": [
+    "ARMATURE",
+    "NODES"
+   ],
+   "uv_layers": [
+    "UV_SINGLE"
+   ]
+  },
+  {
+   "name": "M_Reis_220_3P_HD.mo.004",
+   "type": "MESH",
+   "parent": "M_Reis_220_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.2037,
+    0.1683,
+    0.4148
+   ],
+   "verts": 11024,
+   "tris": 9446,
+   "materials": [
+    "VM_HDCharacter_Hair_Master_V2_Inst.001"
+   ],
+   "vertex_groups": 88,
+   "modifiers": [
+    "ARMATURE",
+    "NODES"
+   ],
+   "uv_layers": [
+    "UV_SINGLE"
+   ]
+  },
+  {
+   "name": "摄像机",
+   "type": "CAMERA",
+   "parent": null,
+   "location": [
+    -6.3249,
+    -3.9248,
+    1.1363
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "actions": [],
+ "images": [
+  {
+   "name": "F_Head_Faces_Face_HS_BOSS03_C.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\F_Head_Faces_Face_HS_BOSS03_C.tga"
+  },
+  {
+   "name": "F_Head_Faces_Face_HS_BOSS03_MRA.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\F_Head_Faces_Face_HS_BOSS03_MRA.tga"
+  },
+  {
+   "name": "F_Head_Faces_Face_HS_BOSS03_N.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\F_Head_Faces_Face_HS_BOSS03_N.tga"
+  },
+  {
+   "name": "F_HS_Lower_BOSS03_C.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\F_HS_Lower_BOSS03_C.tga"
+  },
+  {
+   "name": "F_HS_Lower_BOSS03_MRA.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\F_HS_Lower_BOSS03_MRA.tga"
+  },
+  {
+   "name": "F_HS_Lower_BOSS03_N.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\F_HS_Lower_BOSS03_N.tga"
+  },
+  {
+   "name": "F_HS_Upper_BOSS03_C.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\F_HS_Upper_BOSS03_C.tga"
+  },
+  {
+   "name": "F_HS_Upper_BOSS03_MRA.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\F_HS_Upper_BOSS03_MRA.tga"
+  },
+  {
+   "name": "F_HS_Upper_BOSS03_N.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\F_HS_Upper_BOSS03_N.tga"
+  },
+  {
+   "name": "HDRI_Hen-Mpumalanga_Veld_4k.hdr",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\HDR贴图750张超清HDRI环境贴图全景天空预设设计素材HDR天空新品(2)\\HDRI Sky\\HDR Forst\\HDRI_Hen-Mpumalanga_Veld_4k.hdr"
+  },
+  {
+   "name": "iris08_leftEye_nml.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\iris08_leftEye_nml.tga"
+  },
+  {
+   "name": "M_Bottom_REIS_New_220_MRA.png",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Bottom_REIS_New_220_MRA.png"
+  },
+  {
+   "name": "M_DT_BOSS05_Body_C.png",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_DT_BOSS05_Body_C.png"
+  },
+  {
+   "name": "M_DT_BOSS05_Body_MRA.png",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_DT_BOSS05_Body_MRA.png"
+  },
+  {
+   "name": "M_DT_BOSS05_Body_N.png",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_DT_BOSS05_Body_N.png"
+  },
+  {
+   "name": "M_DT_BOSS05_Coat_C.png",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_DT_BOSS05_Coat_C.png"
+  },
+  {
+   "name": "M_DT_BOSS05_Coat_MRA.png",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_DT_BOSS05_Coat_MRA.png"
+  },
+  {
+   "name": "M_DT_BOSS05_Coat_N.png",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_DT_BOSS05_Coat_N.png"
+  },
+  {
+   "name": "M_DT_BOSS05_Head_C.png",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_DT_BOSS05_Head_C.png"
+  },
+  {
+   "name": "M_DT_BOSS05_Head_CSAR.png",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_DT_BOSS05_Head_CSAR.png"
+  },
+  {
+   "name": "M_DT_BOSS05_Head_MRA.png",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_DT_BOSS05_Head_MRA.png"
+  },
+  {
+   "name": "M_DT_Maurice_205_C.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_DT_Maurice_205_C.tga"
+  },
+  {
+   "name": "M_DT_Maurice_205_MRA.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_DT_Maurice_205_MRA.tga"
+  },
+  {
+   "name": "M_DT_Maurice_205_N.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_DT_Maurice_205_N.tga"
+  },
+  {
+   "name": "M_Head_DT_Maurice_205_C.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Head_DT_Maurice_205_C.tga"
+  },
+  {
+   "name": "M_Head_DT_Maurice_205_MRA.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Head_DT_Maurice_205_MRA.tga"
+  },
+  {
+   "name": "M_Head_DT_Maurice_205_N.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Head_DT_Maurice_205_N.tga"
+  },
+  {
+   "name": "M_Head_Faces_Face_REIS_New_220_C.png",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Head_Faces_Face_REIS_New_220_C.png"
+  },
+  {
+   "name": "M_Head_Faces_Face_REIS_New_220_M.png",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Head_Faces_Face_REIS_New_220_M.png"
+  },
+  {
+   "name": "M_Head_Faces_Face_REIS_New_220_N.png",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Head_Faces_Face_REIS_New_220_N.png"
+  },
+  {
+   "name": "M_HS_Romytheus_Face_C.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_HS_Romytheus_Face_C.tga"
+  },
+  {
+   "name": "M_HS_Romytheus_Face_CSAR.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_HS_Romytheus_Face_CSAR.tga"
+  },
+  {
+   "name": "M_HS_Romytheus_Face_N.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_HS_Romytheus_Face_N.tga"
+  },
+  {
+   "name": "M_HS_Romytheus_Hair_IDRA.png",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_HS_Romytheus_Hair_IDRA.png"
+  },
+  {
+   "name": "M_HS_Romytheus_Hair_IDRA.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_HS_Romytheus_Hair_IDRA.tga"
+  },
+  {
+   "name": "M_HS_Romytheus_Lower_C.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_HS_Romytheus_Lower_C.tga"
+  },
+  {
+   "name": "M_HS_Romytheus_Lower_MRA.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_HS_Romytheus_Lower_MRA.tga"
+  },
+  {
+   "name": "M_HS_Romytheus_Lower_N.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_HS_Romytheus_Lower_N.tga"
+  },
+  {
+   "name": "M_HS_Romytheus_Upper_C.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_HS_Romytheus_Upper_C.tga"
+  },
+  {
+   "name": "M_HS_Romytheus_Upper_MRA.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_HS_Romytheus_Upper_MRA.tga"
+  },
+  {
+   "name": "M_HS_Romytheus_Upper_N.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_HS_Romytheus_Upper_N.tga"
+  },
+  {
+   "name": "M_Upper_Clothes_Clothes_REIE_New_220_C.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.tga"
+  },
+  {
+   "name": "M_Upper_Clothes_Overcoat_REIS_New_220_C.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.tga"
+  },
+  {
+   "name": "M_Upper_Clothes_Overcoat_REIS_New_220_M.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_M.tga"
+  },
+  {
+   "name": "M_Upper_Clothes_Overcoat_REIS_New_220_N.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.tga"
+  },
+  {
+   "name": "M_Upper_DT_Maurice_205_C.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Upper_DT_Maurice_205_C.tga"
+  },
+  {
+   "name": "M_Upper_DT_Maurice_205_MRA.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Upper_DT_Maurice_205_MRA.tga"
+  },
+  {
+   "name": "M_Upper_DT_Maurice_205_N.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Upper_DT_Maurice_205_N.tga"
+  },
+  {
+   "name": "M_Upper_TV_AV_HS_BOSS03_C.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Upper_TV_AV_HS_BOSS03_C.tga"
+  },
+  {
+   "name": "M_Upper_TV_AV_HS_BOSS03_MRA.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Upper_TV_AV_HS_BOSS03_MRA.tga"
+  },
+  {
+   "name": "M_Upper_TV_AV_HS_BOSS03_N.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\M_Upper_TV_AV_HS_BOSS03_N.tga"
+  },
+  {
+   "name": "Render Result",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": ""
+  },
+  {
+   "name": "scleraBright_albedo_2k.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\scleraBright_albedo_2k.tga"
+  },
+  {
+   "name": "T_EyeIrisBaseColor.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\T_EyeIrisBaseColor.tga"
+  },
+  {
+   "name": "T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": "//..\\..\\..\\blender工程\\三角洲\\boss全\\textures\\T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga"
+  }
+ ]
+}

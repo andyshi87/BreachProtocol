@@ -1,0 +1,1593 @@
+{
+ "file": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\无标题.blend",
+ "objects": [
+  {
+   "name": "DT_FireFlamer_01_3P_HD.ao",
+   "type": "ARMATURE",
+   "parent": null,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.4293,
+    0.4013,
+    1.7063
+   ],
+   "bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_1",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "Weapon_RightHand_Joint",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightArmTwist",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftForeArmTwist_2",
+    "LeftForeArmTwist_1",
+    "LeftHand",
+    "LeftHandThumb1",
+    "LeftHandThumb2",
+    "LeftHandThumb3",
+    "Weapon_LeftHand_Joint",
+    "LeftInHandRing",
+    "LeftHandRing1",
+    "LeftHandRing2",
+    "LeftHandRing3",
+    "LeftInHandPinky",
+    "LeftHandPinky1",
+    "LeftHandPinky2",
+    "LeftHandPinky3",
+    "LeftHandMiddle1",
+    "LeftHandMiddle2",
+    "LeftHandMiddle3",
+    "LeftHandIndex1",
+    "LeftHandIndex2",
+    "LeftHandIndex3",
+    "LeftArmTwist",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "b_IK_Hand_Root",
+    "b_IK_Gun",
+    "b_IK_Hand_R",
+    "b_IK_Hand_L",
+    "Camera_Root",
+    "Camera_Joint",
+    "b_IK_Foot_Root",
+    "b_IK_Foot_L",
+    "b_IK_Foot_R"
+   ]
+  },
+  {
+   "name": "DT_FireFlamer_01_3P_HD.mo",
+   "type": "MESH",
+   "parent": "DT_FireFlamer_01_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.405,
+    0.5298,
+    1.8209
+   ],
+   "verts": 11421,
+   "tris": 20228,
+   "materials": [
+    "材质.008"
+   ],
+   "vertex_groups": 58,
+   "modifiers": [
+    "ARMATURE"
+   ],
+   "uv_layers": [
+    "UV_SINGLE"
+   ]
+  },
+  {
+   "name": "DT_RPGer_01_3P_HD",
+   "type": "ARMATURE",
+   "parent": null,
+   "location": [
+    -10.0222,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.4999,
+    0.4542,
+    1.8753
+   ],
+   "bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_1",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "Weapon_RightHand_Joint",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightArmTwist",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftForeArmTwist_2",
+    "LeftForeArmTwist_1",
+    "LeftHand",
+    "LeftHandThumb1",
+    "LeftHandThumb2",
+    "LeftHandThumb3",
+    "Weapon_LeftHand_Joint",
+    "LeftInHandRing",
+    "LeftHandRing1",
+    "LeftHandRing2",
+    "LeftHandRing3",
+    "LeftInHandPinky",
+    "LeftHandPinky1",
+    "LeftHandPinky2",
+    "LeftHandPinky3",
+    "LeftHandMiddle1",
+    "LeftHandMiddle2",
+    "LeftHandMiddle3",
+    "LeftHandIndex1",
+    "LeftHandIndex2",
+    "LeftHandIndex3",
+    "LeftArmTwist",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "b_IK_Hand_Root",
+    "b_IK_Gun",
+    "b_IK_Hand_R",
+    "b_IK_Hand_L",
+    "Camera_Root",
+    "Camera_Joint",
+    "b_IK_Foot_Root",
+    "b_IK_Foot_L",
+    "b_IK_Foot_R"
+   ]
+  },
+  {
+   "name": "DT_RPGer_01_3P_HD.001",
+   "type": "MESH",
+   "parent": "DT_RPGer_01_3P_HD",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.3939,
+    0.6196,
+    2.0314
+   ],
+   "verts": 16437,
+   "tris": 24246,
+   "materials": [
+    "材质.002"
+   ],
+   "vertex_groups": 75,
+   "modifiers": [
+    "ARMATURE"
+   ],
+   "uv_layers": [
+    "UVMap",
+    "UVMap.001"
+   ]
+  },
+  {
+   "name": "DT_Shield_01_3P_HD.ao",
+   "type": "ARMATURE",
+   "parent": null,
+   "location": [
+    -3.6174,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.4293,
+    0.4013,
+    1.7063
+   ],
+   "bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_1",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "Weapon_RightHand_Joint",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightArmTwist",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftForeArmTwist_2",
+    "LeftForeArmTwist_1",
+    "LeftHand",
+    "LeftHandThumb1",
+    "LeftHandThumb2",
+    "LeftHandThumb3",
+    "Weapon_LeftHand_Joint",
+    "LeftInHandRing",
+    "LeftHandRing1",
+    "LeftHandRing2",
+    "LeftHandRing3",
+    "LeftInHandPinky",
+    "LeftHandPinky1",
+    "LeftHandPinky2",
+    "LeftHandPinky3",
+    "LeftHandMiddle1",
+    "LeftHandMiddle2",
+    "LeftHandMiddle3",
+    "LeftHandIndex1",
+    "LeftHandIndex2",
+    "LeftHandIndex3",
+    "LeftArmTwist",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "b_IK_Hand_Root",
+    "b_IK_Gun",
+    "b_IK_Hand_R",
+    "b_IK_Hand_L",
+    "Camera_Root",
+    "Camera_Joint",
+    "b_IK_Foot_Root",
+    "b_IK_Foot_L",
+    "b_IK_Foot_R"
+   ]
+  },
+  {
+   "name": "DT_Shield_01_3P_HD.mo",
+   "type": "MESH",
+   "parent": "DT_Shield_01_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.2658,
+    0.1235,
+    0.1836
+   ],
+   "verts": 247,
+   "tris": 384,
+   "materials": [
+    "材质.006"
+   ],
+   "vertex_groups": 58,
+   "modifiers": [
+    "ARMATURE"
+   ],
+   "uv_layers": [
+    "UV_SINGLE"
+   ]
+  },
+  {
+   "name": "DT_Shield_01_3P_HD.mo.001",
+   "type": "MESH",
+   "parent": "DT_Shield_01_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.3999,
+    0.4963,
+    1.8231
+   ],
+   "verts": 12842,
+   "tris": 22735,
+   "materials": [
+    "材质.005"
+   ],
+   "vertex_groups": 58,
+   "modifiers": [
+    "ARMATURE"
+   ],
+   "uv_layers": [
+    "UV_SINGLE"
+   ]
+  },
+  {
+   "name": "DT_sniper_01_3P_HD.ao",
+   "type": "ARMATURE",
+   "parent": null,
+   "location": [
+    -1.8785,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.4293,
+    0.4013,
+    1.7063
+   ],
+   "bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_1",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "Weapon_RightHand_Joint",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightArmTwist",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftForeArmTwist_2",
+    "LeftForeArmTwist_1",
+    "LeftHand",
+    "LeftHandThumb1",
+    "LeftHandThumb2",
+    "LeftHandThumb3",
+    "Weapon_LeftHand_Joint",
+    "LeftInHandRing",
+    "LeftHandRing1",
+    "LeftHandRing2",
+    "LeftHandRing3",
+    "LeftInHandPinky",
+    "LeftHandPinky1",
+    "LeftHandPinky2",
+    "LeftHandPinky3",
+    "LeftHandMiddle1",
+    "LeftHandMiddle2",
+    "LeftHandMiddle3",
+    "LeftHandIndex1",
+    "LeftHandIndex2",
+    "LeftHandIndex3",
+    "LeftArmTwist",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "b_IK_Hand_Root",
+    "b_IK_Gun",
+    "b_IK_Hand_R",
+    "b_IK_Hand_L",
+    "Camera_Root",
+    "Camera_Joint",
+    "b_IK_Foot_Root",
+    "b_IK_Foot_L",
+    "b_IK_Foot_R"
+   ]
+  },
+  {
+   "name": "DT_sniper_01_3P_HD.mo",
+   "type": "MESH",
+   "parent": "DT_sniper_01_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.3985,
+    0.5378,
+    1.8009
+   ],
+   "verts": 12779,
+   "tris": 23125,
+   "materials": [
+    "材质.007"
+   ],
+   "vertex_groups": 58,
+   "modifiers": [
+    "ARMATURE"
+   ],
+   "uv_layers": [
+    "UV_SINGLE",
+    "EXTRAUVS0"
+   ]
+  },
+  {
+   "name": "HS_FireFlamer_01_3P_HD.ao",
+   "type": "ARMATURE",
+   "parent": null,
+   "location": [
+    -6.8171,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.4293,
+    0.4013,
+    1.7063
+   ],
+   "bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_1",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "Weapon_RightHand_Joint",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightArmTwist",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftForeArmTwist_2",
+    "LeftForeArmTwist_1",
+    "LeftHand",
+    "LeftHandThumb1",
+    "LeftHandThumb2",
+    "LeftHandThumb3",
+    "Weapon_LeftHand_Joint",
+    "LeftInHandRing",
+    "LeftHandRing1",
+    "LeftHandRing2",
+    "LeftHandRing3",
+    "LeftInHandPinky",
+    "LeftHandPinky1",
+    "LeftHandPinky2",
+    "LeftHandPinky3",
+    "LeftHandMiddle1",
+    "LeftHandMiddle2",
+    "LeftHandMiddle3",
+    "LeftHandIndex1",
+    "LeftHandIndex2",
+    "LeftHandIndex3",
+    "LeftArmTwist",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "b_IK_Hand_Root",
+    "b_IK_Gun",
+    "b_IK_Hand_R",
+    "b_IK_Hand_L",
+    "Camera_Root",
+    "Camera_Joint",
+    "b_IK_Foot_Root",
+    "b_IK_Foot_L",
+    "b_IK_Foot_R"
+   ]
+  },
+  {
+   "name": "HS_FireFlamer_01_3P_HD.mo",
+   "type": "MESH",
+   "parent": "HS_FireFlamer_01_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.3995,
+    0.5987,
+    1.8232
+   ],
+   "verts": 10577,
+   "tris": 17730,
+   "materials": [
+    "材质"
+   ],
+   "vertex_groups": 58,
+   "modifiers": [
+    "ARMATURE"
+   ],
+   "uv_layers": [
+    "UV_SINGLE"
+   ]
+  },
+  {
+   "name": "M_DT_Heavy_Armor_215_3P_HD.ao",
+   "type": "ARMATURE",
+   "parent": null,
+   "location": [
+    -5.2713,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.4293,
+    0.4013,
+    1.7063
+   ],
+   "bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_1",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "Weapon_RightHand_Joint",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightArmTwist",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftForeArmTwist_2",
+    "LeftForeArmTwist_1",
+    "LeftHand",
+    "LeftHandThumb1",
+    "LeftHandThumb2",
+    "LeftHandThumb3",
+    "Weapon_LeftHand_Joint",
+    "LeftInHandRing",
+    "LeftHandRing1",
+    "LeftHandRing2",
+    "LeftHandRing3",
+    "LeftInHandPinky",
+    "LeftHandPinky1",
+    "LeftHandPinky2",
+    "LeftHandPinky3",
+    "LeftHandMiddle1",
+    "LeftHandMiddle2",
+    "LeftHandMiddle3",
+    "LeftHandIndex1",
+    "LeftHandIndex2",
+    "LeftHandIndex3",
+    "LeftArmTwist",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "b_IK_Hand_Root",
+    "b_IK_Gun",
+    "b_IK_Hand_R",
+    "b_IK_Hand_L",
+    "Camera_Root",
+    "Camera_Joint",
+    "b_IK_Foot_Root",
+    "b_IK_Foot_L",
+    "b_IK_Foot_R"
+   ]
+  },
+  {
+   "name": "M_DT_Heavy_Armor_215_3P_HD.mo",
+   "type": "MESH",
+   "parent": "M_DT_Heavy_Armor_215_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.3973,
+    0.7173,
+    1.8006
+   ],
+   "verts": 27292,
+   "tris": 39842,
+   "materials": [
+    "材质.004"
+   ],
+   "vertex_groups": 58,
+   "modifiers": [
+    "ARMATURE"
+   ],
+   "uv_layers": [
+    "UV_SINGLE",
+    "EXTRAUVS0"
+   ]
+  },
+  {
+   "name": "M_DT_Heavy_Armor_215_3P_HD.mo.001",
+   "type": "MESH",
+   "parent": "M_DT_Heavy_Armor_215_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.6412,
+    0.5233,
+    0.6912
+   ],
+   "verts": 1464,
+   "tris": 1952,
+   "materials": [
+    "材质.003"
+   ],
+   "vertex_groups": 58,
+   "modifiers": [
+    "ARMATURE"
+   ],
+   "uv_layers": [
+    "UV_SINGLE",
+    "EXTRAUVS0"
+   ]
+  },
+  {
+   "name": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.ao",
+   "type": "ARMATURE",
+   "parent": null,
+   "location": [
+    0.0,
+    0.0193,
+    1.7035
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.0,
+    0.1316,
+    0.1653
+   ],
+   "bones": [
+    "head_UP",
+    "head_UP01"
+   ]
+  },
+  {
+   "name": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.mo",
+   "type": "MESH",
+   "parent": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0237
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.2972,
+    0.3528,
+    0.3041
+   ],
+   "verts": 6025,
+   "tris": 8119,
+   "materials": [
+    "材质.010"
+   ],
+   "vertex_groups": 1,
+   "modifiers": [
+    "ARMATURE"
+   ],
+   "uv_layers": [
+    "UV_SINGLE"
+   ]
+  },
+  {
+   "name": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.mo.001",
+   "type": "MESH",
+   "parent": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0237
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.2578,
+    0.1428,
+    0.1756
+   ],
+   "verts": 236,
+   "tris": 228,
+   "materials": [
+    "材质.011",
+    "材质.012"
+   ],
+   "vertex_groups": 1,
+   "modifiers": [
+    "ARMATURE",
+    "NODES"
+   ],
+   "uv_layers": [
+    "UV_SINGLE"
+   ]
+  },
+  {
+   "name": "M_HS_Heavy_Armor_216_3P_HD.ao",
+   "type": "ARMATURE",
+   "parent": null,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.5014,
+    1.2499,
+    2.1423
+   ],
+   "bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "C301LauncherScoket",
+    "RightForeArmTwist_1",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "Weapon_RightHand_Joint",
+    "WeaponPoint",
+    "RightWeaponSocket",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightArmTwist",
+    "Armband_Joint",
+    "Assault_C302_JetSystem_R01",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "HeadSocket",
+    "HeadBuff",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftForeArmTwist_2",
+    "Watch",
+    "Trail01",
+    "Trail02",
+    "LeftForeArmTwist_1",
+    "LeftHand",
+    "LeftHandThumb1",
+    "LeftHandThumb2",
+    "LeftHandThumb3",
+    "Weapon_LeftHand_Joint",
+    "LeftInHandPinkySocket",
+    "LeftWeaponSocket",
+    "LeftInHandRing",
+    "LeftHandRing1",
+    "LeftHandRing2",
+    "LeftHandRing3",
+    "LeftInHandPinky",
+    "LeftHandPinky1",
+    "LeftHandPinky2",
+    "LeftHandPinky3",
+    "LeftHandMiddle1",
+    "LeftHandMiddle2",
+    "LeftHandMiddle3",
+    "LeftHandIndex1",
+    "LeftHandIndex2",
+    "LeftHandIndex3",
+    "LeftHandClipSocket",
+    "LeftArmTwist",
+    "Assault_C302_JetSystem_L01",
+    "Weapon_BackL_Joint",
+    "Weapon_BackR_Joint",
+    "LeftShoulderSocket",
+    "Necklace_Joint",
+    "LeftUpLegEffect",
+    "LeftUpLegEffect2",
+    "RightUpLegEffect",
+    "RightUpLegEffect2",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "b_IK_Hand_Root",
+    "b_IK_Gun",
+    "b_IK_Hand_R",
+    "b_IK_Hand_L",
+    "Camera_Root",
+    "Camera_Joint",
+    "b_IK_Foot_Root",
+    "b_IK_Foot_L",
+    "b_IK_Foot_R",
+    "OverheadSocket",
+    "Eye Socket",
+    "Efx",
+    "EFX_Tinwork"
+   ]
+  },
+  {
+   "name": "M_HS_Heavy_Armor_216_3P_HD.mo",
+   "type": "MESH",
+   "parent": "M_HS_Heavy_Armor_216_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.3933,
+    0.4981,
+    0.8898
+   ],
+   "verts": 7091,
+   "tris": 9623,
+   "materials": [
+    "材质.010"
+   ],
+   "vertex_groups": 58,
+   "modifiers": [
+    "ARMATURE"
+   ],
+   "uv_layers": [
+    "UV_SINGLE"
+   ]
+  },
+  {
+   "name": "M_HS_Heavy_Armor_216_3P_HD.mo.001",
+   "type": "MESH",
+   "parent": "M_HS_Heavy_Armor_216_3P_HD.ao",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.3786,
+    0.6786,
+    1.8216
+   ],
+   "verts": 19144,
+   "tris": 29194,
+   "materials": [
+    "材质.009"
+   ],
+   "vertex_groups": 58,
+   "modifiers": [
+    "ARMATURE",
+    "NODES"
+   ],
+   "uv_layers": [
+    "UV_SINGLE"
+   ]
+  },
+  {
+   "name": "Raid_DT_FixedBody_01_3P_HD",
+   "type": "ARMATURE",
+   "parent": null,
+   "location": [
+    -8.2435,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.4998,
+    0.4542,
+    1.8753
+   ],
+   "bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_1",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "Weapon_RightHand_Joint",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightArmTwist",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftForeArmTwist_2",
+    "LeftForeArmTwist_1",
+    "LeftHand",
+    "LeftHandThumb1",
+    "LeftHandThumb2",
+    "LeftHandThumb3",
+    "Weapon_LeftHand_Joint",
+    "LeftInHandRing",
+    "LeftHandRing1",
+    "LeftHandRing2",
+    "LeftHandRing3",
+    "LeftInHandPinky",
+    "LeftHandPinky1",
+    "LeftHandPinky2",
+    "LeftHandPinky3",
+    "LeftHandMiddle1",
+    "LeftHandMiddle2",
+    "LeftHandMiddle3",
+    "LeftHandIndex1",
+    "LeftHandIndex2",
+    "LeftHandIndex3",
+    "LeftArmTwist",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "b_IK_Hand_Root",
+    "b_IK_Gun",
+    "b_IK_Hand_R",
+    "b_IK_Hand_L",
+    "Camera_Root",
+    "Camera_Joint",
+    "b_IK_Foot_Root",
+    "b_IK_Foot_L",
+    "b_IK_Foot_R"
+   ]
+  },
+  {
+   "name": "Raid_DT_FixedBody_01_3P_HD.001",
+   "type": "MESH",
+   "parent": "Raid_DT_FixedBody_01_3P_HD",
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.3965,
+    0.492,
+    1.8136
+   ],
+   "verts": 59936,
+   "tris": 27096,
+   "materials": [
+    "材质.001"
+   ],
+   "vertex_groups": 75,
+   "modifiers": [
+    "ARMATURE"
+   ],
+   "uv_layers": [
+    "UVMap",
+    "UVMap.001"
+   ]
+  },
+  {
+   "name": "棱角球",
+   "type": "MESH",
+   "parent": null,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.9021,
+    2.0,
+    2.0
+   ],
+   "verts": 42,
+   "tris": 80,
+   "materials": [],
+   "vertex_groups": 0,
+   "modifiers": [],
+   "uv_layers": [
+    "UV 贴图"
+   ]
+  },
+  {
+   "name": "棱角球.001",
+   "type": "MESH",
+   "parent": null,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    1.9021,
+    2.0,
+    2.0
+   ],
+   "verts": 42,
+   "tris": 80,
+   "materials": [],
+   "vertex_groups": 0,
+   "modifiers": [],
+   "uv_layers": [
+    "UV 贴图"
+   ]
+  }
+ ],
+ "actions": [],
+ "images": [
+  {
+   "name": "DT_assaulter_01_C_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\DT_assaulter_01_C_HD.png"
+  },
+  {
+   "name": "DT_assaulter_01_N_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\DT_assaulter_01_N_HD.png"
+  },
+  {
+   "name": "DT_assaulter_01_S_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\DT_assaulter_01_S_HD.png"
+  },
+  {
+   "name": "DT_FireFlamer_01_173_C_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\DT_FireFlamer_01_173_C_HD.tga"
+  },
+  {
+   "name": "DT_FireFlamer_01_173_M_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\DT_FireFlamer_01_173_M_HD.tga"
+  },
+  {
+   "name": "DT_FireFlamer_01_173_N_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\DT_FireFlamer_01_173_N_HD.tga"
+  },
+  {
+   "name": "DT_Heavy_Armor_215_C_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\DT_Heavy_Armor_215_C_HD.tga"
+  },
+  {
+   "name": "DT_Heavy_Armor_215_M_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\DT_Heavy_Armor_215_M_HD.tga"
+  },
+  {
+   "name": "DT_Heavy_Armor_215_N_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\DT_Heavy_Armor_215_N_HD.tga"
+  },
+  {
+   "name": "DT_Heavy_Armor_215A_C_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\DT_Heavy_Armor_215A_C_HD.tga"
+  },
+  {
+   "name": "DT_Heavy_Armor_215A_M_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\DT_Heavy_Armor_215A_M_HD.tga"
+  },
+  {
+   "name": "DT_Heavy_Armor_215A_N_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\DT_Heavy_Armor_215A_N_HD.tga"
+  },
+  {
+   "name": "HS_FireFlamer_C_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\HS_FireFlamer_C_HD.tga"
+  },
+  {
+   "name": "HS_FireFlamer_MRO_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\HS_FireFlamer_MRO_HD.tga"
+  },
+  {
+   "name": "HS_FireFlamer_N_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\HS_FireFlamer_N_HD.tga"
+  },
+  {
+   "name": "HS_Heavy_Armor_216_a_C_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\HS_Heavy_Armor_216_a_C_HD.png"
+  },
+  {
+   "name": "HS_Heavy_Armor_216_a_M_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\HS_Heavy_Armor_216_a_M_HD.png"
+  },
+  {
+   "name": "HS_Heavy_Armor_216_a_N_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\HS_Heavy_Armor_216_a_N_HD.png"
+  },
+  {
+   "name": "HS_Heavy_Armor_216_C_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\HS_Heavy_Armor_216_C_HD.png"
+  },
+  {
+   "name": "HS_Heavy_Armor_216_M_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\HS_Heavy_Armor_216_M_HD.png"
+  },
+  {
+   "name": "HS_Heavy_Armor_216_N_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\HS_Heavy_Armor_216_N_HD.png"
+  },
+  {
+   "name": "M_DT_sniper_01_172_C_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\M_DT_sniper_01_172_C_HD.tga"
+  },
+  {
+   "name": "M_DT_sniper_01_172_M_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\M_DT_sniper_01_172_M_HD.tga"
+  },
+  {
+   "name": "M_DT_sniper_01_172_N_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\M_DT_sniper_01_172_N_HD.tga"
+  },
+  {
+   "name": "M_Upper_Clothes_Clothes_DT_Shield_01_175_C_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\M_Upper_Clothes_Clothes_DT_Shield_01_175_C_HD.tga"
+  },
+  {
+   "name": "M_Upper_Clothes_Clothes_DT_Shield_01_175_M_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\M_Upper_Clothes_Clothes_DT_Shield_01_175_M_HD.tga"
+  },
+  {
+   "name": "M_Upper_Clothes_Clothes_DT_Shield_01_175_N_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\M_Upper_Clothes_Clothes_DT_Shield_01_175_N_HD.tga"
+  },
+  {
+   "name": "Raid_DT_FixedBody_01_3P_C.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\Raid_DT_FixedBody_01_3P_C.png"
+  },
+  {
+   "name": "Raid_DT_FixedBody_01_3P_MRA.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\Raid_DT_FixedBody_01_3P_MRA.png"
+  },
+  {
+   "name": "Raid_DT_FixedBody_01_3P_N.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false,
+   "filepath": "//textures\\Raid_DT_FixedBody_01_3P_N.png"
+  },
+  {
+   "name": "Render Result",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false,
+   "filepath": ""
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "file": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\saiyide.fbx",
+ "size_mb": 62.65,
+ "mesh_count": 3,
+ "armature_count": 1,
+ "total_verts": 32214,
+ "total_polys": 52874,
+ "total_tris": 52874,
+ "bounds": {
+  "min": [
+   -0.6894,
+   -0.2849,
+   -0.0
+  ],
+  "max": [
+   0.7047,
+   0.239,
+   1.808
+  ],
+  "size": [
+   1.3941,
+   0.5239,
+   1.8081
+  ]
+ },
+ "armatures": [
+  {
+   "name": "M_DT_Maurice_205_3P_HD.ao",
+   "bone_count": 75,
+   "sample_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_1",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "Weapon_RightHand_Joint",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightArmTwist",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftForeArmTwist_2",
+    "LeftForeArmTwist_1",
+    "LeftHand",
+    "LeftHandThumb1",
+    "LeftHandThumb2",
+    "LeftHandThumb3",
+    "Weapon_LeftHand_Joint",
+    "LeftInHandRing",
+    "LeftHandRing1"
+   ]
+  }
+ ],
+ "actions": [],
+ "objects": [
+  {
+   "name": "M_DT_Maurice_205_3P_HD.mo",
+   "verts": 5380,
+   "polys": 9087,
+   "tris": 9087,
+   "materials": [
+    {
+     "name": "材质.007",
+     "images": [
+      {
+       "name": "M_Head_DT_Maurice_205_C.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Head_DT_Maurice_205_C.tga"
+      },
+      {
+       "name": "M_Head_DT_Maurice_205_N.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Head_DT_Maurice_205_N.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "M_DT_Maurice_205_3P_HD.ao"
+  },
+  {
+   "name": "M_DT_Maurice_205_3P_HD.mo.001",
+   "verts": 14138,
+   "polys": 24951,
+   "tris": 24951,
+   "materials": [
+    {
+     "name": "材质.006",
+     "images": [
+      {
+       "name": "M_DT_Maurice_205_C.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_Maurice_205_C.tga"
+      },
+      {
+       "name": "M_DT_Maurice_205_N.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_Maurice_205_N.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "M_DT_Maurice_205_3P_HD.ao"
+  },
+  {
+   "name": "M_DT_Maurice_205_3P_HD.mo.002",
+   "verts": 12696,
+   "polys": 18836,
+   "tris": 18836,
+   "materials": [
+    {
+     "name": "材质.005",
+     "images": [
+      {
+       "name": "M_Upper_DT_Maurice_205_C.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_DT_Maurice_205_C.tga"
+      },
+      {
+       "name": "M_Upper_DT_Maurice_205_N.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_DT_Maurice_205_N.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "M_DT_Maurice_205_3P_HD.ao"
+  }
+ ],
+ "images": [
+  {
+   "name": "M_DT_Maurice_205_C.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_Maurice_205_C.tga",
+   "packed": true
+  },
+  {
+   "name": "M_DT_Maurice_205_N.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_Maurice_205_N.tga",
+   "packed": true
+  },
+  {
+   "name": "M_Head_DT_Maurice_205_C.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Head_DT_Maurice_205_C.tga",
+   "packed": true
+  },
+  {
+   "name": "M_Head_DT_Maurice_205_N.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Head_DT_Maurice_205_N.tga",
+   "packed": true
+  },
+  {
+   "name": "M_Upper_DT_Maurice_205_C.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_DT_Maurice_205_C.tga",
+   "packed": true
+  },
+  {
+   "name": "M_Upper_DT_Maurice_205_N.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_DT_Maurice_205_N.tga",
+   "packed": true
+  }
+ ]
+}

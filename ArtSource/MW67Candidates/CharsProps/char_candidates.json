@@ -1,0 +1,878 @@
+{
+  "generated": "2026-12-26",
+  "scope": "MW67 角色 / 首领 / 近战武器 / 小型道具候选盘点（只读源素材；产出仅写入 BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps）",
+  "output_root": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps",
+  "source_root": "D:\\图形资产\\MW67\\三角洲人物模型",
+  "game_reference": {
+    "project": "G:\\AI work\\GAME\\BreachProtocolUnity（Unity 2022.3.62f3c1 + URP 14.0.12）",
+    "enemy_kind_enum": [
+      "Assault",
+      "Rifleman",
+      "Heavy",
+      "Boss",
+      "FlameRaider",
+      "FrostBruiser",
+      "ShockStalker"
+    ],
+    "boss_patterns_cn": {
+      "Breacher": "破城者",
+      "MoltenOverlord": "熔核主宰",
+      "StormMarshal": "天穹执政官",
+      "EclipseWarden": "星蚀典狱长"
+    },
+    "baseline_models": {
+      "enemy_assault": {
+        "tris": 16628,
+        "size_m": [
+          1.0778,
+          1.1297,
+          2.14
+        ],
+        "actions": [
+          "Idle",
+          "Run",
+          "Fire",
+          "Hit"
+        ]
+      },
+      "enemy_melee": {
+        "tris": 15628,
+        "size_m": [
+          1.0539,
+          1.0555,
+          2.1321
+        ],
+        "actions": [
+          "Idle",
+          "Run",
+          "Fire",
+          "Hit"
+        ]
+      },
+      "boss_storm_marshal": {
+        "tris": 19700,
+        "size_m": [
+          1.3728,
+          1.485,
+          2.27
+        ],
+        "actions": [
+          "Idle",
+          "Run",
+          "Fire",
+          "Hit"
+        ]
+      }
+    },
+    "code_hooks": [
+      "EnemyController.PlayVisualClip 播放 Idle/Run/Fire/Hit",
+      "EnemyController.BuildMeleePresentation 查找 Arm.R / Arm.L / Arm.R_end / Arm.L_end 并创建 MeleeRightRig / MeleeLeftRig / MeleeRightMount / MeleeLeftMount",
+      "ModelLibrary 按材质槽名映射世界材质"
+    ]
+  },
+  "exported": [
+    {
+      "id": "Melee_WaterInkKnife",
+      "kind": "近战武器",
+      "fbx": "exported\\Melee_WaterInkKnife.fbx",
+      "preview": "previews\\Melee_WaterInkKnife.png",
+      "bytes": 1626076,
+      "tris": 6504,
+      "verts": 6526,
+      "size_blender_xyz_m": [
+        0.0658,
+        0.72,
+        0.118
+      ],
+      "size_unity_xyz_m": [
+        0.0658,
+        0.118,
+        0.72
+      ],
+      "bounds_blender_min": [
+        -0.0329,
+        -0.558,
+        -0.059
+      ],
+      "bounds_blender_max": [
+        0.0329,
+        0.162,
+        0.059
+      ],
+      "pivot_and_axes": "握柄中心为原点；刀尖朝 Blender -Y（对应 Unity 本地 +Z，+0.558m），柄尾朝 -Z（-0.162m）；刀身厚 0.066m 沿本地 X，宽 0.118m 沿本地 Y。",
+      "uv_channels": [
+        "uv_0",
+        "uv_1",
+        "uv_2",
+        "uv_3"
+      ],
+      "material": "MW67_WaterInkKnife（FBX 内已接 BaseColor + Normal；MRA 未接线，留给 Unity 侧按通道解包）",
+      "textures": [
+        {
+          "role": "BaseColor(sRGB)",
+          "file": "exported\\Textures\\Melee_WaterInkKnife_BaseColor.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 4273121
+        },
+        {
+          "role": "Normal(切线空间)",
+          "file": "exported\\Textures\\Melee_WaterInkKnife_Normal.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 2935254
+        },
+        {
+          "role": "MRA(遮罩,未接线)",
+          "file": "exported\\Textures\\Melee_WaterInkKnife_MRA.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 4536823
+        }
+      ],
+      "source": "staging\\水墨小刀\\小刀.fbx（源：水墨小刀.zip，11.68MB；源网格 mesh_360，无骨骼/无动画，6526 顶点/6504 三角面）",
+      "transform_note": "源长轴 15.615 单位、位于 Z≈409；导出时旋转并缩放 0.0461095 到总长 0.72m、握柄中心归零，无减面。",
+      "stay_in_repo": "仅本地 ArtSource 候选区，未复制进 Assets/。"
+    },
+    {
+      "id": "Prop_Helmet_HeavyArmor216",
+      "kind": "场景/装备道具（重装头盔）",
+      "fbx": "exported\\Prop_Helmet_HeavyArmor216.fbx",
+      "preview": "previews\\Prop_Helmet_HeavyArmor216.png",
+      "bytes": 461244,
+      "tris": 6494,
+      "tris_source": 8119,
+      "decimate_ratio": 0.8,
+      "verts": 5063,
+      "size_blender_xyz_m": [
+        0.2972,
+        0.3528,
+        0.3042
+      ],
+      "size_unity_xyz_m": [
+        0.2972,
+        0.3042,
+        0.3528
+      ],
+      "bounds_blender_min": [
+        -0.1486,
+        -0.1764,
+        0.0
+      ],
+      "bounds_blender_max": [
+        0.1486,
+        0.1764,
+        0.3042
+      ],
+      "pivot_and_axes": "底面中心（X/Y 居中，Z 最低点=0）；直立朝 +Z，正面朝 Blender -Y（Unity +Z）。",
+      "uv_channels": [
+        "UV_SINGLE"
+      ],
+      "material": "MW67_Helmet216（FBX 内已接 BaseColor + Normal；M 贴图未接线）",
+      "textures": [
+        {
+          "role": "BaseColor(sRGB)",
+          "file": "exported\\Textures\\Prop_Helmet_HeavyArmor216_BaseColor.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 3244999
+        },
+        {
+          "role": "Normal(切线空间)",
+          "file": "exported\\Textures\\Prop_Helmet_HeavyArmor216_Normal.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 7017894
+        },
+        {
+          "role": "M(遮罩,未接线)",
+          "file": "exported\\Textures\\Prop_Helmet_HeavyArmor216_M.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 5171601
+        }
+      ],
+      "source": "小兵7个.fbx → 对象 M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.mo（场景/装备道具（重装头盔））",
+      "note": "源 8119 三角面，Decimate 0.8 后 6494 三角面；保留 1 套 UV。"
+    },
+    {
+      "id": "Prop_HelmetVisor216",
+      "kind": "场景小件（面罩/挡片，源无贴图）",
+      "fbx": "exported\\Prop_HelmetVisor216.fbx",
+      "preview": "previews\\Prop_HelmetVisor216.png",
+      "bytes": 35356,
+      "tris": 228,
+      "tris_source": 228,
+      "decimate_ratio": 1.0,
+      "verts": 236,
+      "size_blender_xyz_m": [
+        0.2578,
+        0.1428,
+        0.1756
+      ],
+      "size_unity_xyz_m": [
+        0.2578,
+        0.1756,
+        0.1428
+      ],
+      "bounds_blender_min": [
+        -0.1289,
+        -0.0714,
+        0.0
+      ],
+      "bounds_blender_max": [
+        0.1289,
+        0.0714,
+        0.1756
+      ],
+      "pivot_and_axes": "底面中心（X/Y 居中，Z 最低点=0）；直立朝 +Z。",
+      "uv_channels": [
+        "UV_SINGLE"
+      ],
+      "material": "MW67_HelmetVisor216（纯色，Metallic 0.5 / Roughness 0.42）",
+      "textures": [],
+      "source": "小兵7个.fbx → 对象 M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.mo.001（场景小件（面罩/挡片，源无贴图））",
+      "note": "源 228 三角面，未减面；FBX 材质槽无任何贴图，预览为浅钢灰纯色。"
+    },
+    {
+      "id": "Prop_ShieldPlate",
+      "kind": "场景小件（弧形盾板/护板，源无贴图）",
+      "fbx": "exported\\Prop_ShieldPlate.fbx",
+      "preview": "previews\\Prop_ShieldPlate.png",
+      "bytes": 38940,
+      "tris": 384,
+      "tris_source": 384,
+      "decimate_ratio": 1.0,
+      "verts": 247,
+      "size_blender_xyz_m": [
+        0.2658,
+        0.1235,
+        0.1836
+      ],
+      "size_unity_xyz_m": [
+        0.2658,
+        0.1836,
+        0.1235
+      ],
+      "bounds_blender_min": [
+        -0.1329,
+        -0.0618,
+        -0.0
+      ],
+      "bounds_blender_max": [
+        0.1329,
+        0.0618,
+        0.1836
+      ],
+      "pivot_and_axes": "底面中心（X/Y 居中，Z 最低点=0）；直立朝 +Z。",
+      "uv_channels": [
+        "UV_SINGLE"
+      ],
+      "material": "MW67_ShieldPlate（纯色，Metallic 0.5 / Roughness 0.42）",
+      "textures": [],
+      "source": "小兵7个.fbx → 对象 DT_Shield_01_3P_HD.mo（场景小件（弧形盾板/护板，源无贴图））",
+      "note": "源 384 三角面，未减面；FBX 材质槽无任何贴图，预览为浅钢灰纯色。"
+    }
+  ],
+  "analyzed_not_exported": {
+    "soldiers_fbx": {
+      "file": "干员+boss+小兵模型\\小兵模型\\小兵7个.fbx",
+      "size_mb": 152.86,
+      "tris": 224500,
+      "verts": 185491,
+      "meshes": 13,
+      "armatures": 9,
+      "actions": 0,
+      "note": "单文件内 9 套骨架 / 13 个网格并排摆放；8 套全身或半身变体 + 1 套头盔附件；贴图 22 张 2048×2048 打包在 FBX 内，另有同名散图在 干员+boss+小兵模型\\小兵模型\\textures\\。全部无内置动画，骨骼为 Mixamo 命名（Root/Hips/Spine/RightShoulder/RightArm/RightHand…），与现有 EnemyController 需要的 Arm.R/Arm.L 不一致。",
+      "variants": [
+        {
+          "armature": "DT_FireFlamer_01_3P_HD.ao",
+          "label": "火焰喷射兵（全身）",
+          "bones": 101,
+          "tris": 20227,
+          "height_m": 1.821,
+          "x_range": [
+            -0.704,
+            0.701
+          ],
+          "meshes": [
+            {
+              "name": "DT_FireFlamer_01_3P_HD.mo",
+              "tris": 20227
+            }
+          ],
+          "textures_cn": [
+            "DT_FireFlamer_01_173_C_HD.tga",
+            "DT_FireFlamer_01_173_N_HD.tga"
+          ],
+          "actions": 0
+        },
+        {
+          "armature": "DT_RPGer_01_3P_HD",
+          "label": "火箭筒兵（全身）",
+          "bones": 101,
+          "tris": 24246,
+          "height_m": 2.031,
+          "x_range": [
+            -10.719,
+            -9.325
+          ],
+          "meshes": [
+            {
+              "name": "DT_RPGer_01_3P_HD.001",
+              "tris": 24246
+            }
+          ],
+          "textures_cn": [
+            "DT_assaulter_01_C_HD.png",
+            "DT_assaulter_01_N_HD.png"
+          ],
+          "actions": 0
+        },
+        {
+          "armature": "DT_Shield_01_3P_HD.ao",
+          "label": "盾兵（全身 22735 面 + 小盾片 384 面）",
+          "bones": 101,
+          "tris": 23119,
+          "height_m": 1.823,
+          "x_range": [
+            -4.317,
+            -2.917
+          ],
+          "meshes": [
+            {
+              "name": "DT_Shield_01_3P_HD.mo",
+              "tris": 384
+            },
+            {
+              "name": "DT_Shield_01_3P_HD.mo.001",
+              "tris": 22735
+            }
+          ],
+          "textures_cn": [
+            "M_Upper_Clothes_Clothes_DT_Shield_01_175_C_HD.tga",
+            "M_Upper_Clothes_Clothes_DT_Shield_01_175_N_HD.tga"
+          ],
+          "actions": 0
+        },
+        {
+          "armature": "DT_sniper_01_3P_HD.ao",
+          "label": "狙击手（全身）",
+          "bones": 101,
+          "tris": 23125,
+          "height_m": 1.801,
+          "x_range": [
+            -2.578,
+            -1.179
+          ],
+          "meshes": [
+            {
+              "name": "DT_sniper_01_3P_HD.mo",
+              "tris": 23125
+            }
+          ],
+          "textures_cn": [
+            "M_DT_sniper_01_172_C_HD.tga",
+            "M_DT_sniper_01_172_N_HD.tga"
+          ],
+          "actions": 0
+        },
+        {
+          "armature": "HS_FireFlamer_01_3P_HD.ao",
+          "label": "头盔/头部变体火焰兵（全身）",
+          "bones": 101,
+          "tris": 17729,
+          "height_m": 1.824,
+          "x_range": [
+            -7.517,
+            -6.118
+          ],
+          "meshes": [
+            {
+              "name": "HS_FireFlamer_01_3P_HD.mo",
+              "tris": 17729
+            }
+          ],
+          "textures_cn": [
+            "HS_FireFlamer_C_HD.tga",
+            "HS_FireFlamer_N_HD.tga"
+          ],
+          "actions": 0
+        },
+        {
+          "armature": "M_DT_Heavy_Armor_215_3P_HD.ao",
+          "label": "重甲 215（全身 39842 面 + 腿挂件 1952 面）",
+          "bones": 101,
+          "tris": 41794,
+          "height_m": 1.8,
+          "x_range": [
+            -5.971,
+            -4.574
+          ],
+          "meshes": [
+            {
+              "name": "M_DT_Heavy_Armor_215_3P_HD.mo",
+              "tris": 39842
+            },
+            {
+              "name": "M_DT_Heavy_Armor_215_3P_HD.mo.001",
+              "tris": 1952
+            }
+          ],
+          "textures_cn": [
+            "DT_Heavy_Armor_215_C_HD.tga",
+            "DT_Heavy_Armor_215_N_HD.tga",
+            "DT_Heavy_Armor_215A_C_HD.tga"
+          ],
+          "actions": 0
+        },
+        {
+          "armature": "M_HS_Heavy_Armor_216_3P_HD.ao",
+          "label": "重甲 216（本体 29194 面 + 半身甲 9623 面）",
+          "bones": 149,
+          "tris": 38817,
+          "height_m": 1.822,
+          "x_range": [
+            -0.697,
+            0.697
+          ],
+          "meshes": [
+            {
+              "name": "M_HS_Heavy_Armor_216_3P_HD.mo",
+              "tris": 9623
+            },
+            {
+              "name": "M_HS_Heavy_Armor_216_3P_HD.mo.001",
+              "tris": 29194
+            }
+          ],
+          "textures_cn": [
+            "HS_Heavy_Armor_216_C_HD.png",
+            "HS_Heavy_Armor_216_N_HD.png"
+          ],
+          "actions": 0
+        },
+        {
+          "armature": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.ao",
+          "label": "重甲 216 头盔附件（头盔 8119 面 + 面罩 228 面）",
+          "bones": 3,
+          "tris": 8347,
+          "height_m": 0.33,
+          "x_range": [
+            -0.149,
+            0.148
+          ],
+          "meshes": [
+            {
+              "name": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.mo",
+              "tris": 8119
+            },
+            {
+              "name": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.mo.001",
+              "tris": 228
+            }
+          ],
+          "textures_cn": [
+            "HS_Heavy_Armor_216_a_C_HD.png",
+            "HS_Heavy_Armor_216_a_N_HD.png"
+          ],
+          "actions": 0
+        },
+        {
+          "armature": "Raid_DT_FixedBody_01_3P_HD",
+          "label": "固定体全身兵（全身）",
+          "bones": 101,
+          "tris": 27096,
+          "height_m": 1.814,
+          "x_range": [
+            -8.942,
+            -7.545
+          ],
+          "meshes": [
+            {
+              "name": "Raid_DT_FixedBody_01_3P_HD.001",
+              "tris": 27096
+            }
+          ],
+          "textures_cn": [
+            "Raid_DT_FixedBody_01_3P_C.png",
+            "Raid_DT_FixedBody_01_3P_N.png"
+          ],
+          "actions": 0
+        }
+      ]
+    },
+    "bosses": [
+      {
+        "name_cn": "渡鸦",
+        "file": "boss模型\\渡鸦\\渡鸦.fbx",
+        "size_mb": 39.92,
+        "tris": 59947,
+        "verts": 51475,
+        "meshes": 6,
+        "armature": "M_DT_BOSS05_3P_HD.ao",
+        "bones": 133,
+        "actions": 0,
+        "size_m": [
+          1.3916,
+          0.4693,
+          1.8265
+        ],
+        "materials": [
+          "材质",
+          "材质.001",
+          "材质.002",
+          "材质.003",
+          "材质.004"
+        ],
+        "images": 11,
+        "mesh_tris": [
+          {
+            "name": "M_DT_BOSS05_3P_HD.mo",
+            "tris": 23311
+          },
+          {
+            "name": "M_DT_BOSS05_3P_HD.mo.001",
+            "tris": 252
+          },
+          {
+            "name": "M_DT_BOSS05_3P_HD.mo.002",
+            "tris": 3709
+          },
+          {
+            "name": "M_DT_BOSS05_3P_HD.mo.003",
+            "tris": 6459
+          },
+          {
+            "name": "M_DT_BOSS05_3P_HD.mo.004",
+            "tris": 16978
+          },
+          {
+            "name": "M_DT_BOSS05_3P_HD.mo.005",
+            "tris": 9238
+          }
+        ]
+      },
+      {
+        "name_cn": "雷斯",
+        "file": "boss模型\\雷斯\\leisi.fbx",
+        "size_mb": 77.73,
+        "tris": 57617,
+        "verts": 39553,
+        "meshes": 5,
+        "armature": "M_Reis_220_3P_HD.ao",
+        "bones": 113,
+        "actions": 0,
+        "size_m": [
+          1.3934,
+          0.5417,
+          1.8472
+        ],
+        "materials": [
+          "VM_HDCharacter_Hair_Master_V2_Inst.001",
+          "VM_HDCharacter_skin_Master_V2_Inst.001",
+          "材质.013",
+          "材质.014",
+          "材质.015"
+        ],
+        "images": 10,
+        "mesh_tris": [
+          {
+            "name": "M_Reis_220_3P_HD.mo",
+            "tris": 16396
+          },
+          {
+            "name": "M_Reis_220_3P_HD.mo.001",
+            "tris": 13333
+          },
+          {
+            "name": "M_Reis_220_3P_HD.mo.002",
+            "tris": 11022
+          },
+          {
+            "name": "M_Reis_220_3P_HD.mo.003",
+            "tris": 7560
+          },
+          {
+            "name": "M_Reis_220_3P_HD.mo.004",
+            "tris": 9306
+          }
+        ]
+      },
+      {
+        "name_cn": "博士",
+        "file": "boss模型\\博士\\boshi.fbx",
+        "size_mb": 69.27,
+        "tris": 43382,
+        "verts": 33714,
+        "meshes": 5,
+        "armature": "M_HS_Romytheus_3P_HD.ao",
+        "bones": 91,
+        "actions": 0,
+        "size_m": [
+          1.3952,
+          0.4755,
+          1.8052
+        ],
+        "materials": [
+          "材质.008",
+          "材质.009",
+          "材质.010",
+          "材质.011",
+          "材质.012"
+        ],
+        "images": 11,
+        "mesh_tris": [
+          {
+            "name": "M_HS_Romytheus_3P_HD.mo",
+            "tris": 12408
+          },
+          {
+            "name": "M_HS_Romytheus_3P_HD.mo.001",
+            "tris": 11740
+          },
+          {
+            "name": "M_HS_Romytheus_3P_HD.mo.002",
+            "tris": 384
+          },
+          {
+            "name": "M_HS_Romytheus_3P_HD.mo.003",
+            "tris": 8954
+          },
+          {
+            "name": "M_HS_Romytheus_3P_HD.mo.004",
+            "tris": 9896
+          }
+        ]
+      },
+      {
+        "name_cn": "赛医德",
+        "file": "boss模型\\赛医德\\saiyide.fbx",
+        "size_mb": 62.65,
+        "tris": 52874,
+        "verts": 32214,
+        "meshes": 3,
+        "armature": "M_DT_Maurice_205_3P_HD.ao",
+        "bones": 75,
+        "actions": 0,
+        "size_m": [
+          1.3941,
+          0.5239,
+          1.8081
+        ],
+        "materials": [
+          "材质.005",
+          "材质.006",
+          "材质.007"
+        ],
+        "images": 6,
+        "mesh_tris": [
+          {
+            "name": "M_DT_Maurice_205_3P_HD.mo",
+            "tris": 9087
+          },
+          {
+            "name": "M_DT_Maurice_205_3P_HD.mo.001",
+            "tris": 24951
+          },
+          {
+            "name": "M_DT_Maurice_205_3P_HD.mo.002",
+            "tris": 18836
+          }
+        ]
+      },
+      {
+        "name_cn": "老太",
+        "file": "boss模型\\老太\\laotai.fbx",
+        "size_mb": 81.67,
+        "tris": 47064,
+        "verts": 36531,
+        "meshes": 5,
+        "armature": "F_HS_BOSS03_HD.ao",
+        "bones": 75,
+        "actions": 0,
+        "size_m": [
+          1.3236,
+          0.4378,
+          1.8199
+        ],
+        "materials": [
+          "材质",
+          "材质.001",
+          "材质.002",
+          "材质.003",
+          "材质.004"
+        ],
+        "images": 11,
+        "mesh_tris": [
+          {
+            "name": "F_HS_BOSS03_HD.mo",
+            "tris": 7776
+          },
+          {
+            "name": "F_HS_BOSS03_HD.mo.001",
+            "tris": 7544
+          },
+          {
+            "name": "F_HS_BOSS03_HD.mo.002",
+            "tris": 12000
+          },
+          {
+            "name": "F_HS_BOSS03_HD.mo.003",
+            "tris": 10745
+          },
+          {
+            "name": "F_HS_BOSS03_HD.mo.004",
+            "tris": 8999
+          }
+        ]
+      }
+    ],
+    "knife_source": {
+      "zip": "水墨小刀.zip（11.68MB）",
+      "extracted": "staging\\水墨小刀\\（小刀.fbx 492KB、小刀.obj 777KB、3 张 2048×2048 PNG）+ 探查报告 analysis\\melee_knife.json",
+      "other_zips": {
+        "水墨云图.zip": "263.6MB，仅核对中央目录（含 水墨云图无骨骼\\水墨云图.fbx 5.66MB、水墨云图.blend 104.6MB 等），未提取未探查",
+        "基础干员（无深蓝）.zip": "2033MB，仅核对中央目录，未解压",
+        "蚀金玫瑰.zip": "1288MB，仅核对中央目录，未解压"
+      }
+    },
+    "boss_textures_note": "5 个 Boss 目录各自带 textures\\ 子目录（约 70 个文件，其中大量文件名重复，疑为合集倾倒）；每个 Boss 的 FBX 内已打包 6～11 张 2048×2048 贴图，重挂材质时可直接从 FBX 取用。"
+  },
+  "recommended_mapping": {
+    "disclaimer": "依据文件名语义、骨架数量、面数与游戏 EnemyKind / BossPattern 枚举给出；外观契合度未逐个渲染确认，属建议而非结论。",
+    "enemies": [
+      {
+        "game": "FlameRaider",
+        "candidate": "DT_FireFlamer_01_3P_HD",
+        "tris": 20227,
+        "height_m": 1.821,
+        "scale_to_2.14m": 1.18,
+        "priority": "高：同名直配；右手炽焰长刃（原程序化 0.62m 方块刃）可换 Melee_WaterInkKnife"
+      },
+      {
+        "game": "Assault",
+        "candidate": "DT_RPGer_01_3P_HD",
+        "tris": 24246,
+        "height_m": 2.031,
+        "scale_to_2.14m": 1.05,
+        "priority": "高"
+      },
+      {
+        "game": "Rifleman",
+        "candidate": "DT_sniper_01_3P_HD",
+        "tris": 23125,
+        "height_m": 1.801,
+        "scale_to_2.14m": 1.19,
+        "priority": "中"
+      },
+      {
+        "game": "Heavy",
+        "candidate": "M_HS_Heavy_Armor_216_3P_HD（全身 29194 面 + 半身甲 9623 面；头盔可用 Prop_Helmet_HeavyArmor216）",
+        "tris": 38817,
+        "height_m": 1.822,
+        "scale_to_2.14m": 1.17,
+        "priority": "高"
+      },
+      {
+        "game": "Heavy 备选",
+        "candidate": "M_DT_Heavy_Armor_215_3P_HD",
+        "tris": 41794,
+        "height_m": 1.8,
+        "scale_to_2.14m": 1.19,
+        "priority": "中（三角面最多，需减面）"
+      },
+      {
+        "game": "FrostBruiser",
+        "candidate": "HS_FireFlamer_01_3P_HD",
+        "tris": 17729,
+        "height_m": 1.824,
+        "scale_to_2.14m": 1.17,
+        "priority": "低：仅体型可借，与霜甲主题不贴合"
+      },
+      {
+        "game": "ShockStalker",
+        "candidate": "Raid_DT_FixedBody_01_3P_HD",
+        "tris": 27096,
+        "height_m": 1.814,
+        "scale_to_2.14m": 1.18,
+        "priority": "低"
+      },
+      {
+        "game": "Heavy/精英盾卫",
+        "candidate": "DT_Shield_01_3P_HD",
+        "tris": 23119,
+        "height_m": 1.823,
+        "scale_to_2.14m": 1.17,
+        "priority": "低：可作持盾重装变体"
+      }
+    ],
+    "bosses": [
+      {
+        "game_pattern": "EclipseWarden（星蚀典狱长，主推）",
+        "candidate": "渡鸦（M_DT_BOSS05_3P_HD，133 骨，6 网格，59947 面）",
+        "height_m": 1.827,
+        "scale_to_2.27m": 1.24,
+        "reason": "骨架最全、贴图含 Coat（大衣）与 Head/Body 分区，主题偏暗色；仅为命名与骨架推测"
+      },
+      {
+        "game_pattern": "Breacher（破城者，主推）",
+        "candidate": "雷斯（M_Reis_220_3P_HD，113 骨，5 网格，57617 面）",
+        "height_m": 1.847,
+        "scale_to_2.27m": 1.23,
+        "reason": "骨数第二，贴图含 Overcoat / Pants / Face 分区，偏重装执法；推测"
+      },
+      {
+        "game_pattern": "MoltenOverlord（熔核主宰，主推）",
+        "candidate": "博士（M_HS_Romytheus_3P_HD，91 骨，5 网格，43382 面）",
+        "height_m": 1.805,
+        "scale_to_2.27m": 1.26,
+        "reason": "面数最低、Romytheus 属 HS 系列，可当学者型首领；推测"
+      },
+      {
+        "game_pattern": "StormMarshal（天穹执政官，主推）",
+        "candidate": "老太（F_HS_BOSS03_HD，75 骨，5 网格，47064 面）",
+        "height_m": 1.82,
+        "scale_to_2.27m": 1.25,
+        "reason": "唯一女性骨架（F_ 前缀），与现行男性重甲首领形成区分；推测"
+      },
+      {
+        "game_pattern": "第 5 名候选 / 备选",
+        "candidate": "赛医德（M_DT_Maurice_205_3P_HD，75 骨，3 网格，52874 面）",
+        "height_m": 1.808,
+        "scale_to_2.27m": 1.26,
+        "reason": "网格最整（3 块），可直接顶替任一 Boss"
+      }
+    ],
+    "melee_weapon": "Melee_WaterInkKnife：总长 0.72m，握柄中心为原点、刀尖沿本地 +Z 0.558m；可替换 FlameRaider 挂在 MeleeRightMount 下的 FlameBladeBody/FlameBladeSpine/FlameBladeGuard/FlameBladeHilt（原程序化刃身 0.62m，挂点下已有 8° 俯仰与 -38°/-12° 的 Rig 旋转），也可用于拾取物或展台陈列。",
+    "props": "Prop_Helmet_HeavyArmor216 可作补给点/陈列头盔，或重装兵替换件；Prop_HelmetVisor216（228 面）与 Prop_ShieldPlate（384 面）源模型无贴图，适合当纯色挡片/掩体小装饰。"
+  },
+  "integration_notes": [
+    "导出参数与项目现有 Tools\\blender\\build_breach_models.py 的 export_model 一致：axis_forward=-Z、axis_up=Y、apply_scale_options=FBX_SCALE_UNITS、bake_space_transform=True、path_mode=AUTO。Unity 侧本地轴向为：Blender X→Unity X（左向取反）、Blender Z→Unity Y（上）、Blender -Y→Unity +Z（前）；以上为按导出参数换算，未在 Unity 编辑器内实测。",
+    "4 个 FBX 只含 1 个静态网格、无骨骼、无动画；Unity 导入后按静态网格使用即可（勾选 Read/Write 仅在做减面或合并时需要）。",
+    "材质槽名已改为 MW67_ 前缀，不命中 ModelLibrary 现有 armor/fabric/mark 等关键字；需要在 Unity 侧用独立材质映射（按 MW67_ 前缀或按 FBX 内已接的贴图路径）。",
+    "小刀贴图 3 张、头盔贴图 3 张均为 2048×2048；建议 Unity 内按质量档压到 1024 或 512（BC7 / ASTC），MRA 按通道解包（R=金属度、G=粗糙度、B=AO 仅为通用假设，未核对源引擎通道定义）。",
+    "小刀保留 4 套 UV（uv_0～uv_3），Unity 默认用 uv0；其余 3 套如无光照图需求可在 Blender 中删除后再导出。",
+    "若要把小兵/Boss 接入 EnemyController：需要补 ① 骨骼名映射或重定向（MW67 为 Mixamo 风格 Root/Hips/Spine/RightArm/RightHand，现有代码找 Arm.R/Arm.L/Arm.R_end/Arm.L_end）② Idle/Run/Fire/Hit 四段动画（MW67 源模型全部 0 动画）③ 材质重挂（FBX 内槽名为 材质 / 材质.00x）④ 按源高缩放：小兵 1.05～1.19 倍对齐 2.13～2.14m，Boss 约 1.23～1.26 倍对齐 2.27m；缩后横向约 1.6～1.7m 宽于现有基线（1.08～1.49m），可能需收臂或调碰撞体。",
+    "小兵7个.fbx 中 Heavy_Armor_216 与 DT_FireFlamer 位于同一站位（X≈-0.7～0.7）互相重叠，拆分时按骨架归属（parent）取网格，不要按空间位置取。"
+  ],
+  "verification": {
+    "method": "scripts\\verify_exports.py 逐件重新导入 exported\\*.fbx 回读三角面、顶点、包围盒、材质与贴图路径；结果写入 analysis\\verify_exports.json",
+    "result": "4/4 通过：网格数均为 1、骨架数 0、面数与导出记录一致；小刀/头盔的 BaseColor 与 Normal 相对路径在 exported\\Textures\\ 下可解析（2048×2048）；面罩与盾板材质无贴图（与源一致）。",
+    "blender": "G:\\AI work\\GAME\\tools\\blender-4.5.18\\blender-4.5.18-windows-x64\\blender.exe（4.5.18 LTS）",
+    "not_tested": "未在 Unity 编辑器/运行时内导入或渲染；未做小兵/Boss 的导出、减面、重定向与预览。"
+  },
+  "copyright_notice": "MW67 素材为《三角洲行动》客户端提取物，版权归原权利方所有；仅可在本地做原型验证与内部评估，不得进入对外构建或发行包。正式发布前必须替换为原创或已获授权的模型与贴图。"
+}

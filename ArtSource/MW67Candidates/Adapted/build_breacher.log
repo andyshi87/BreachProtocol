@@ -1,0 +1,32 @@
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:34:15)
+Read blend: "D:\图形资产\MW67\三角洲人物模型\干员+boss+小兵模型\boss模型\雷斯\无标题.blend"
+Saved: 'G:\AI work\GAME\BreachProtocolUnity\ArtSource\MW67Candidates\Adapted\previews\breacher_idle.png'
+Time: 00:00.94 (Saving: 00:00.01)
+
+Saved: 'G:\AI work\GAME\BreachProtocolUnity\ArtSource\MW67Candidates\Adapted\previews\breacher_run.png'
+Time: 00:00.04 (Saving: 00:00.01)
+
+Saved: 'G:\AI work\GAME\BreachProtocolUnity\ArtSource\MW67Candidates\Adapted\previews\breacher_fire.png'
+Time: 00:00.04 (Saving: 00:00.02)
+
+Saved: 'G:\AI work\GAME\BreachProtocolUnity\ArtSource\MW67Candidates\Adapted\previews\breacher_hit.png'
+Time: 00:00.04 (Saving: 00:00.01)
+
+
+FBX export starting... 'G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_breacher.fbx'
+(bpy.data.armatures['M_Reis_220_3P_HD.ad'], 'POSE')
+(bpy.data.armatures['M_Reis_220_3P_HD.ad'], 'POSE')
+(bpy.data.armatures['M_Reis_220_3P_HD.ad'], 'POSE')
+(bpy.data.armatures['M_Reis_220_3P_HD.ad'], 'POSE')
+export finished in 0.8331 sec.
+
+FBX export starting... 'G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_breacher_lod1.fbx'
+(bpy.data.armatures['M_Reis_220_3P_HD.ad'], 'POSE')
+(bpy.data.armatures['M_Reis_220_3P_HD.ad'], 'POSE')
+(bpy.data.armatures['M_Reis_220_3P_HD.ad'], 'POSE')
+(bpy.data.armatures['M_Reis_220_3P_HD.ad'], 'POSE')
+export finished in 0.6707 sec.
+MW67_EXPORTED breacher tris 48311 -> 25118 / 4267 scale 1.22887
+MW67_BUILD_DONE 1
+
+Blender quit

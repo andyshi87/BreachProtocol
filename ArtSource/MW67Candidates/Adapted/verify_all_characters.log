@@ -1,0 +1,47 @@
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+MW67_VERIFY mw67_boss_breacher_lod1.fbx tris 5162 bones 148 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,GunDark,Gunmetal,Lens,MW67_BreacherFace,MW67_BreacherLower,MW67_BreacherOvercoat,MW67_BreacherUpper,Metal,Polymer,Sight weights 4
+MW67_VERIFY mw67_boss_breacher.fbx tris 28356 bones 148 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,GunDark,Gunmetal,Lens,MW67_BreacherFace,MW67_BreacherLower,MW67_BreacherOvercoat,MW67_BreacherUpper,Metal,Polymer,Sight weights 4
+MW67_VERIFY mw67_boss_eclipse_warden_lod1.fbx tris 6337 bones 186 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,Glass,GunDark,Gunmetal,MW67_EclipseBody,MW67_EclipseCoat,MW67_EclipseHead,MW67_EclipseHead.001,Metal,Polymer,Sight weights 4
+MW67_VERIFY mw67_boss_eclipse_warden.fbx tris 29848 bones 186 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,Glass,GunDark,Gunmetal,MW67_EclipseBody,MW67_EclipseCoat,MW67_EclipseHead,MW67_EclipseHead.001,Metal,Polymer,Sight weights 4
+MW67_VERIFY mw67_boss_molten_overlord_lod1.fbx tris 7193 bones 125 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,GunDark,Gunmetal,Lens,MW67_MoltenFace,MW67_MoltenLower,MW67_MoltenUpper,Metal,Polymer,Sight weights 4
+MW67_VERIFY mw67_boss_molten_overlord.fbx tris 28393 bones 125 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,GunDark,Gunmetal,Lens,MW67_MoltenFace,MW67_MoltenLower,MW67_MoltenUpper,Metal,Polymer,Sight weights 4
+MW67_VERIFY mw67_boss_standard_lod1.fbx tris 5490 bones 101 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,Glass,GunDark,Gunmetal,MW67_StandardBody,MW67_StandardHead,MW67_StandardUpper,Metal,Polymer,Sight weights 4
+MW67_VERIFY mw67_boss_standard.fbx tris 30530 bones 101 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,Glass,GunDark,Gunmetal,MW67_StandardBody,MW67_StandardHead,MW67_StandardUpper,Metal,Polymer,Sight weights 4
+MW67_VERIFY mw67_boss_storm_marshal_lod1.fbx tris 6745 bones 101 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,Armor,Glass,GunDark,Gunmetal,MW67_StormFace,MW67_StormLower,MW67_StormTV,MW67_StormUpper,Metal,Polymer weights 4
+MW67_VERIFY mw67_boss_storm_marshal.fbx tris 29474 bones 101 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,Armor,Glass,GunDark,Gunmetal,MW67_StormFace,MW67_StormLower,MW67_StormTV,MW67_StormUpper,Metal,Polymer weights 4
+MW67_VERIFY mw67_enemy_assault_lod1.fbx tris 7273 bones 101 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,Glass,GunDark,Gunmetal,MW67_Assault,Metal,Polymer,Sight weights 4
+MW67_VERIFY mw67_enemy_assault.fbx tris 25983 bones 101 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,Glass,GunDark,Gunmetal,MW67_Assault,Metal,Polymer,Sight weights 4
+MW67_VERIFY mw67_enemy_heavy_lod1.fbx tris 5424 bones 149 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,Glass,GunDark,Gunmetal,MW67_HeavyArmor,MW67_HeavyBody,Metal,Polymer,Sight weights 4
+MW67_VERIFY mw67_enemy_heavy.fbx tris 27277 bones 149 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,Glass,GunDark,Gunmetal,MW67_HeavyArmor,MW67_HeavyBody,Metal,Polymer,Sight weights 4
+MW67_VERIFY mw67_enemy_melee_flame_lod1.fbx tris 7717 bones 101 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials MW67_FlameRaider,MW67_WaterInkKnife.001 weights 4
+MW67_VERIFY mw67_enemy_melee_flame.fbx tris 21224 bones 101 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials MW67_FlameRaider,MW67_WaterInkKnife.001 weights 4
+MW67_VERIFY mw67_enemy_melee_frost_lod1.fbx tris 7686 bones 101 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials MW67_FrostBruiser,MW67_WaterInkKnife.001 weights 4
+MW67_VERIFY mw67_enemy_melee_frost.fbx tris 23583 bones 101 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials MW67_FrostBruiser,MW67_WaterInkKnife.001 weights 4
+MW67_VERIFY mw67_enemy_melee_shock_lod1.fbx tris 7159 bones 101 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials MW67_ShockStalker,MW67_WaterInkKnife.001 weights 4
+MW67_VERIFY mw67_enemy_melee_shock.fbx tris 24624 bones 101 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials MW67_ShockStalker,MW67_WaterInkKnife.001 weights 4
+MW67_VERIFY mw67_enemy_rifleman_lod1.fbx tris 6933 bones 101 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,Armor,Glass,GunDark,Gunmetal,MW67_Rifleman,Metal,Polymer weights 4
+MW67_VERIFY mw67_enemy_rifleman.fbx tris 24767 bones 101 actions MW67_Rig|MW67_Rig|Fire,MW67_Rig|MW67_Rig|Hit,MW67_Rig|MW67_Rig|Idle,MW67_Rig|MW67_Rig|Run materials Accent,Armor,Glass,GunDark,Gunmetal,MW67_Rifleman,Metal,Polymer weights 4
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:34:15)
+
+Blender quit

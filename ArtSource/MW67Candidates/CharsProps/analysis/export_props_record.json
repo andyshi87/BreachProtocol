@@ -1,0 +1,107 @@
+[
+ {
+  "id": "Prop_Helmet_HeavyArmor216",
+  "export": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\exported\\Prop_Helmet_HeavyArmor216.fbx",
+  "source": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\小兵7个.fbx",
+  "source_object": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.mo",
+  "tris_before": 8119,
+  "tris": 6494,
+  "verts": 5063,
+  "decimate_ratio": 0.8,
+  "size_blender_xyz": [
+   0.2972,
+   0.3528,
+   0.3042
+  ],
+  "bounds_min_blender": [
+   -0.1486,
+   -0.1764,
+   0.0
+  ],
+  "bounds_max_blender": [
+   0.1486,
+   0.1764,
+   0.3042
+  ],
+  "pivot": "底面中心（X/Y 居中，Z 最低点=0）",
+  "uv_layers": [
+   "UV_SINGLE"
+  ],
+  "materials": [
+   {
+    "name": "MW67_Helmet216",
+    "baseColor": "Textures/Prop_Helmet_HeavyArmor216_BaseColor.png",
+    "normal": "Textures/Prop_Helmet_HeavyArmor216_Normal.png",
+    "mra": "Textures/Prop_Helmet_HeavyArmor216_M.png"
+   }
+  ]
+ },
+ {
+  "id": "Prop_HelmetVisor216",
+  "export": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\exported\\Prop_HelmetVisor216.fbx",
+  "source": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\小兵7个.fbx",
+  "source_object": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.mo.001",
+  "tris_before": 228,
+  "tris": 228,
+  "verts": 236,
+  "decimate_ratio": 1.0,
+  "size_blender_xyz": [
+   0.2578,
+   0.1428,
+   0.1756
+  ],
+  "bounds_min_blender": [
+   -0.1289,
+   -0.0714,
+   0.0
+  ],
+  "bounds_max_blender": [
+   0.1289,
+   0.0714,
+   0.1756
+  ],
+  "pivot": "底面中心（X/Y 居中，Z 最低点=0）",
+  "uv_layers": [
+   "UV_SINGLE"
+  ],
+  "materials": [
+   {
+    "name": "MW67_HelmetVisor216"
+   }
+  ]
+ },
+ {
+  "id": "Prop_ShieldPlate",
+  "export": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\exported\\Prop_ShieldPlate.fbx",
+  "source": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\小兵7个.fbx",
+  "source_object": "DT_Shield_01_3P_HD.mo",
+  "tris_before": 384,
+  "tris": 384,
+  "verts": 247,
+  "decimate_ratio": 1.0,
+  "size_blender_xyz": [
+   0.2658,
+   0.1235,
+   0.1836
+  ],
+  "bounds_min_blender": [
+   -0.1329,
+   -0.0618,
+   0.0
+  ],
+  "bounds_max_blender": [
+   0.1329,
+   0.0618,
+   0.1836
+  ],
+  "pivot": "底面中心（X/Y 居中，Z 最低点=0）",
+  "uv_layers": [
+   "UV_SINGLE"
+  ],
+  "materials": [
+   {
+    "name": "MW67_ShieldPlate"
+   }
+  ]
+ }
+]

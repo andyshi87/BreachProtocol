@@ -1,0 +1,708 @@
+[
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_breacher_lod1.fbx",
+    "bytes": 4378268,
+    "meshes": 5,
+    "tris": 5162,
+    "materials": [
+      "Accent",
+      "GunDark",
+      "Gunmetal",
+      "Lens",
+      "MW67_BreacherFace",
+      "MW67_BreacherLower",
+      "MW67_BreacherOvercoat",
+      "MW67_BreacherUpper",
+      "Metal",
+      "Polymer",
+      "Sight"
+    ],
+    "mesh_names": [
+      "MW67_Gun_LOD1",
+      "M_Reis_220_3P_HD.mo.001_LOD1",
+      "M_Reis_220_3P_HD.mo.002_LOD1",
+      "M_Reis_220_3P_HD.mo.003_LOD1",
+      "M_Reis_220_3P_HD.mo_LOD1"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 149,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_breacher.fbx",
+    "bytes": 5908604,
+    "meshes": 5,
+    "tris": 28356,
+    "materials": [
+      "Accent",
+      "GunDark",
+      "Gunmetal",
+      "Lens",
+      "MW67_BreacherFace",
+      "MW67_BreacherLower",
+      "MW67_BreacherOvercoat",
+      "MW67_BreacherUpper",
+      "Metal",
+      "Polymer",
+      "Sight"
+    ],
+    "mesh_names": [
+      "MW67_Gun",
+      "M_Reis_220_3P_HD.mo",
+      "M_Reis_220_3P_HD.mo.001",
+      "M_Reis_220_3P_HD.mo.002",
+      "M_Reis_220_3P_HD.mo.003"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 149,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_eclipse_warden_lod1.fbx",
+    "bytes": 5405292,
+    "meshes": 5,
+    "tris": 6337,
+    "materials": [
+      "Accent",
+      "Glass",
+      "GunDark",
+      "Gunmetal",
+      "MW67_EclipseBody",
+      "MW67_EclipseCoat",
+      "MW67_EclipseHead",
+      "MW67_EclipseHead.001",
+      "Metal",
+      "Polymer",
+      "Sight"
+    ],
+    "mesh_names": [
+      "MW67_Gun_LOD1",
+      "M_DT_BOSS05_3P_HD.mo.002_LOD1",
+      "M_DT_BOSS05_3P_HD.mo.003_LOD1",
+      "M_DT_BOSS05_3P_HD.mo.005_LOD1",
+      "M_DT_BOSS05_3P_HD.mo_LOD1"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 187,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_eclipse_warden.fbx",
+    "bytes": 7448732,
+    "meshes": 5,
+    "tris": 29848,
+    "materials": [
+      "Accent",
+      "Glass",
+      "GunDark",
+      "Gunmetal",
+      "MW67_EclipseBody",
+      "MW67_EclipseCoat",
+      "MW67_EclipseHead",
+      "MW67_EclipseHead.001",
+      "Metal",
+      "Polymer",
+      "Sight"
+    ],
+    "mesh_names": [
+      "MW67_Gun",
+      "M_DT_BOSS05_3P_HD.mo",
+      "M_DT_BOSS05_3P_HD.mo.002",
+      "M_DT_BOSS05_3P_HD.mo.003",
+      "M_DT_BOSS05_3P_HD.mo.005"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 187,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_molten_overlord_lod1.fbx",
+    "bytes": 3929740,
+    "meshes": 4,
+    "tris": 7193,
+    "materials": [
+      "Accent",
+      "GunDark",
+      "Gunmetal",
+      "Lens",
+      "MW67_MoltenFace",
+      "MW67_MoltenLower",
+      "MW67_MoltenUpper",
+      "Metal",
+      "Polymer",
+      "Sight"
+    ],
+    "mesh_names": [
+      "MW67_Gun_LOD1",
+      "M_HS_Romytheus_3P_HD.mo.001_LOD1",
+      "M_HS_Romytheus_3P_HD.mo.003_LOD1",
+      "M_HS_Romytheus_3P_HD.mo_LOD1"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 126,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_molten_overlord.fbx",
+    "bytes": 5847404,
+    "meshes": 4,
+    "tris": 28393,
+    "materials": [
+      "Accent",
+      "GunDark",
+      "Gunmetal",
+      "Lens",
+      "MW67_MoltenFace",
+      "MW67_MoltenLower",
+      "MW67_MoltenUpper",
+      "Metal",
+      "Polymer",
+      "Sight"
+    ],
+    "mesh_names": [
+      "MW67_Gun",
+      "M_HS_Romytheus_3P_HD.mo",
+      "M_HS_Romytheus_3P_HD.mo.001",
+      "M_HS_Romytheus_3P_HD.mo.003"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 126,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_standard_lod1.fbx",
+    "bytes": 3136812,
+    "meshes": 4,
+    "tris": 5490,
+    "materials": [
+      "Accent",
+      "Glass",
+      "GunDark",
+      "Gunmetal",
+      "MW67_StandardBody",
+      "MW67_StandardHead",
+      "MW67_StandardUpper",
+      "Metal",
+      "Polymer",
+      "Sight"
+    ],
+    "mesh_names": [
+      "MW67_Gun_LOD1",
+      "M_DT_Maurice_205_3P_HD.mo.001_LOD1",
+      "M_DT_Maurice_205_3P_HD.mo.002_LOD1",
+      "M_DT_Maurice_205_3P_HD.mo_LOD1"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 102,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_standard.fbx",
+    "bytes": 4869212,
+    "meshes": 4,
+    "tris": 30530,
+    "materials": [
+      "Accent",
+      "Glass",
+      "GunDark",
+      "Gunmetal",
+      "MW67_StandardBody",
+      "MW67_StandardHead",
+      "MW67_StandardUpper",
+      "Metal",
+      "Polymer",
+      "Sight"
+    ],
+    "mesh_names": [
+      "MW67_Gun",
+      "M_DT_Maurice_205_3P_HD.mo",
+      "M_DT_Maurice_205_3P_HD.mo.001",
+      "M_DT_Maurice_205_3P_HD.mo.002"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 102,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_storm_marshal_lod1.fbx",
+    "bytes": 3391004,
+    "meshes": 5,
+    "tris": 6745,
+    "materials": [
+      "Accent",
+      "Armor",
+      "Glass",
+      "GunDark",
+      "Gunmetal",
+      "MW67_StormFace",
+      "MW67_StormLower",
+      "MW67_StormTV",
+      "MW67_StormUpper",
+      "Metal",
+      "Polymer"
+    ],
+    "mesh_names": [
+      "F_HS_BOSS03_HD.mo.001_LOD1",
+      "F_HS_BOSS03_HD.mo.002_LOD1",
+      "F_HS_BOSS03_HD.mo.004_LOD1",
+      "F_HS_BOSS03_HD.mo_LOD1",
+      "MW67_Gun_LOD1"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 102,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_storm_marshal.fbx",
+    "bytes": 5285500,
+    "meshes": 5,
+    "tris": 29474,
+    "materials": [
+      "Accent",
+      "Armor",
+      "Glass",
+      "GunDark",
+      "Gunmetal",
+      "MW67_StormFace",
+      "MW67_StormLower",
+      "MW67_StormTV",
+      "MW67_StormUpper",
+      "Metal",
+      "Polymer"
+    ],
+    "mesh_names": [
+      "F_HS_BOSS03_HD.mo",
+      "F_HS_BOSS03_HD.mo.001",
+      "F_HS_BOSS03_HD.mo.002",
+      "F_HS_BOSS03_HD.mo.004",
+      "MW67_Gun"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 102,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_assault_lod1.fbx",
+    "bytes": 3208924,
+    "meshes": 2,
+    "tris": 7273,
+    "materials": [
+      "Accent",
+      "Glass",
+      "GunDark",
+      "Gunmetal",
+      "MW67_Assault",
+      "Metal",
+      "Polymer",
+      "Sight"
+    ],
+    "mesh_names": [
+      "DT_RPGer_01_3P_HD.001_LOD1",
+      "MW67_Gun_LOD1"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 102,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_assault.fbx",
+    "bytes": 4769980,
+    "meshes": 2,
+    "tris": 25983,
+    "materials": [
+      "Accent",
+      "Glass",
+      "GunDark",
+      "Gunmetal",
+      "MW67_Assault",
+      "Metal",
+      "Polymer",
+      "Sight"
+    ],
+    "mesh_names": [
+      "DT_RPGer_01_3P_HD.001",
+      "MW67_Gun"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 102,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_heavy_lod1.fbx",
+    "bytes": 3914076,
+    "meshes": 3,
+    "tris": 5424,
+    "materials": [
+      "Accent",
+      "Glass",
+      "GunDark",
+      "Gunmetal",
+      "MW67_HeavyArmor",
+      "MW67_HeavyBody",
+      "Metal",
+      "Polymer",
+      "Sight"
+    ],
+    "mesh_names": [
+      "MW67_Gun_LOD1",
+      "M_HS_Heavy_Armor_216_3P_HD.mo.001_LOD1",
+      "M_HS_Heavy_Armor_216_3P_HD.mo_LOD1"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 151,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_heavy.fbx",
+    "bytes": 5664748,
+    "meshes": 3,
+    "tris": 27277,
+    "materials": [
+      "Accent",
+      "Glass",
+      "GunDark",
+      "Gunmetal",
+      "MW67_HeavyArmor",
+      "MW67_HeavyBody",
+      "Metal",
+      "Polymer",
+      "Sight"
+    ],
+    "mesh_names": [
+      "MW67_Gun",
+      "M_HS_Heavy_Armor_216_3P_HD.mo",
+      "M_HS_Heavy_Armor_216_3P_HD.mo.001"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 151,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_flame_lod1.fbx",
+    "bytes": 3470892,
+    "meshes": 2,
+    "tris": 7717,
+    "materials": [
+      "MW67_FlameRaider",
+      "MW67_WaterInkKnife.001"
+    ],
+    "mesh_names": [
+      "DT_FireFlamer_01_3P_HD.mo_LOD1",
+      "MW67_Weapon_LOD1"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 101,
+    "left_grip_parent": "",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_flame.fbx",
+    "bytes": 4543596,
+    "meshes": 2,
+    "tris": 21224,
+    "materials": [
+      "MW67_FlameRaider",
+      "MW67_WaterInkKnife.001"
+    ],
+    "mesh_names": [
+      "DT_FireFlamer_01_3P_HD.mo",
+      "MW67_Weapon"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 101,
+    "left_grip_parent": "",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_frost_lod1.fbx",
+    "bytes": 3581228,
+    "meshes": 3,
+    "tris": 8007,
+    "materials": [
+      "MW67_FrostBruiser",
+      "MW67_ShieldPlate.001",
+      "MW67_WaterInkKnife.001"
+    ],
+    "mesh_names": [
+      "DT_Shield_01_3P_HD.mo.001_LOD1",
+      "MW67_Shield_LOD1",
+      "MW67_Weapon_LOD1"
+    ],
+    "has_shield": true,
+    "armatures": 1,
+    "bones": 101,
+    "left_grip_parent": "",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_frost.fbx",
+    "bytes": 4798604,
+    "meshes": 3,
+    "tris": 24351,
+    "materials": [
+      "MW67_FrostBruiser",
+      "MW67_ShieldPlate.001",
+      "MW67_WaterInkKnife.001"
+    ],
+    "mesh_names": [
+      "DT_Shield_01_3P_HD.mo.001",
+      "MW67_Shield",
+      "MW67_Weapon"
+    ],
+    "has_shield": true,
+    "armatures": 1,
+    "bones": 101,
+    "left_grip_parent": "",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_shock_lod1.fbx",
+    "bytes": 4564156,
+    "meshes": 2,
+    "tris": 7159,
+    "materials": [
+      "MW67_ShockStalker",
+      "MW67_WaterInkKnife.001"
+    ],
+    "mesh_names": [
+      "MW67_Weapon_LOD1",
+      "Raid_DT_FixedBody_01_3P_HD.001_LOD1"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 101,
+    "left_grip_parent": "",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_shock.fbx",
+    "bytes": 7431292,
+    "meshes": 2,
+    "tris": 24624,
+    "materials": [
+      "MW67_ShockStalker",
+      "MW67_WaterInkKnife.001"
+    ],
+    "mesh_names": [
+      "MW67_Weapon",
+      "Raid_DT_FixedBody_01_3P_HD.001"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 101,
+    "left_grip_parent": "",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_rifleman_lod1.fbx",
+    "bytes": 3103724,
+    "meshes": 2,
+    "tris": 6933,
+    "materials": [
+      "Accent",
+      "Armor",
+      "Glass",
+      "GunDark",
+      "Gunmetal",
+      "MW67_Rifleman",
+      "Metal",
+      "Polymer"
+    ],
+    "mesh_names": [
+      "DT_sniper_01_3P_HD.mo_LOD1",
+      "MW67_Gun_LOD1"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 102,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_rifleman.fbx",
+    "bytes": 4599420,
+    "meshes": 2,
+    "tris": 24767,
+    "materials": [
+      "Accent",
+      "Armor",
+      "Glass",
+      "GunDark",
+      "Gunmetal",
+      "MW67_Rifleman",
+      "Metal",
+      "Polymer"
+    ],
+    "mesh_names": [
+      "DT_sniper_01_3P_HD.mo",
+      "MW67_Gun"
+    ],
+    "has_shield": false,
+    "armatures": 1,
+    "bones": 102,
+    "left_grip_parent": "Weapon_RightHand_Joint",
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  }
+]

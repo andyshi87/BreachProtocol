@@ -1,0 +1,333 @@
+{
+ "file": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\laotai.fbx",
+ "size_mb": 81.67,
+ "mesh_count": 5,
+ "armature_count": 1,
+ "total_verts": 36531,
+ "total_polys": 47064,
+ "total_tris": 47064,
+ "bounds": {
+  "min": [
+   -0.6723,
+   -0.2466,
+   0.0001
+  ],
+  "max": [
+   0.6514,
+   0.1912,
+   1.82
+  ],
+  "size": [
+   1.3236,
+   0.4378,
+   1.8199
+  ]
+ },
+ "armatures": [
+  {
+   "name": "F_HS_BOSS03_HD.ao",
+   "bone_count": 75,
+   "sample_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_1",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "Weapon_RightHand_Joint",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightArmTwist",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftForeArmTwist_2",
+    "LeftForeArmTwist_1",
+    "LeftHand",
+    "LeftHandThumb1",
+    "LeftHandThumb2",
+    "LeftHandThumb3",
+    "Weapon_LeftHand_Joint",
+    "LeftInHandRing",
+    "LeftHandRing1"
+   ]
+  }
+ ],
+ "actions": [],
+ "objects": [
+  {
+   "name": "F_HS_BOSS03_HD.mo",
+   "verts": 6611,
+   "polys": 7776,
+   "tris": 7776,
+   "materials": [
+    {
+     "name": "材质",
+     "images": [
+      {
+       "name": "M_Upper_TV_AV_HS_BOSS03_C.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_TV_AV_HS_BOSS03_C.tga"
+      },
+      {
+       "name": "M_Upper_TV_AV_HS_BOSS03_N.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_TV_AV_HS_BOSS03_N.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "F_HS_BOSS03_HD.ao"
+  },
+  {
+   "name": "F_HS_BOSS03_HD.mo.001",
+   "verts": 3807,
+   "polys": 7544,
+   "tris": 7544,
+   "materials": [
+    {
+     "name": "材质.003",
+     "images": [
+      {
+       "name": "F_Head_Faces_Face_HS_BOSS03_C.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_Head_Faces_Face_HS_BOSS03_C.tga"
+      },
+      {
+       "name": "F_Head_Faces_Face_HS_BOSS03_N.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_Head_Faces_Face_HS_BOSS03_N.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "F_HS_BOSS03_HD.ao"
+  },
+  {
+   "name": "F_HS_BOSS03_HD.mo.002",
+   "verts": 6943,
+   "polys": 12000,
+   "tris": 12000,
+   "materials": [
+    {
+     "name": "材质.001",
+     "images": [
+      {
+       "name": "F_HS_Upper_BOSS03_C.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Upper_BOSS03_C.tga"
+      },
+      {
+       "name": "F_HS_Upper_BOSS03_N.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Upper_BOSS03_N.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "F_HS_BOSS03_HD.ao"
+  },
+  {
+   "name": "F_HS_BOSS03_HD.mo.003",
+   "verts": 13529,
+   "polys": 10745,
+   "tris": 10745,
+   "materials": [
+    {
+     "name": "材质.004",
+     "images": [
+      {
+       "name": "T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga"
+      },
+      {
+       "name": "T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga.002",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "F_HS_BOSS03_HD.ao"
+  },
+  {
+   "name": "F_HS_BOSS03_HD.mo.004",
+   "verts": 5641,
+   "polys": 8999,
+   "tris": 8999,
+   "materials": [
+    {
+     "name": "材质.002",
+     "images": [
+      {
+       "name": "F_HS_Lower_BOSS03_C.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Lower_BOSS03_C.tga"
+      },
+      {
+       "name": "F_HS_Lower_BOSS03_N.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Lower_BOSS03_N.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "F_HS_BOSS03_HD.ao"
+  }
+ ],
+ "images": [
+  {
+   "name": "F_Head_Faces_Face_HS_BOSS03_C.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_Head_Faces_Face_HS_BOSS03_C.tga",
+   "packed": true
+  },
+  {
+   "name": "F_Head_Faces_Face_HS_BOSS03_N.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_Head_Faces_Face_HS_BOSS03_N.tga",
+   "packed": true
+  },
+  {
+   "name": "F_HS_Lower_BOSS03_C.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Lower_BOSS03_C.tga",
+   "packed": true
+  },
+  {
+   "name": "F_HS_Lower_BOSS03_N.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Lower_BOSS03_N.tga",
+   "packed": true
+  },
+  {
+   "name": "F_HS_Upper_BOSS03_C.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Upper_BOSS03_C.tga",
+   "packed": true
+  },
+  {
+   "name": "F_HS_Upper_BOSS03_N.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Upper_BOSS03_N.tga",
+   "packed": true
+  },
+  {
+   "name": "M_Upper_TV_AV_HS_BOSS03_C.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_TV_AV_HS_BOSS03_C.tga",
+   "packed": true
+  },
+  {
+   "name": "M_Upper_TV_AV_HS_BOSS03_N.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_TV_AV_HS_BOSS03_N.tga",
+   "packed": true
+  },
+  {
+   "name": "T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga",
+   "packed": true
+  },
+  {
+   "name": "T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga.001",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga",
+   "packed": true
+  },
+  {
+   "name": "T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga.002",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga",
+   "packed": true
+  }
+ ]
+}

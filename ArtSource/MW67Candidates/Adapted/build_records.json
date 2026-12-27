@@ -1,0 +1,331 @@
+[
+  {
+    "key": "flame",
+    "source_blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\无标题.blend",
+    "armature": "DT_FireFlamer_01_3P_HD.ao",
+    "source_meshes": [
+      "DT_FireFlamer_01_3P_HD.mo"
+    ],
+    "source_tris": 20228,
+    "lod0_tris": 21225,
+    "lod1_tris": 7718,
+    "target_height": 2.12,
+    "scale": 1.16424,
+    "materials": [
+      "MW67_FlameRaider"
+    ],
+    "weapon": "",
+    "shield": "",
+    "melee_style": "chop",
+    "output": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_flame.fbx",
+    "output_lod1": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_flame_lod1.fbx",
+    "previews": [
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\flame_idle.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\flame_run.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\flame_fire.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\flame_slash.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\flame_hit.png"
+    ]
+  },
+  {
+    "key": "heavy",
+    "source_blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\无标题.blend",
+    "armature": "M_HS_Heavy_Armor_216_3P_HD.ao",
+    "source_meshes": [
+      "M_HS_Heavy_Armor_216_3P_HD.mo.001",
+      "M_HS_Heavy_Armor_216_3P_HD.mo"
+    ],
+    "source_tris": 38817,
+    "lod0_tris": 27277,
+    "lod1_tris": 5424,
+    "target_height": 2.14,
+    "scale": 1.17477,
+    "materials": [
+      "MW67_HeavyBody",
+      "MW67_HeavyArmor"
+    ],
+    "weapon": "MW67_Gun",
+    "shield": "",
+    "melee_style": "",
+    "output": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_heavy.fbx",
+    "output_lod1": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_heavy_lod1.fbx",
+    "previews": [
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\heavy_idle.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\heavy_run.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\heavy_fire.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\heavy_hit.png"
+    ]
+  },
+  {
+    "key": "breacher",
+    "source_blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\无标题.blend",
+    "armature": "M_Reis_220_3P_HD.ao",
+    "source_meshes": [
+      "M_Reis_220_3P_HD.mo",
+      "M_Reis_220_3P_HD.mo.001",
+      "M_Reis_220_3P_HD.mo.002",
+      "M_Reis_220_3P_HD.mo.003"
+    ],
+    "source_tris": 48311,
+    "lod0_tris": 28356,
+    "lod1_tris": 5173,
+    "target_height": 2.27,
+    "scale": 1.22887,
+    "materials": [
+      "MW67_BreacherFace",
+      "MW67_BreacherLower",
+      "MW67_BreacherUpper",
+      "MW67_BreacherOvercoat"
+    ],
+    "weapon": "MW67_Gun",
+    "shield": "",
+    "melee_style": "",
+    "output": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_breacher.fbx",
+    "output_lod1": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_breacher_lod1.fbx",
+    "previews": [
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\breacher_idle.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\breacher_run.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\breacher_fire.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\breacher_hit.png"
+    ]
+  },
+  {
+    "key": "assault",
+    "source_blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\无标题.blend",
+    "armature": "DT_RPGer_01_3P_HD",
+    "source_meshes": [
+      "DT_RPGer_01_3P_HD.001"
+    ],
+    "source_tris": 24246,
+    "lod0_tris": 25983,
+    "lod1_tris": 7273,
+    "target_height": 2.12,
+    "scale": 1.04361,
+    "materials": [
+      "MW67_Assault"
+    ],
+    "weapon": "MW67_Gun",
+    "shield": "",
+    "melee_style": "",
+    "output": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_assault.fbx",
+    "output_lod1": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_assault_lod1.fbx",
+    "previews": [
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\assault_idle.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\assault_run.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\assault_fire.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\assault_hit.png"
+    ]
+  },
+  {
+    "key": "rifleman",
+    "source_blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\无标题.blend",
+    "armature": "DT_sniper_01_3P_HD.ao",
+    "source_meshes": [
+      "DT_sniper_01_3P_HD.mo"
+    ],
+    "source_tris": 23125,
+    "lod0_tris": 24767,
+    "lod1_tris": 6933,
+    "target_height": 2.14,
+    "scale": 1.1883,
+    "materials": [
+      "MW67_Rifleman"
+    ],
+    "weapon": "MW67_Gun",
+    "shield": "",
+    "melee_style": "",
+    "output": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_rifleman.fbx",
+    "output_lod1": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_rifleman_lod1.fbx",
+    "previews": [
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\rifleman_idle.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\rifleman_run.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\rifleman_fire.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\rifleman_hit.png"
+    ]
+  },
+  {
+    "key": "frost",
+    "source_blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\无标题.blend",
+    "armature": "DT_Shield_01_3P_HD.ao",
+    "source_meshes": [
+      "DT_Shield_01_3P_HD.mo.001"
+    ],
+    "source_tris": 22735,
+    "lod0_tris": 24351,
+    "lod1_tris": 8012,
+    "target_height": 2.14,
+    "scale": 1.17386,
+    "materials": [
+      "MW67_FrostBruiser",
+      "MW67_ShieldPlate"
+    ],
+    "weapon": "",
+    "shield": "MW67_Shield",
+    "melee_style": "heavy",
+    "output": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_frost.fbx",
+    "output_lod1": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_frost_lod1.fbx",
+    "previews": [
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\frost_idle.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\frost_run.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\frost_fire.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\frost_slash.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\frost_hit.png"
+    ]
+  },
+  {
+    "key": "shock",
+    "source_blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\无标题.blend",
+    "armature": "Raid_DT_FixedBody_01_3P_HD",
+    "source_meshes": [
+      "Raid_DT_FixedBody_01_3P_HD.001"
+    ],
+    "source_tris": 27096,
+    "lod0_tris": 24624,
+    "lod1_tris": 7159,
+    "target_height": 2.14,
+    "scale": 1.17997,
+    "materials": [
+      "MW67_ShockStalker"
+    ],
+    "weapon": "",
+    "shield": "",
+    "melee_style": "slash",
+    "output": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_shock.fbx",
+    "output_lod1": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_shock_lod1.fbx",
+    "previews": [
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\shock_idle.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\shock_run.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\shock_fire.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\shock_slash.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\shock_hit.png"
+    ]
+  },
+  {
+    "key": "storm",
+    "source_blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\无标题.blend",
+    "armature": "F_HS_BOSS03_HD.ao",
+    "source_meshes": [
+      "F_HS_BOSS03_HD.mo.002",
+      "F_HS_BOSS03_HD.mo.001",
+      "F_HS_BOSS03_HD.mo",
+      "F_HS_BOSS03_HD.mo.004"
+    ],
+    "source_tris": 36320,
+    "lod0_tris": 29475,
+    "lod1_tris": 6746,
+    "target_height": 2.27,
+    "scale": 1.26762,
+    "materials": [
+      "MW67_StormUpper",
+      "MW67_StormFace",
+      "MW67_StormTV",
+      "MW67_StormLower"
+    ],
+    "weapon": "MW67_Gun",
+    "shield": "",
+    "melee_style": "",
+    "output": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_storm_marshal.fbx",
+    "output_lod1": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_storm_marshal_lod1.fbx",
+    "previews": [
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\storm_idle.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\storm_run.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\storm_fire.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\storm_hit.png"
+    ]
+  },
+  {
+    "key": "molten",
+    "source_blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\无标题.blend",
+    "armature": "M_HS_Romytheus_3P_HD.ao",
+    "source_meshes": [
+      "M_HS_Romytheus_3P_HD.mo",
+      "M_HS_Romytheus_3P_HD.mo.001",
+      "M_HS_Romytheus_3P_HD.mo.003"
+    ],
+    "source_tris": 33102,
+    "lod0_tris": 28393,
+    "lod1_tris": 7193,
+    "target_height": 2.27,
+    "scale": 1.26892,
+    "materials": [
+      "MW67_MoltenUpper",
+      "MW67_MoltenLower",
+      "MW67_MoltenFace"
+    ],
+    "weapon": "MW67_Gun",
+    "shield": "",
+    "melee_style": "",
+    "output": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_molten_overlord.fbx",
+    "output_lod1": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_molten_overlord_lod1.fbx",
+    "previews": [
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\molten_idle.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\molten_run.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\molten_fire.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\molten_hit.png"
+    ]
+  },
+  {
+    "key": "eclipse",
+    "source_blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\无标题.blend",
+    "armature": "M_DT_BOSS05_3P_HD.ao",
+    "source_meshes": [
+      "M_DT_BOSS05_3P_HD.mo",
+      "M_DT_BOSS05_3P_HD.mo.002",
+      "M_DT_BOSS05_3P_HD.mo.003",
+      "M_DT_BOSS05_3P_HD.mo.005"
+    ],
+    "source_tris": 42717,
+    "lod0_tris": 29848,
+    "lod1_tris": 6337,
+    "target_height": 2.27,
+    "scale": 1.26155,
+    "materials": [
+      "MW67_EclipseBody",
+      "MW67_EclipseHead",
+      "MW67_EclipseHead",
+      "MW67_EclipseCoat"
+    ],
+    "weapon": "MW67_Gun",
+    "shield": "",
+    "melee_style": "",
+    "output": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_eclipse_warden.fbx",
+    "output_lod1": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_eclipse_warden_lod1.fbx",
+    "previews": [
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\eclipse_idle.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\eclipse_run.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\eclipse_fire.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\eclipse_hit.png"
+    ]
+  },
+  {
+    "key": "standard",
+    "source_blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\无标题.blend",
+    "armature": "M_DT_Maurice_205_3P_HD.ao",
+    "source_meshes": [
+      "M_DT_Maurice_205_3P_HD.mo",
+      "M_DT_Maurice_205_3P_HD.mo.001",
+      "M_DT_Maurice_205_3P_HD.mo.002"
+    ],
+    "source_tris": 52874,
+    "lod0_tris": 30530,
+    "lod1_tris": 5500,
+    "target_height": 2.27,
+    "scale": 1.25549,
+    "materials": [
+      "MW67_StandardHead",
+      "MW67_StandardBody",
+      "MW67_StandardUpper"
+    ],
+    "weapon": "MW67_Gun",
+    "shield": "",
+    "melee_style": "",
+    "output": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_standard.fbx",
+    "output_lod1": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_standard_lod1.fbx",
+    "previews": [
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\standard_idle.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\standard_run.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\standard_fire.png",
+      "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Adapted\\previews\\standard_hit.png"
+    ]
+  }
+]

@@ -1,0 +1,341 @@
+{
+ "file": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\boshi.fbx",
+ "size_mb": 69.27,
+ "mesh_count": 5,
+ "armature_count": 1,
+ "total_verts": 33714,
+ "total_polys": 43382,
+ "total_tris": 43382,
+ "bounds": {
+  "min": [
+   -0.6912,
+   -0.2854,
+   0.0039
+  ],
+  "max": [
+   0.704,
+   0.1902,
+   1.8091
+  ],
+  "size": [
+   1.3952,
+   0.4755,
+   1.8052
+  ]
+ },
+ "armatures": [
+  {
+   "name": "M_HS_Romytheus_3P_HD.ao",
+   "bone_count": 91,
+   "sample_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_1",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "Weapon_RightHand_Joint",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightArmTwist",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftForeArmTwist_2",
+    "LeftForeArmTwist_1",
+    "LeftHand",
+    "LeftHandThumb1",
+    "LeftHandThumb2",
+    "LeftHandThumb3",
+    "Weapon_LeftHand_Joint",
+    "LeftInHandRing",
+    "LeftHandRing1"
+   ]
+  }
+ ],
+ "actions": [],
+ "objects": [
+  {
+   "name": "M_HS_Romytheus_3P_HD.mo",
+   "verts": 9033,
+   "polys": 12408,
+   "tris": 12408,
+   "materials": [
+    {
+     "name": "材质.008",
+     "images": [
+      {
+       "name": "M_HS_Romytheus_Upper_C.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Upper_C.tga"
+      },
+      {
+       "name": "M_HS_Romytheus_Upper_N.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Upper_N.tga"
+      },
+      {
+       "name": "M_HS_Romytheus_Upper_C.tga.001",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Upper_C.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "M_HS_Romytheus_3P_HD.ao"
+  },
+  {
+   "name": "M_HS_Romytheus_3P_HD.mo.001",
+   "verts": 7375,
+   "polys": 11740,
+   "tris": 11740,
+   "materials": [
+    {
+     "name": "材质.009",
+     "images": [
+      {
+       "name": "M_HS_Romytheus_Lower_C.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Lower_C.tga"
+      },
+      {
+       "name": "M_HS_Romytheus_Lower_N.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Lower_N.tga"
+      },
+      {
+       "name": "M_HS_Romytheus_Lower_C.tga.001",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Lower_C.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "M_HS_Romytheus_3P_HD.ao"
+  },
+  {
+   "name": "M_HS_Romytheus_3P_HD.mo.002",
+   "verts": 196,
+   "polys": 384,
+   "tris": 384,
+   "materials": [
+    {
+     "name": "材质.012",
+     "images": [
+      {
+       "name": "T_EyeIrisBaseColor.tga",
+       "size": [
+        512,
+        512
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\T_EyeIrisBaseColor.tga"
+      },
+      {
+       "name": "iris08_leftEye_nml.tga",
+       "size": [
+        512,
+        512
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\iris08_leftEye_nml.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "M_HS_Romytheus_3P_HD.ao"
+  },
+  {
+   "name": "M_HS_Romytheus_3P_HD.mo.003",
+   "verts": 4511,
+   "polys": 8954,
+   "tris": 8954,
+   "materials": [
+    {
+     "name": "材质.010",
+     "images": [
+      {
+       "name": "M_HS_Romytheus_Face_C.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Face_C.tga"
+      },
+      {
+       "name": "M_HS_Romytheus_Face_N.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Face_N.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "M_HS_Romytheus_3P_HD.ao"
+  },
+  {
+   "name": "M_HS_Romytheus_3P_HD.mo.004",
+   "verts": 12599,
+   "polys": 9896,
+   "tris": 9896,
+   "materials": [
+    {
+     "name": "材质.011",
+     "images": [
+      {
+       "name": "M_HS_Romytheus_Hair_IDRA.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Hair_IDRA.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "M_HS_Romytheus_3P_HD.ao"
+  }
+ ],
+ "images": [
+  {
+   "name": "iris08_leftEye_nml.tga",
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\iris08_leftEye_nml.tga",
+   "packed": true
+  },
+  {
+   "name": "M_HS_Romytheus_Face_C.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Face_C.tga",
+   "packed": true
+  },
+  {
+   "name": "M_HS_Romytheus_Face_N.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Face_N.tga",
+   "packed": true
+  },
+  {
+   "name": "M_HS_Romytheus_Hair_IDRA.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Hair_IDRA.tga",
+   "packed": true
+  },
+  {
+   "name": "M_HS_Romytheus_Lower_C.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Lower_C.tga",
+   "packed": true
+  },
+  {
+   "name": "M_HS_Romytheus_Lower_C.tga.001",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Lower_C.tga",
+   "packed": true
+  },
+  {
+   "name": "M_HS_Romytheus_Lower_N.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Lower_N.tga",
+   "packed": true
+  },
+  {
+   "name": "M_HS_Romytheus_Upper_C.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Upper_C.tga",
+   "packed": true
+  },
+  {
+   "name": "M_HS_Romytheus_Upper_C.tga.001",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Upper_C.tga",
+   "packed": true
+  },
+  {
+   "name": "M_HS_Romytheus_Upper_N.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Upper_N.tga",
+   "packed": true
+  },
+  {
+   "name": "T_EyeIrisBaseColor.tga",
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\T_EyeIrisBaseColor.tga",
+   "packed": true
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+ "file": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\渡鸦.fbx",
+ "size_mb": 39.92,
+ "mesh_count": 6,
+ "armature_count": 1,
+ "total_verts": 51475,
+ "total_polys": 59947,
+ "total_tris": 59947,
+ "bounds": {
+  "min": [
+   -0.6959,
+   -0.284,
+   -0.0008
+  ],
+  "max": [
+   0.6957,
+   0.1853,
+   1.8256
+  ],
+  "size": [
+   1.3916,
+   0.4693,
+   1.8265
+  ]
+ },
+ "armatures": [
+  {
+   "name": "M_DT_BOSS05_3P_HD.ao",
+   "bone_count": 133,
+   "sample_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_1",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "Weapon_RightHand_Joint",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightArmTwist",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "FACIAL_C_FacialRoot",
+    "FACIAL_Eye_L_JNT",
+    "FACIAL_Eye_Parallel_L_JNT",
+    "FACIAL_Eye_R_JNT",
+    "FACIAL_Eye_Parallel_R_JNT",
+    "FACIAL_EyeDn_L_JNT",
+    "bake_L_EyelidLowerA2_JNT",
+    "FACIAL_EyeUp_L_JNT",
+    "bake_L_EyelidUpperA2_JNT",
+    "FACIAL_EyeDn_R_JNT",
+    "bake_R_EyelidLowerA2_JNT",
+    "FACIAL_EyeUp_R_JNT"
+   ]
+  }
+ ],
+ "actions": [],
+ "objects": [
+  {
+   "name": "M_DT_BOSS05_3P_HD.mo",
+   "verts": 20978,
+   "polys": 23311,
+   "tris": 23311,
+   "materials": [
+    {
+     "name": "材质.001",
+     "images": [
+      {
+       "name": "M_DT_BOSS05_Body_C.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Body_C.png"
+      },
+      {
+       "name": "M_DT_BOSS05_Body_N.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Body_N.png"
+      },
+      {
+       "name": "M_DT_BOSS05_Body_C.png.001",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Body_C.png"
+      }
+     ]
+    }
+   ],
+   "parent": "M_DT_BOSS05_3P_HD.ao"
+  },
+  {
+   "name": "M_DT_BOSS05_3P_HD.mo.001",
+   "verts": 142,
+   "polys": 252,
+   "tris": 252,
+   "materials": [],
+   "parent": "M_DT_BOSS05_3P_HD.ao"
+  },
+  {
+   "name": "M_DT_BOSS05_3P_HD.mo.002",
+   "verts": 2844,
+   "polys": 3709,
+   "tris": 3709,
+   "materials": [
+    {
+     "name": "材质.002",
+     "images": [
+      {
+       "name": "M_DT_BOSS05_Head_C.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_C.png"
+      },
+      {
+       "name": "M_DT_BOSS05_Head_MRA.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_MRA.png"
+      },
+      {
+       "name": "M_DT_BOSS05_Head_C.png.001",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_C.png"
+      }
+     ]
+    }
+   ],
+   "parent": "M_DT_BOSS05_3P_HD.ao"
+  },
+  {
+   "name": "M_DT_BOSS05_3P_HD.mo.003",
+   "verts": 3496,
+   "polys": 6459,
+   "tris": 6459,
+   "materials": [
+    {
+     "name": "材质.003",
+     "images": [
+      {
+       "name": "M_DT_BOSS05_Head_C.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_C.png"
+      },
+      {
+       "name": "M_DT_BOSS05_Head_MRA.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_MRA.png"
+      },
+      {
+       "name": "M_DT_BOSS05_Head_C.png.002",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_C.png"
+      }
+     ]
+    }
+   ],
+   "parent": "M_DT_BOSS05_3P_HD.ao"
+  },
+  {
+   "name": "M_DT_BOSS05_3P_HD.mo.004",
+   "verts": 18502,
+   "polys": 16978,
+   "tris": 16978,
+   "materials": [
+    {
+     "name": "材质.004",
+     "images": [
+      {
+       "name": "M_HS_Romytheus_Hair_IDRA.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_HS_Romytheus_Hair_IDRA.png"
+      }
+     ]
+    }
+   ],
+   "parent": "M_DT_BOSS05_3P_HD.ao"
+  },
+  {
+   "name": "M_DT_BOSS05_3P_HD.mo.005",
+   "verts": 5513,
+   "polys": 9238,
+   "tris": 9238,
+   "materials": [
+    {
+     "name": "材质",
+     "images": [
+      {
+       "name": "M_DT_BOSS05_Coat_C.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Coat_C.png"
+      },
+      {
+       "name": "M_DT_BOSS05_Coat_N.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Coat_N.png"
+      },
+      {
+       "name": "M_DT_BOSS05_Coat_C.png.001",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Coat_C.png"
+      }
+     ]
+    }
+   ],
+   "parent": "M_DT_BOSS05_3P_HD.ao"
+  }
+ ],
+ "images": [
+  {
+   "name": "M_DT_BOSS05_Body_C.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Body_C.png",
+   "packed": true
+  },
+  {
+   "name": "M_DT_BOSS05_Body_C.png.001",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Body_C.png",
+   "packed": true
+  },
+  {
+   "name": "M_DT_BOSS05_Body_N.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Body_N.png",
+   "packed": true
+  },
+  {
+   "name": "M_DT_BOSS05_Coat_C.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Coat_C.png",
+   "packed": true
+  },
+  {
+   "name": "M_DT_BOSS05_Coat_C.png.001",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Coat_C.png",
+   "packed": true
+  },
+  {
+   "name": "M_DT_BOSS05_Coat_N.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Coat_N.png",
+   "packed": true
+  },
+  {
+   "name": "M_DT_BOSS05_Head_C.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_C.png",
+   "packed": true
+  },
+  {
+   "name": "M_DT_BOSS05_Head_C.png.001",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_C.png",
+   "packed": true
+  },
+  {
+   "name": "M_DT_BOSS05_Head_C.png.002",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_C.png",
+   "packed": true
+  },
+  {
+   "name": "M_DT_BOSS05_Head_MRA.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_MRA.png",
+   "packed": true
+  },
+  {
+   "name": "M_HS_Romytheus_Hair_IDRA.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_HS_Romytheus_Hair_IDRA.png",
+   "packed": true
+  }
+ ]
+}

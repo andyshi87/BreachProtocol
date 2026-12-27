@@ -1,0 +1,1032 @@
+{
+ "file": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\小兵7个.fbx",
+ "size_mb": 152.86,
+ "mesh_count": 13,
+ "armature_count": 9,
+ "total_verts": 185491,
+ "total_polys": 224500,
+ "total_tris": 224500,
+ "bounds": {
+  "min": [
+   -10.7194,
+   -0.3082,
+   -0.0085
+  ],
+  "max": [
+   0.7013,
+   0.4101,
+   2.0313
+  ],
+  "size": [
+   11.4207,
+   0.7183,
+   2.0398
+  ]
+ },
+ "armatures": [
+  {
+   "name": "DT_FireFlamer_01_3P_HD.ao",
+   "bone_count": 101,
+   "sample_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_2_end",
+    "RightForeArmTwist_1",
+    "RightForeArmTwist_1_end",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "RightHandThumb3_end",
+    "Weapon_RightHand_Joint",
+    "Weapon_RightHand_Joint_end",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightHandRing3_end",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandPinky3_end",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandMiddle3_end",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightHandIndex3_end",
+    "RightArmTwist",
+    "RightArmTwist_end",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "Head_Joint_end",
+    "LeftShoulder",
+    "LeftArm"
+   ]
+  },
+  {
+   "name": "DT_RPGer_01_3P_HD",
+   "bone_count": 101,
+   "sample_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_2_end",
+    "RightForeArmTwist_1",
+    "RightForeArmTwist_1_end",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "RightHandThumb3_end",
+    "Weapon_RightHand_Joint",
+    "Weapon_RightHand_Joint_end",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightHandRing3_end",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandPinky3_end",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandMiddle3_end",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightHandIndex3_end",
+    "RightArmTwist",
+    "RightArmTwist_end",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "Head_Joint_end",
+    "LeftShoulder",
+    "LeftArm"
+   ]
+  },
+  {
+   "name": "DT_Shield_01_3P_HD.ao",
+   "bone_count": 101,
+   "sample_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_2_end",
+    "RightForeArmTwist_1",
+    "RightForeArmTwist_1_end",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "RightHandThumb3_end",
+    "Weapon_RightHand_Joint",
+    "Weapon_RightHand_Joint_end",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightHandRing3_end",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandPinky3_end",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandMiddle3_end",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightHandIndex3_end",
+    "RightArmTwist",
+    "RightArmTwist_end",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "Head_Joint_end",
+    "LeftShoulder",
+    "LeftArm"
+   ]
+  },
+  {
+   "name": "DT_sniper_01_3P_HD.ao",
+   "bone_count": 101,
+   "sample_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_2_end",
+    "RightForeArmTwist_1",
+    "RightForeArmTwist_1_end",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "RightHandThumb3_end",
+    "Weapon_RightHand_Joint",
+    "Weapon_RightHand_Joint_end",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightHandRing3_end",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandPinky3_end",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandMiddle3_end",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightHandIndex3_end",
+    "RightArmTwist",
+    "RightArmTwist_end",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "Head_Joint_end",
+    "LeftShoulder",
+    "LeftArm"
+   ]
+  },
+  {
+   "name": "HS_FireFlamer_01_3P_HD.ao",
+   "bone_count": 101,
+   "sample_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_2_end",
+    "RightForeArmTwist_1",
+    "RightForeArmTwist_1_end",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "RightHandThumb3_end",
+    "Weapon_RightHand_Joint",
+    "Weapon_RightHand_Joint_end",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightHandRing3_end",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandPinky3_end",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandMiddle3_end",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightHandIndex3_end",
+    "RightArmTwist",
+    "RightArmTwist_end",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "Head_Joint_end",
+    "LeftShoulder",
+    "LeftArm"
+   ]
+  },
+  {
+   "name": "M_DT_Heavy_Armor_215_3P_HD.ao",
+   "bone_count": 101,
+   "sample_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_2_end",
+    "RightForeArmTwist_1",
+    "RightForeArmTwist_1_end",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "RightHandThumb3_end",
+    "Weapon_RightHand_Joint",
+    "Weapon_RightHand_Joint_end",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightHandRing3_end",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandPinky3_end",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandMiddle3_end",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightHandIndex3_end",
+    "RightArmTwist",
+    "RightArmTwist_end",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "Head_Joint_end",
+    "LeftShoulder",
+    "LeftArm"
+   ]
+  },
+  {
+   "name": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.ao",
+   "bone_count": 3,
+   "sample_bones": [
+    "head_UP",
+    "head_UP01",
+    "head_UP01_end"
+   ]
+  },
+  {
+   "name": "M_HS_Heavy_Armor_216_3P_HD.ao",
+   "bone_count": 149,
+   "sample_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "C301LauncherScoket",
+    "C301LauncherScoket_end",
+    "RightForeArmTwist_1",
+    "RightForeArmTwist_1_end",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "RightHandThumb3_end",
+    "Weapon_RightHand_Joint",
+    "WeaponPoint",
+    "WeaponPoint_end",
+    "RightWeaponSocket",
+    "RightWeaponSocket_end",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightHandRing3_end",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandPinky3_end",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandMiddle3_end",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightHandIndex3_end",
+    "RightArmTwist",
+    "RightArmTwist_end",
+    "Armband_Joint",
+    "Armband_Joint_end"
+   ]
+  },
+  {
+   "name": "Raid_DT_FixedBody_01_3P_HD",
+   "bone_count": 101,
+   "sample_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_2_end",
+    "RightForeArmTwist_1",
+    "RightForeArmTwist_1_end",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "RightHandThumb3_end",
+    "Weapon_RightHand_Joint",
+    "Weapon_RightHand_Joint_end",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightHandRing3_end",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandPinky3_end",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandMiddle3_end",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightHandIndex3_end",
+    "RightArmTwist",
+    "RightArmTwist_end",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "Head_Joint_end",
+    "LeftShoulder",
+    "LeftArm"
+   ]
+  }
+ ],
+ "actions": [],
+ "objects": [
+  {
+   "name": "DT_FireFlamer_01_3P_HD.mo",
+   "verts": 11421,
+   "polys": 20227,
+   "tris": 20227,
+   "materials": [
+    {
+     "name": "材质.008",
+     "images": [
+      {
+       "name": "DT_FireFlamer_01_173_C_HD.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_FireFlamer_01_173_C_HD.tga"
+      },
+      {
+       "name": "DT_FireFlamer_01_173_N_HD.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_FireFlamer_01_173_N_HD.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "DT_FireFlamer_01_3P_HD.ao"
+  },
+  {
+   "name": "DT_RPGer_01_3P_HD.001",
+   "verts": 16437,
+   "polys": 24246,
+   "tris": 24246,
+   "materials": [
+    {
+     "name": "材质.002",
+     "images": [
+      {
+       "name": "DT_assaulter_01_C_HD.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_assaulter_01_C_HD.png"
+      },
+      {
+       "name": "DT_assaulter_01_N_HD.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_assaulter_01_N_HD.png"
+      }
+     ]
+    }
+   ],
+   "parent": "DT_RPGer_01_3P_HD"
+  },
+  {
+   "name": "DT_Shield_01_3P_HD.mo",
+   "verts": 247,
+   "polys": 384,
+   "tris": 384,
+   "materials": [
+    {
+     "name": "材质.006",
+     "images": []
+    }
+   ],
+   "parent": "DT_Shield_01_3P_HD.ao"
+  },
+  {
+   "name": "DT_Shield_01_3P_HD.mo.001",
+   "verts": 12842,
+   "polys": 22735,
+   "tris": 22735,
+   "materials": [
+    {
+     "name": "材质.005",
+     "images": [
+      {
+       "name": "M_Upper_Clothes_Clothes_DT_Shield_01_175_C_HD.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_Upper_Clothes_Clothes_DT_Shield_01_175_C_HD.tga"
+      },
+      {
+       "name": "M_Upper_Clothes_Clothes_DT_Shield_01_175_N_HD.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_Upper_Clothes_Clothes_DT_Shield_01_175_N_HD.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "DT_Shield_01_3P_HD.ao"
+  },
+  {
+   "name": "DT_sniper_01_3P_HD.mo",
+   "verts": 12779,
+   "polys": 23125,
+   "tris": 23125,
+   "materials": [
+    {
+     "name": "材质.007",
+     "images": [
+      {
+       "name": "M_DT_sniper_01_172_C_HD.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_DT_sniper_01_172_C_HD.tga"
+      },
+      {
+       "name": "M_DT_sniper_01_172_N_HD.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_DT_sniper_01_172_N_HD.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "DT_sniper_01_3P_HD.ao"
+  },
+  {
+   "name": "HS_FireFlamer_01_3P_HD.mo",
+   "verts": 10577,
+   "polys": 17729,
+   "tris": 17729,
+   "materials": [
+    {
+     "name": "材质",
+     "images": [
+      {
+       "name": "HS_FireFlamer_C_HD.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_FireFlamer_C_HD.tga"
+      },
+      {
+       "name": "HS_FireFlamer_N_HD.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_FireFlamer_N_HD.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "HS_FireFlamer_01_3P_HD.ao"
+  },
+  {
+   "name": "M_DT_Heavy_Armor_215_3P_HD.mo",
+   "verts": 27292,
+   "polys": 39842,
+   "tris": 39842,
+   "materials": [
+    {
+     "name": "材质.004",
+     "images": [
+      {
+       "name": "DT_Heavy_Armor_215_C_HD.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215_C_HD.tga"
+      },
+      {
+       "name": "DT_Heavy_Armor_215_N_HD.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215_N_HD.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "M_DT_Heavy_Armor_215_3P_HD.ao"
+  },
+  {
+   "name": "M_DT_Heavy_Armor_215_3P_HD.mo.001",
+   "verts": 1464,
+   "polys": 1952,
+   "tris": 1952,
+   "materials": [
+    {
+     "name": "材质.003",
+     "images": [
+      {
+       "name": "DT_Heavy_Armor_215A_C_HD.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215A_C_HD.tga"
+      },
+      {
+       "name": "DT_Heavy_Armor_215A_N_HD.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215A_N_HD.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "M_DT_Heavy_Armor_215_3P_HD.ao"
+  },
+  {
+   "name": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.mo",
+   "verts": 6025,
+   "polys": 8119,
+   "tris": 8119,
+   "materials": [
+    {
+     "name": "材质.010",
+     "images": [
+      {
+       "name": "HS_Heavy_Armor_216_a_C_HD.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_C_HD.png"
+      },
+      {
+       "name": "HS_Heavy_Armor_216_a_N_HD.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_N_HD.png"
+      },
+      {
+       "name": "HS_Heavy_Armor_216_a_C_HD.png.001",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_C_HD.png"
+      }
+     ]
+    }
+   ],
+   "parent": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.ao"
+  },
+  {
+   "name": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.mo.001",
+   "verts": 236,
+   "polys": 228,
+   "tris": 228,
+   "materials": [
+    {
+     "name": "材质.011",
+     "images": []
+    },
+    {
+     "name": "材质.012",
+     "images": []
+    }
+   ],
+   "parent": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.ao"
+  },
+  {
+   "name": "M_HS_Heavy_Armor_216_3P_HD.mo",
+   "verts": 7091,
+   "polys": 9623,
+   "tris": 9623,
+   "materials": [
+    {
+     "name": "材质.010",
+     "images": [
+      {
+       "name": "HS_Heavy_Armor_216_a_C_HD.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_C_HD.png"
+      },
+      {
+       "name": "HS_Heavy_Armor_216_a_N_HD.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_N_HD.png"
+      },
+      {
+       "name": "HS_Heavy_Armor_216_a_C_HD.png.001",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_C_HD.png"
+      }
+     ]
+    }
+   ],
+   "parent": "M_HS_Heavy_Armor_216_3P_HD.ao"
+  },
+  {
+   "name": "M_HS_Heavy_Armor_216_3P_HD.mo.001",
+   "verts": 19144,
+   "polys": 29194,
+   "tris": 29194,
+   "materials": [
+    {
+     "name": "材质.009",
+     "images": [
+      {
+       "name": "HS_Heavy_Armor_216_C_HD.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_C_HD.png"
+      },
+      {
+       "name": "HS_Heavy_Armor_216_N_HD.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_N_HD.png"
+      },
+      {
+       "name": "HS_Heavy_Armor_216_C_HD.png.001",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_C_HD.png"
+      }
+     ]
+    }
+   ],
+   "parent": "M_HS_Heavy_Armor_216_3P_HD.ao"
+  },
+  {
+   "name": "Raid_DT_FixedBody_01_3P_HD.001",
+   "verts": 59936,
+   "polys": 27096,
+   "tris": 27096,
+   "materials": [
+    {
+     "name": "材质.001",
+     "images": [
+      {
+       "name": "Raid_DT_FixedBody_01_3P_C.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\Raid_DT_FixedBody_01_3P_C.png"
+      },
+      {
+       "name": "Raid_DT_FixedBody_01_3P_N.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\Raid_DT_FixedBody_01_3P_N.png"
+      }
+     ]
+    }
+   ],
+   "parent": "Raid_DT_FixedBody_01_3P_HD"
+  }
+ ],
+ "images": [
+  {
+   "name": "DT_assaulter_01_C_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_assaulter_01_C_HD.png",
+   "packed": true
+  },
+  {
+   "name": "DT_assaulter_01_N_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_assaulter_01_N_HD.png",
+   "packed": true
+  },
+  {
+   "name": "DT_FireFlamer_01_173_C_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_FireFlamer_01_173_C_HD.tga",
+   "packed": true
+  },
+  {
+   "name": "DT_FireFlamer_01_173_N_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_FireFlamer_01_173_N_HD.tga",
+   "packed": true
+  },
+  {
+   "name": "DT_Heavy_Armor_215_C_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215_C_HD.tga",
+   "packed": true
+  },
+  {
+   "name": "DT_Heavy_Armor_215_N_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215_N_HD.tga",
+   "packed": true
+  },
+  {
+   "name": "DT_Heavy_Armor_215A_C_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215A_C_HD.tga",
+   "packed": true
+  },
+  {
+   "name": "DT_Heavy_Armor_215A_N_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215A_N_HD.tga",
+   "packed": true
+  },
+  {
+   "name": "HS_FireFlamer_C_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_FireFlamer_C_HD.tga",
+   "packed": true
+  },
+  {
+   "name": "HS_FireFlamer_N_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_FireFlamer_N_HD.tga",
+   "packed": true
+  },
+  {
+   "name": "HS_Heavy_Armor_216_a_C_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_C_HD.png",
+   "packed": true
+  },
+  {
+   "name": "HS_Heavy_Armor_216_a_C_HD.png.001",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_C_HD.png",
+   "packed": true
+  },
+  {
+   "name": "HS_Heavy_Armor_216_a_N_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_N_HD.png",
+   "packed": true
+  },
+  {
+   "name": "HS_Heavy_Armor_216_C_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_C_HD.png",
+   "packed": true
+  },
+  {
+   "name": "HS_Heavy_Armor_216_C_HD.png.001",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_C_HD.png",
+   "packed": true
+  },
+  {
+   "name": "HS_Heavy_Armor_216_N_HD.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_N_HD.png",
+   "packed": true
+  },
+  {
+   "name": "M_DT_sniper_01_172_C_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_DT_sniper_01_172_C_HD.tga",
+   "packed": true
+  },
+  {
+   "name": "M_DT_sniper_01_172_N_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_DT_sniper_01_172_N_HD.tga",
+   "packed": true
+  },
+  {
+   "name": "M_Upper_Clothes_Clothes_DT_Shield_01_175_C_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_Upper_Clothes_Clothes_DT_Shield_01_175_C_HD.tga",
+   "packed": true
+  },
+  {
+   "name": "M_Upper_Clothes_Clothes_DT_Shield_01_175_N_HD.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_Upper_Clothes_Clothes_DT_Shield_01_175_N_HD.tga",
+   "packed": true
+  },
+  {
+   "name": "Raid_DT_FixedBody_01_3P_C.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\Raid_DT_FixedBody_01_3P_C.png",
+   "packed": true
+  },
+  {
+   "name": "Raid_DT_FixedBody_01_3P_N.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\Raid_DT_FixedBody_01_3P_N.png",
+   "packed": true
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\boss_storm_marshal.fbx",
+ "size_mb": 0.96,
+ "mesh_count": 1,
+ "armature_count": 1,
+ "total_verts": 10084,
+ "total_polys": 9948,
+ "total_tris": 19700,
+ "bounds": {
+  "min": [
+   -0.6864,
+   -1.03,
+   -0.0
+  ],
+  "max": [
+   0.6864,
+   0.455,
+   2.27
+  ],
+  "size": [
+   1.3728,
+   1.485,
+   2.27
+  ]
+ },
+ "armatures": [
+  {
+   "name": "boss_storm_marshalRig",
+   "bone_count": 12,
+   "sample_bones": [
+    "Pelvis",
+    "Spine",
+    "Head",
+    "Head_end",
+    "Arm.L",
+    "Arm.L_end",
+    "Arm.R",
+    "Arm.R_end",
+    "Leg.L",
+    "Leg.L_end",
+    "Leg.R",
+    "Leg.R_end"
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "name": "boss_storm_marshalRig|boss_storm_marshalRig|Fire",
+   "frame_start": 1.0,
+   "frame_end": 8.0,
+   "fcurves": 79
+  },
+  {
+   "name": "boss_storm_marshalRig|boss_storm_marshalRig|Fire.001",
+   "frame_start": 1.0,
+   "frame_end": 8.0,
+   "fcurves": 79
+  },
+  {
+   "name": "boss_storm_marshalRig|boss_storm_marshalRig|Hit",
+   "frame_start": 1.0,
+   "frame_end": 16.0,
+   "fcurves": 79
+  },
+  {
+   "name": "boss_storm_marshalRig|boss_storm_marshalRig|Hit.001",
+   "frame_start": 1.0,
+   "frame_end": 16.0,
+   "fcurves": 79
+  },
+  {
+   "name": "boss_storm_marshalRig|boss_storm_marshalRig|Idle",
+   "frame_start": 1.0,
+   "frame_end": 48.0,
+   "fcurves": 79
+  },
+  {
+   "name": "boss_storm_marshalRig|boss_storm_marshalRig|Idle.001",
+   "frame_start": 1.0,
+   "frame_end": 48.0,
+   "fcurves": 79
+  },
+  {
+   "name": "boss_storm_marshalRig|boss_storm_marshalRig|Run",
+   "frame_start": 1.0,
+   "frame_end": 24.0,
+   "fcurves": 79
+  },
+  {
+   "name": "boss_storm_marshalRig|boss_storm_marshalRig|Run.001",
+   "frame_start": 1.0,
+   "frame_end": 24.0,
+   "fcurves": 79
+  }
+ ],
+ "objects": [
+  {
+   "name": "boss_storm_marshal",
+   "verts": 10084,
+   "polys": 9948,
+   "tris": 19700,
+   "materials": [
+    {
+     "name": "Fabric",
+     "images": []
+    },
+    {
+     "name": "Armor",
+     "images": []
+    },
+    {
+     "name": "Mark",
+     "images": []
+    },
+    {
+     "name": "GunDark",
+     "images": []
+    },
+    {
+     "name": "Sight",
+     "images": []
+    },
+    {
+     "name": "Polymer",
+     "images": []
+    },
+    {
+     "name": "Metal",
+     "images": []
+    },
+    {
+     "name": "Accent",
+     "images": []
+    },
+    {
+     "name": "Steel",
+     "images": []
+    },
+    {
+     "name": "Gunmetal",
+     "images": []
+    }
+   ],
+   "parent": "boss_storm_marshalRig"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,124 @@
+{
+ "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\enemy_assault.fbx",
+ "size_mb": 0.69,
+ "mesh_count": 1,
+ "armature_count": 1,
+ "total_verts": 8502,
+ "total_polys": 8460,
+ "total_tris": 16628,
+ "bounds": {
+  "min": [
+   -0.545,
+   -0.7647,
+   -0.0
+  ],
+  "max": [
+   0.5328,
+   0.365,
+   2.14
+  ],
+  "size": [
+   1.0778,
+   1.1297,
+   2.14
+  ]
+ },
+ "armatures": [
+  {
+   "name": "enemy_assaultRig",
+   "bone_count": 12,
+   "sample_bones": [
+    "Pelvis",
+    "Spine",
+    "Head",
+    "Head_end",
+    "Arm.L",
+    "Arm.L_end",
+    "Arm.R",
+    "Arm.R_end",
+    "Leg.L",
+    "Leg.L_end",
+    "Leg.R",
+    "Leg.R_end"
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "name": "enemy_assaultRig|enemy_assaultRig|Fire",
+   "frame_start": 1.0,
+   "frame_end": 8.0,
+   "fcurves": 79
+  },
+  {
+   "name": "enemy_assaultRig|enemy_assaultRig|Hit",
+   "frame_start": 1.0,
+   "frame_end": 16.0,
+   "fcurves": 79
+  },
+  {
+   "name": "enemy_assaultRig|enemy_assaultRig|Idle",
+   "frame_start": 1.0,
+   "frame_end": 48.0,
+   "fcurves": 79
+  },
+  {
+   "name": "enemy_assaultRig|enemy_assaultRig|Run",
+   "frame_start": 1.0,
+   "frame_end": 24.0,
+   "fcurves": 79
+  }
+ ],
+ "objects": [
+  {
+   "name": "enemy_assault",
+   "verts": 8502,
+   "polys": 8460,
+   "tris": 16628,
+   "materials": [
+    {
+     "name": "Fabric",
+     "images": []
+    },
+    {
+     "name": "Armor",
+     "images": []
+    },
+    {
+     "name": "Mark",
+     "images": []
+    },
+    {
+     "name": "GunDark",
+     "images": []
+    },
+    {
+     "name": "Sight",
+     "images": []
+    },
+    {
+     "name": "Polymer",
+     "images": []
+    },
+    {
+     "name": "Metal",
+     "images": []
+    },
+    {
+     "name": "Accent",
+     "images": []
+    },
+    {
+     "name": "Steel",
+     "images": []
+    },
+    {
+     "name": "Gunmetal",
+     "images": []
+    }
+   ],
+   "parent": "enemy_assaultRig"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,51 @@
+{
+  "tool": "Python 3 + Pillow，固定几何图形与程序化噪点磨损",
+  "license": "项目内原创生成，可随项目修改与分发",
+  "assets": [
+    {
+      "file": "Assets/Resources/Art/Decals/decal_maintenance.png",
+      "size": [
+        1024,
+        512
+      ],
+      "source": "本地程序化原创绘制，无外部图片、无文字、无官方素材",
+      "description": "检修徽记与诊断面板，用于墙面和设备侧板"
+    },
+    {
+      "file": "Assets/Resources/Art/Decals/decal_reactor_warning.png",
+      "size": [
+        1024,
+        512
+      ],
+      "source": "本地程序化原创绘制，无外部图片、无文字、无官方素材",
+      "description": "能量设备警示贴片，用于反应堆与危险区域墙面"
+    },
+    {
+      "file": "Assets/Resources/Art/Decals/decal_route_arrow.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "source": "本地程序化原创绘制，无外部图片、无文字、无官方素材",
+      "description": "地面推进方向箭头，用于主通道与侧翼通道"
+    },
+    {
+      "file": "Assets/Resources/Art/Decals/decal_cargo_mark.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "source": "本地程序化原创绘制，无外部图片、无文字、无官方素材",
+      "description": "货箱识别章，用于货运区地面和储物位置"
+    },
+    {
+      "file": "Assets/Resources/Art/Decals/decal_access_chevrons.png",
+      "size": [
+        1024,
+        256
+      ],
+      "source": "本地程序化原创绘制，无外部图片、无文字、无官方素材",
+      "description": "连续导向条，用于门区与墙面横向标识"
+    }
+  ]
+}

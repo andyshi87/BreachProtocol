@@ -1,0 +1,97 @@
+{
+ "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\staging\\水墨小刀\\小刀.fbx",
+ "size_mb": 0.47,
+ "mesh_count": 1,
+ "armature_count": 0,
+ "total_verts": 6526,
+ "total_polys": 6504,
+ "total_tris": 6504,
+ "bounds": {
+  "min": [
+   -16.2849,
+   -2.4143,
+   408.2776
+  ],
+  "max": [
+   -0.67,
+   0.1442,
+   409.7037
+  ],
+  "size": [
+   15.615,
+   2.5586,
+   1.4261
+  ]
+ },
+ "armatures": [],
+ "actions": [],
+ "objects": [
+  {
+   "name": "mesh_360",
+   "verts": 6526,
+   "polys": 6504,
+   "tris": 6504,
+   "materials": [
+    {
+     "name": "mat_71",
+     "images": [
+      {
+       "name": "00000002A34BA570.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\staging\\水墨小刀\\00000002A34BA570.png"
+      },
+      {
+       "name": "00000001FED4C220.png",
+       "size": [
+        0,
+        0
+       ],
+       "filepath": "D:\\软件\\2025.02.12_15.16.22_DeltaForceClient-Win64-Shipping.exe_24760\\frame_0\\00000001FED4C220.png"
+      },
+      {
+       "name": "00000002A34BA570.png.001",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\staging\\水墨小刀\\00000002A34BA570.png"
+      }
+     ]
+    }
+   ],
+   "parent": null
+  }
+ ],
+ "images": [
+  {
+   "name": "00000001FED4C220.png",
+   "size": [
+    0,
+    0
+   ],
+   "filepath": "D:\\软件\\2025.02.12_15.16.22_DeltaForceClient-Win64-Shipping.exe_24760\\frame_0\\00000001FED4C220.png",
+   "packed": false
+  },
+  {
+   "name": "00000002A34BA570.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\staging\\水墨小刀\\00000002A34BA570.png",
+   "packed": false
+  },
+  {
+   "name": "00000002A34BA570.png.001",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\staging\\水墨小刀\\00000002A34BA570.png",
+   "packed": false
+  }
+ ]
+}

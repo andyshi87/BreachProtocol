@@ -1,0 +1,82 @@
+[
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_heavy.fbx",
+    "bytes": 4934396,
+    "meshes": 2,
+    "tris": 22123,
+    "materials": [
+      "MW67_HeavyArmor",
+      "MW67_HeavyBody"
+    ],
+    "armatures": 1,
+    "bones": 149,
+    "actions": [
+      "M_HS_Heavy_Armor_216_3P_HD.ao|M_HS_Heavy_Armor_216_3P_HD.ao|Fir",
+      "M_HS_Heavy_Armor_216_3P_HD.ao|M_HS_Heavy_Armor_216_3P_HD.ao|Hit",
+      "M_HS_Heavy_Armor_216_3P_HD.ao|M_HS_Heavy_Armor_216_3P_HD.ao|Idl",
+      "M_HS_Heavy_Armor_216_3P_HD.ao|M_HS_Heavy_Armor_216_3P_HD.ao|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_heavy_lod1.fbx",
+    "bytes": 3528604,
+    "meshes": 2,
+    "tris": 3982,
+    "materials": [
+      "MW67_HeavyArmor",
+      "MW67_HeavyBody"
+    ],
+    "armatures": 1,
+    "bones": 149,
+    "actions": [
+      "M_HS_Heavy_Armor_216_3P_HD.ao|M_HS_Heavy_Armor_216_3P_HD.ao|Fir",
+      "M_HS_Heavy_Armor_216_3P_HD.ao|M_HS_Heavy_Armor_216_3P_HD.ao|Hit",
+      "M_HS_Heavy_Armor_216_3P_HD.ao|M_HS_Heavy_Armor_216_3P_HD.ao|Idl",
+      "M_HS_Heavy_Armor_216_3P_HD.ao|M_HS_Heavy_Armor_216_3P_HD.ao|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_breacher.fbx",
+    "bytes": 5361276,
+    "meshes": 4,
+    "tris": 25118,
+    "materials": [
+      "MW67_BreacherFace",
+      "MW67_BreacherLower",
+      "MW67_BreacherOvercoat",
+      "MW67_BreacherUpper"
+    ],
+    "armatures": 1,
+    "bones": 148,
+    "actions": [
+      "M_Reis_220_3P_HD.ao|M_Reis_220_3P_HD.ao|Fire",
+      "M_Reis_220_3P_HD.ao|M_Reis_220_3P_HD.ao|Hit",
+      "M_Reis_220_3P_HD.ao|M_Reis_220_3P_HD.ao|Idle",
+      "M_Reis_220_3P_HD.ao|M_Reis_220_3P_HD.ao|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_breacher_lod1.fbx",
+    "bytes": 4041228,
+    "meshes": 4,
+    "tris": 4256,
+    "materials": [
+      "MW67_BreacherFace",
+      "MW67_BreacherLower",
+      "MW67_BreacherOvercoat",
+      "MW67_BreacherUpper"
+    ],
+    "armatures": 1,
+    "bones": 148,
+    "actions": [
+      "M_Reis_220_3P_HD.ao|M_Reis_220_3P_HD.ao|Fire",
+      "M_Reis_220_3P_HD.ao|M_Reis_220_3P_HD.ao|Hit",
+      "M_Reis_220_3P_HD.ao|M_Reis_220_3P_HD.ao|Idle",
+      "M_Reis_220_3P_HD.ao|M_Reis_220_3P_HD.ao|Run"
+    ],
+    "max_vertex_influences": 4
+  }
+]

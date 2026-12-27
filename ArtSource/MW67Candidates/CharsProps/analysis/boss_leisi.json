@@ -1,0 +1,324 @@
+{
+ "file": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\leisi.fbx",
+ "size_mb": 77.73,
+ "mesh_count": 5,
+ "armature_count": 1,
+ "total_verts": 39553,
+ "total_polys": 57617,
+ "total_tris": 57617,
+ "bounds": {
+  "min": [
+   -0.6933,
+   -0.2846,
+   -0.0199
+  ],
+  "max": [
+   0.7001,
+   0.2572,
+   1.8273
+  ],
+  "size": [
+   1.3934,
+   0.5417,
+   1.8472
+  ]
+ },
+ "armatures": [
+  {
+   "name": "M_Reis_220_3P_HD.ao",
+   "bone_count": 113,
+   "sample_bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightForeArmTwist_2",
+    "RightForeArmTwist_1",
+    "RightHand",
+    "RightHandThumb1",
+    "RightHandThumb2",
+    "RightHandThumb3",
+    "Weapon_RightHand_Joint",
+    "RightInHandRing",
+    "RightHandRing1",
+    "RightHandRing2",
+    "RightHandRing3",
+    "RightInHandPinky",
+    "RightHandPinky1",
+    "RightHandPinky2",
+    "RightHandPinky3",
+    "RightHandMiddle1",
+    "RightHandMiddle2",
+    "RightHandMiddle3",
+    "RightHandIndex1",
+    "RightHandIndex2",
+    "RightHandIndex3",
+    "RightArmTwist",
+    "Neck",
+    "Head",
+    "Head_Joint",
+    "Bone055",
+    "Bone057",
+    "Bone056",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftForeArmTwist_2",
+    "LeftForeArmTwist_1",
+    "LeftHand",
+    "LeftHandThumb1",
+    "LeftHandThumb2",
+    "LeftHandThumb3"
+   ]
+  }
+ ],
+ "actions": [],
+ "objects": [
+  {
+   "name": "M_Reis_220_3P_HD.mo",
+   "verts": 9013,
+   "polys": 16396,
+   "tris": 16396,
+   "materials": [
+    {
+     "name": "VM_HDCharacter_skin_Master_V2_Inst.001",
+     "images": [
+      {
+       "name": "M_Head_Faces_Face_REIS_New_220_C.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Head_Faces_Face_REIS_New_220_C.png"
+      },
+      {
+       "name": "M_Head_Faces_Face_REIS_New_220_N.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Head_Faces_Face_REIS_New_220_N.png"
+      }
+     ]
+    }
+   ],
+   "parent": "M_Reis_220_3P_HD.ao"
+  },
+  {
+   "name": "M_Reis_220_3P_HD.mo.001",
+   "verts": 7788,
+   "polys": 13333,
+   "tris": 13333,
+   "materials": [
+    {
+     "name": "材质.015",
+     "images": [
+      {
+       "name": "M_HS_Romytheus_Lower_C.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Lower_C.tga"
+      },
+      {
+       "name": "M_HS_Romytheus_Lower_N.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Lower_N.tga"
+      },
+      {
+       "name": "M_HS_Romytheus_Lower_C.tga.001",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Lower_C.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "M_Reis_220_3P_HD.ao"
+  },
+  {
+   "name": "M_Reis_220_3P_HD.mo.002",
+   "verts": 6892,
+   "polys": 11022,
+   "tris": 11022,
+   "materials": [
+    {
+     "name": "材质.013",
+     "images": [
+      {
+       "name": "M_Upper_Clothes_Clothes_REIE_New_220_C.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.tga"
+      },
+      {
+       "name": "M_HS_Romytheus_Upper_N.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Upper_N.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "M_Reis_220_3P_HD.ao"
+  },
+  {
+   "name": "M_Reis_220_3P_HD.mo.003",
+   "verts": 4836,
+   "polys": 7560,
+   "tris": 7560,
+   "materials": [
+    {
+     "name": "材质.014",
+     "images": [
+      {
+       "name": "M_Upper_Clothes_Overcoat_REIS_New_220_C.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.tga"
+      },
+      {
+       "name": "M_Upper_Clothes_Overcoat_REIS_New_220_N.tga",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.tga"
+      }
+     ]
+    }
+   ],
+   "parent": "M_Reis_220_3P_HD.ao"
+  },
+  {
+   "name": "M_Reis_220_3P_HD.mo.004",
+   "verts": 11024,
+   "polys": 9306,
+   "tris": 9306,
+   "materials": [
+    {
+     "name": "VM_HDCharacter_Hair_Master_V2_Inst.001",
+     "images": [
+      {
+       "name": "M_Bottom_REIS_New_220_MRA.png",
+       "size": [
+        2048,
+        2048
+       ],
+       "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Bottom_REIS_New_220_MRA.png"
+      }
+     ]
+    }
+   ],
+   "parent": "M_Reis_220_3P_HD.ao"
+  }
+ ],
+ "images": [
+  {
+   "name": "M_Bottom_REIS_New_220_MRA.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Bottom_REIS_New_220_MRA.png",
+   "packed": true
+  },
+  {
+   "name": "M_Head_Faces_Face_REIS_New_220_C.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Head_Faces_Face_REIS_New_220_C.png",
+   "packed": true
+  },
+  {
+   "name": "M_Head_Faces_Face_REIS_New_220_N.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Head_Faces_Face_REIS_New_220_N.png",
+   "packed": true
+  },
+  {
+   "name": "M_HS_Romytheus_Lower_C.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Lower_C.tga",
+   "packed": true
+  },
+  {
+   "name": "M_HS_Romytheus_Lower_C.tga.001",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Lower_C.tga",
+   "packed": true
+  },
+  {
+   "name": "M_HS_Romytheus_Lower_N.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Lower_N.tga",
+   "packed": true
+  },
+  {
+   "name": "M_HS_Romytheus_Upper_N.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_HS_Romytheus_Upper_N.tga",
+   "packed": true
+  },
+  {
+   "name": "M_Upper_Clothes_Clothes_REIE_New_220_C.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Clothes_REIE_New_220_C.tga",
+   "packed": true
+  },
+  {
+   "name": "M_Upper_Clothes_Overcoat_REIS_New_220_C.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_C.tga",
+   "packed": true
+  },
+  {
+   "name": "M_Upper_Clothes_Overcoat_REIS_New_220_N.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\雷斯\\textures\\M_Upper_Clothes_Overcoat_REIS_New_220_N.tga",
+   "packed": true
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+[
+ {
+  "name": "DT_FireFlamer_01_3P_HD.mo",
+  "parent": "DT_FireFlamer_01_3P_HD.ao",
+  "parent_type": "OBJECT",
+  "tris": 20227,
+  "verts": 11421,
+  "min": [
+   -0.704,
+   -0.289,
+   -0.001
+  ],
+  "max": [
+   0.701,
+   0.24,
+   1.82
+  ],
+  "size": [
+   1.405,
+   0.529,
+   1.821
+  ],
+  "mats": [
+   "材质.008"
+  ],
+  "vgroups": 58,
+  "mods": [
+   "ARMATURE"
+  ]
+ },
+ {
+  "name": "DT_RPGer_01_3P_HD.001",
+  "parent": "DT_RPGer_01_3P_HD",
+  "parent_type": "OBJECT",
+  "tris": 24246,
+  "verts": 16437,
+  "min": [
+   -10.719,
+   -0.283,
+   -0.0
+  ],
+  "max": [
+   -9.325,
+   0.337,
+   2.031
+  ],
+  "size": [
+   1.394,
+   0.62,
+   2.031
+  ],
+  "mats": [
+   "材质.002"
+  ],
+  "vgroups": 58,
+  "mods": [
+   "ARMATURE"
+  ]
+ },
+ {
+  "name": "DT_Shield_01_3P_HD.mo",
+  "parent": "DT_Shield_01_3P_HD.ao",
+  "parent_type": "OBJECT",
+  "tris": 384,
+  "verts": 247,
+  "min": [
+   -3.751,
+   -0.164,
+   1.602
+  ],
+  "max": [
+   -3.485,
+   -0.04,
+   1.785
+  ],
+  "size": [
+   0.266,
+   0.124,
+   0.183
+  ],
+  "mats": [
+   "材质.006"
+  ],
+  "vgroups": 1,
+  "mods": [
+   "ARMATURE"
+  ]
+ },
+ {
+  "name": "DT_Shield_01_3P_HD.mo.001",
+  "parent": "DT_Shield_01_3P_HD.ao",
+  "parent_type": "OBJECT",
+  "tris": 22735,
+  "verts": 12842,
+  "min": [
+   -4.317,
+   -0.287,
+   -0.007
+  ],
+  "max": [
+   -2.917,
+   0.209,
+   1.816
+  ],
+  "size": [
+   1.4,
+   0.496,
+   1.823
+  ],
+  "mats": [
+   "材质.005"
+  ],
+  "vgroups": 58,
+  "mods": [
+   "ARMATURE"
+  ]
+ },
+ {
+  "name": "DT_sniper_01_3P_HD.mo",
+  "parent": "DT_sniper_01_3P_HD.ao",
+  "parent_type": "OBJECT",
+  "tris": 23125,
+  "verts": 12779,
+  "min": [
+   -2.578,
+   -0.288,
+   -0.0
+  ],
+  "max": [
+   -1.179,
+   0.25,
+   1.801
+  ],
+  "size": [
+   1.399,
+   0.538,
+   1.801
+  ],
+  "mats": [
+   "材质.007"
+  ],
+  "vgroups": 58,
+  "mods": [
+   "ARMATURE"
+  ]
+ },
+ {
+  "name": "HS_FireFlamer_01_3P_HD.mo",
+  "parent": "HS_FireFlamer_01_3P_HD.ao",
+  "parent_type": "OBJECT",
+  "tris": 17729,
+  "verts": 10577,
+  "min": [
+   -7.517,
+   -0.287,
+   -0.003
+  ],
+  "max": [
+   -6.118,
+   0.312,
+   1.821
+  ],
+  "size": [
+   1.399,
+   0.599,
+   1.824
+  ],
+  "mats": [
+   "材质"
+  ],
+  "vgroups": 58,
+  "mods": [
+   "ARMATURE"
+  ]
+ },
+ {
+  "name": "M_DT_Heavy_Armor_215_3P_HD.mo",
+  "parent": "M_DT_Heavy_Armor_215_3P_HD.ao",
+  "parent_type": "OBJECT",
+  "tris": 39842,
+  "verts": 27292,
+  "min": [
+   -5.971,
+   -0.308,
+   -0.0
+  ],
+  "max": [
+   -4.574,
+   0.409,
+   1.8
+  ],
+  "size": [
+   1.397,
+   0.717,
+   1.8
+  ],
+  "mats": [
+   "材质.004"
+  ],
+  "vgroups": 58,
+  "mods": [
+   "ARMATURE"
+  ]
+ },
+ {
+  "name": "M_DT_Heavy_Armor_215_3P_HD.mo.001",
+  "parent": "M_DT_Heavy_Armor_215_3P_HD.ao",
+  "parent_type": "OBJECT",
+  "tris": 1952,
+  "verts": 1464,
+  "min": [
+   -5.604,
+   -0.142,
+   0.648
+  ],
+  "max": [
+   -4.963,
+   0.382,
+   1.339
+  ],
+  "size": [
+   0.641,
+   0.524,
+   0.691
+  ],
+  "mats": [
+   "材质.003"
+  ],
+  "vgroups": 6,
+  "mods": [
+   "ARMATURE"
+  ]
+ },
+ {
+  "name": "M_HS_Heavy_Armor_216_3P_HD.mo",
+  "parent": "M_HS_Heavy_Armor_216_3P_HD.ao",
+  "parent_type": "OBJECT",
+  "tris": 9623,
+  "verts": 7091,
+  "min": [
+   -0.697,
+   -0.285,
+   0.686
+  ],
+  "max": [
+   0.697,
+   0.213,
+   1.576
+  ],
+  "size": [
+   1.394,
+   0.498,
+   0.89
+  ],
+  "mats": [
+   "材质.010"
+  ],
+  "vgroups": 38,
+  "mods": [
+   "ARMATURE"
+  ]
+ },
+ {
+  "name": "M_HS_Heavy_Armor_216_3P_HD.mo.001",
+  "parent": "M_HS_Heavy_Armor_216_3P_HD.ao",
+  "parent_type": "OBJECT",
+  "tris": 29194,
+  "verts": 19144,
+  "min": [
+   -0.689,
+   -0.268,
+   -0.009
+  ],
+  "max": [
+   0.689,
+   0.41,
+   1.813
+  ],
+  "size": [
+   1.378,
+   0.678,
+   1.822
+  ],
+  "mats": [
+   "材质.009"
+  ],
+  "vgroups": 50,
+  "mods": [
+   "ARMATURE"
+  ]
+ },
+ {
+  "name": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.mo",
+  "parent": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.ao",
+  "parent_type": "OBJECT",
+  "tris": 8119,
+  "verts": 6025,
+  "min": [
+   -0.149,
+   -0.212,
+   1.545
+  ],
+  "max": [
+   0.148,
+   0.141,
+   1.849
+  ],
+  "size": [
+   0.297,
+   0.353,
+   0.304
+  ],
+  "mats": [
+   "材质.010"
+  ],
+  "vgroups": 1,
+  "mods": [
+   "ARMATURE"
+  ]
+ },
+ {
+  "name": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.mo.001",
+  "parent": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.ao",
+  "parent_type": "OBJECT",
+  "tris": 228,
+  "verts": 236,
+  "min": [
+   -0.129,
+   -0.222,
+   1.519
+  ],
+  "max": [
+   0.129,
+   -0.079,
+   1.694
+  ],
+  "size": [
+   0.258,
+   0.143,
+   0.175
+  ],
+  "mats": [
+   "材质.011",
+   "材质.012"
+  ],
+  "vgroups": 1,
+  "mods": [
+   "ARMATURE"
+  ]
+ },
+ {
+  "name": "Raid_DT_FixedBody_01_3P_HD.001",
+  "parent": "Raid_DT_FixedBody_01_3P_HD",
+  "parent_type": "OBJECT",
+  "tris": 27096,
+  "verts": 59936,
+  "min": [
+   -8.942,
+   -0.285,
+   -0.002
+  ],
+  "max": [
+   -7.545,
+   0.207,
+   1.812
+  ],
+  "size": [
+   1.397,
+   0.492,
+   1.814
+  ],
+  "mats": [
+   "材质.001"
+  ],
+  "vgroups": 59,
+  "mods": [
+   "ARMATURE"
+  ]
+ }
+]

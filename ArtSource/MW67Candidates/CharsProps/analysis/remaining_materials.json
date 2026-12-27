@@ -1,0 +1,761 @@
+{
+  "soldiers": {
+    "blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\无标题.blend",
+    "objects": [
+      {
+        "name": "DT_FireFlamer_01_3P_HD.mo",
+        "parent": "DT_FireFlamer_01_3P_HD.ao",
+        "tris": 20228,
+        "materials": [
+          {
+            "name": "材质.008",
+            "images": [
+              {
+                "name": "DT_FireFlamer_01_173_C_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_FireFlamer_01_173_C_HD.tga"
+              },
+              {
+                "name": "DT_FireFlamer_01_173_N_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_FireFlamer_01_173_N_HD.tga"
+              },
+              {
+                "name": "DT_FireFlamer_01_173_M_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_FireFlamer_01_173_M_HD.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DT_RPGer_01_3P_HD.001",
+        "parent": "DT_RPGer_01_3P_HD",
+        "tris": 24246,
+        "materials": [
+          {
+            "name": "材质.002",
+            "images": [
+              {
+                "name": "DT_assaulter_01_C_HD.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_assaulter_01_C_HD.png"
+              },
+              {
+                "name": "DT_assaulter_01_S_HD.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_assaulter_01_S_HD.png"
+              },
+              {
+                "name": "DT_assaulter_01_N_HD.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_assaulter_01_N_HD.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DT_Shield_01_3P_HD.mo",
+        "parent": "DT_Shield_01_3P_HD.ao",
+        "tris": 384,
+        "materials": [
+          {
+            "name": "材质.006",
+            "images": []
+          }
+        ]
+      },
+      {
+        "name": "DT_Shield_01_3P_HD.mo.001",
+        "parent": "DT_Shield_01_3P_HD.ao",
+        "tris": 22735,
+        "materials": [
+          {
+            "name": "材质.005",
+            "images": [
+              {
+                "name": "M_Upper_Clothes_Clothes_DT_Shield_01_175_C_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_Upper_Clothes_Clothes_DT_Shield_01_175_C_HD.tga"
+              },
+              {
+                "name": "M_Upper_Clothes_Clothes_DT_Shield_01_175_N_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_Upper_Clothes_Clothes_DT_Shield_01_175_N_HD.tga"
+              },
+              {
+                "name": "M_Upper_Clothes_Clothes_DT_Shield_01_175_M_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_Upper_Clothes_Clothes_DT_Shield_01_175_M_HD.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DT_sniper_01_3P_HD.mo",
+        "parent": "DT_sniper_01_3P_HD.ao",
+        "tris": 23125,
+        "materials": [
+          {
+            "name": "材质.007",
+            "images": [
+              {
+                "name": "M_DT_sniper_01_172_C_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_DT_sniper_01_172_C_HD.tga"
+              },
+              {
+                "name": "M_DT_sniper_01_172_M_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_DT_sniper_01_172_M_HD.tga"
+              },
+              {
+                "name": "M_DT_sniper_01_172_N_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\M_DT_sniper_01_172_N_HD.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "HS_FireFlamer_01_3P_HD.mo",
+        "parent": "HS_FireFlamer_01_3P_HD.ao",
+        "tris": 17730,
+        "materials": [
+          {
+            "name": "材质",
+            "images": [
+              {
+                "name": "HS_FireFlamer_C_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_FireFlamer_C_HD.tga"
+              },
+              {
+                "name": "HS_FireFlamer_MRO_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_FireFlamer_MRO_HD.tga"
+              },
+              {
+                "name": "HS_FireFlamer_N_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_FireFlamer_N_HD.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_DT_Heavy_Armor_215_3P_HD.mo",
+        "parent": "M_DT_Heavy_Armor_215_3P_HD.ao",
+        "tris": 39842,
+        "materials": [
+          {
+            "name": "材质.004",
+            "images": [
+              {
+                "name": "DT_Heavy_Armor_215_C_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215_C_HD.tga"
+              },
+              {
+                "name": "DT_Heavy_Armor_215_N_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215_N_HD.tga"
+              },
+              {
+                "name": "DT_Heavy_Armor_215_M_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215_M_HD.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_DT_Heavy_Armor_215_3P_HD.mo.001",
+        "parent": "M_DT_Heavy_Armor_215_3P_HD.ao",
+        "tris": 1952,
+        "materials": [
+          {
+            "name": "材质.003",
+            "images": [
+              {
+                "name": "DT_Heavy_Armor_215A_C_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215A_C_HD.tga"
+              },
+              {
+                "name": "DT_Heavy_Armor_215A_M_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215A_M_HD.tga"
+              },
+              {
+                "name": "DT_Heavy_Armor_215A_N_HD.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\DT_Heavy_Armor_215A_N_HD.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.mo",
+        "parent": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.ao",
+        "tris": 8119,
+        "materials": [
+          {
+            "name": "材质.010",
+            "images": [
+              {
+                "name": "HS_Heavy_Armor_216_a_C_HD.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_C_HD.png"
+              },
+              {
+                "name": "HS_Heavy_Armor_216_a_M_HD.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_M_HD.png"
+              },
+              {
+                "name": "HS_Heavy_Armor_216_a_N_HD.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_N_HD.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.mo.001",
+        "parent": "M_Head_Head_Helmet_Heavy_Armor_216_3P_HD.ao",
+        "tris": 228,
+        "materials": [
+          {
+            "name": "材质.011",
+            "images": []
+          },
+          {
+            "name": "材质.012",
+            "images": []
+          }
+        ]
+      },
+      {
+        "name": "M_HS_Heavy_Armor_216_3P_HD.mo",
+        "parent": "M_HS_Heavy_Armor_216_3P_HD.ao",
+        "tris": 9623,
+        "materials": [
+          {
+            "name": "材质.010",
+            "images": [
+              {
+                "name": "HS_Heavy_Armor_216_a_C_HD.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_C_HD.png"
+              },
+              {
+                "name": "HS_Heavy_Armor_216_a_M_HD.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_M_HD.png"
+              },
+              {
+                "name": "HS_Heavy_Armor_216_a_N_HD.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_a_N_HD.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_HS_Heavy_Armor_216_3P_HD.mo.001",
+        "parent": "M_HS_Heavy_Armor_216_3P_HD.ao",
+        "tris": 29194,
+        "materials": [
+          {
+            "name": "材质.009",
+            "images": [
+              {
+                "name": "HS_Heavy_Armor_216_C_HD.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_C_HD.png"
+              },
+              {
+                "name": "HS_Heavy_Armor_216_M_HD.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_M_HD.png"
+              },
+              {
+                "name": "HS_Heavy_Armor_216_N_HD.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\HS_Heavy_Armor_216_N_HD.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Raid_DT_FixedBody_01_3P_HD.001",
+        "parent": "Raid_DT_FixedBody_01_3P_HD",
+        "tris": 27096,
+        "materials": [
+          {
+            "name": "材质.001",
+            "images": [
+              {
+                "name": "Raid_DT_FixedBody_01_3P_C.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\Raid_DT_FixedBody_01_3P_C.png"
+              },
+              {
+                "name": "Raid_DT_FixedBody_01_3P_MRA.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\Raid_DT_FixedBody_01_3P_MRA.png"
+              },
+              {
+                "name": "Raid_DT_FixedBody_01_3P_N.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\小兵模型\\textures\\Raid_DT_FixedBody_01_3P_N.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "棱角球",
+        "parent": null,
+        "tris": 80,
+        "materials": []
+      },
+      {
+        "name": "棱角球.001",
+        "parent": null,
+        "tris": 80,
+        "materials": []
+      }
+    ]
+  },
+  "raven": {
+    "blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\无标题.blend",
+    "objects": [
+      {
+        "name": "F_HS_BOSS03_HD.mo.006",
+        "parent": "M_DT_BOSS05_3P_HD.ao",
+        "tris": 420,
+        "materials": [
+          {
+            "name": "材质.003",
+            "images": [
+              {
+                "name": "F_Head_Faces_Face_HS_BOSS03_C.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\F_Head_Faces_Face_HS_BOSS03_C.tga"
+              },
+              {
+                "name": "F_Head_Faces_Face_HS_BOSS03_N.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\F_Head_Faces_Face_HS_BOSS03_N.tga"
+              },
+              {
+                "name": "F_Head_Faces_Face_HS_BOSS03_MRA.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\F_Head_Faces_Face_HS_BOSS03_MRA.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_DT_BOSS05_3P_HD.mo",
+        "parent": "M_DT_BOSS05_3P_HD.ao",
+        "tris": 23311,
+        "materials": [
+          {
+            "name": "材质.020",
+            "images": [
+              {
+                "name": "M_DT_BOSS05_Body_N.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Body_N.png"
+              },
+              {
+                "name": "M_DT_BOSS05_Body_C.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Body_C.png"
+              },
+              {
+                "name": "M_DT_BOSS05_Body_MRA.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Body_MRA.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_DT_BOSS05_3P_HD.mo.002",
+        "parent": "M_DT_BOSS05_3P_HD.ao",
+        "tris": 3709,
+        "materials": [
+          {
+            "name": "材质.019",
+            "images": [
+              {
+                "name": "M_DT_BOSS05_Head_MRA.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_MRA.png"
+              },
+              {
+                "name": "M_DT_BOSS05_Head_CSAR.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_CSAR.png"
+              },
+              {
+                "name": "M_DT_BOSS05_Head_C.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_C.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_DT_BOSS05_3P_HD.mo.003",
+        "parent": "M_DT_BOSS05_3P_HD.ao",
+        "tris": 6459,
+        "materials": [
+          {
+            "name": "材质.018",
+            "images": [
+              {
+                "name": "M_DT_BOSS05_Head_MRA.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_MRA.png"
+              },
+              {
+                "name": "M_DT_BOSS05_Head_C.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_C.png"
+              },
+              {
+                "name": "M_DT_BOSS05_Head_CSAR.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Head_CSAR.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_DT_BOSS05_3P_HD.mo.004",
+        "parent": "M_DT_BOSS05_3P_HD.ao",
+        "tris": 16980,
+        "materials": [
+          {
+            "name": "材质.017",
+            "images": [
+              {
+                "name": "M_HS_Romytheus_Hair_IDRA.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_HS_Romytheus_Hair_IDRA.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_DT_BOSS05_3P_HD.mo.005",
+        "parent": "M_DT_BOSS05_3P_HD.ao",
+        "tris": 9238,
+        "materials": [
+          {
+            "name": "材质.016",
+            "images": [
+              {
+                "name": "M_DT_BOSS05_Coat_N.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Coat_N.png"
+              },
+              {
+                "name": "M_DT_BOSS05_Coat_C.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Coat_C.png"
+              },
+              {
+                "name": "M_DT_BOSS05_Coat_MRA.png",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\渡鸦\\textures\\M_DT_BOSS05_Coat_MRA.png"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "laotai": {
+    "blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\无标题.blend",
+    "objects": [
+      {
+        "name": "F_HS_BOSS03_HD.mo",
+        "parent": "F_HS_BOSS03_HD.ao",
+        "tris": 7776,
+        "materials": [
+          {
+            "name": "材质",
+            "images": [
+              {
+                "name": "M_Upper_TV_AV_HS_BOSS03_C.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_TV_AV_HS_BOSS03_C.tga"
+              },
+              {
+                "name": "M_Upper_TV_AV_HS_BOSS03_N.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_TV_AV_HS_BOSS03_N.tga"
+              },
+              {
+                "name": "M_Upper_TV_AV_HS_BOSS03_MRA.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\M_Upper_TV_AV_HS_BOSS03_MRA.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "F_HS_BOSS03_HD.mo.001",
+        "parent": "F_HS_BOSS03_HD.ao",
+        "tris": 7545,
+        "materials": [
+          {
+            "name": "材质.003",
+            "images": [
+              {
+                "name": "F_Head_Faces_Face_HS_BOSS03_C.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_Head_Faces_Face_HS_BOSS03_C.tga"
+              },
+              {
+                "name": "F_Head_Faces_Face_HS_BOSS03_N.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_Head_Faces_Face_HS_BOSS03_N.tga"
+              },
+              {
+                "name": "F_Head_Faces_Face_HS_BOSS03_MRA.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_Head_Faces_Face_HS_BOSS03_MRA.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "F_HS_BOSS03_HD.mo.002",
+        "parent": "F_HS_BOSS03_HD.ao",
+        "tris": 12000,
+        "materials": [
+          {
+            "name": "材质.001",
+            "images": [
+              {
+                "name": "F_HS_Upper_BOSS03_C.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Upper_BOSS03_C.tga"
+              },
+              {
+                "name": "F_HS_Upper_BOSS03_N.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Upper_BOSS03_N.tga"
+              },
+              {
+                "name": "F_HS_Upper_BOSS03_MRA.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Upper_BOSS03_MRA.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "F_HS_BOSS03_HD.mo.003",
+        "parent": "F_HS_BOSS03_HD.ao",
+        "tris": 10745,
+        "materials": [
+          {
+            "name": "材质.004",
+            "images": [
+              {
+                "name": "T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\T_VMGen_BaseColorMap_0da7b370ce2f3d31f84672cc15cbb548.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "F_HS_BOSS03_HD.mo.004",
+        "parent": "F_HS_BOSS03_HD.ao",
+        "tris": 8999,
+        "materials": [
+          {
+            "name": "材质.002",
+            "images": [
+              {
+                "name": "F_HS_Lower_BOSS03_C.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Lower_BOSS03_C.tga"
+              },
+              {
+                "name": "F_HS_Lower_BOSS03_N.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Lower_BOSS03_N.tga"
+              },
+              {
+                "name": "F_HS_Lower_BOSS03_MRA.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\老太\\textures\\F_HS_Lower_BOSS03_MRA.tga"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "doctor": {
+    "blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\无标题.blend",
+    "objects": [
+      {
+        "name": "M_HS_Romytheus_3P_HD.mo",
+        "parent": "M_HS_Romytheus_3P_HD.ao",
+        "tris": 12408,
+        "materials": [
+          {
+            "name": "材质.008",
+            "images": [
+              {
+                "name": "M_HS_Romytheus_Upper_C.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Upper_C.tga"
+              },
+              {
+                "name": "M_HS_Romytheus_Upper_N.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Upper_N.tga"
+              },
+              {
+                "name": "M_HS_Romytheus_Upper_MRA.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Upper_MRA.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_HS_Romytheus_3P_HD.mo.001",
+        "parent": "M_HS_Romytheus_3P_HD.ao",
+        "tris": 11740,
+        "materials": [
+          {
+            "name": "材质.009",
+            "images": [
+              {
+                "name": "M_HS_Romytheus_Lower_C.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Lower_C.tga"
+              },
+              {
+                "name": "M_HS_Romytheus_Lower_N.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Lower_N.tga"
+              },
+              {
+                "name": "M_HS_Romytheus_Lower_MRA.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Lower_MRA.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_HS_Romytheus_3P_HD.mo.002",
+        "parent": "M_HS_Romytheus_3P_HD.ao",
+        "tris": 384,
+        "materials": [
+          {
+            "name": "材质.012",
+            "images": [
+              {
+                "name": "T_EyeIrisBaseColor.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\T_EyeIrisBaseColor.tga"
+              },
+              {
+                "name": "iris08_leftEye_nml.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\iris08_leftEye_nml.tga"
+              },
+              {
+                "name": "scleraBright_albedo_2k.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\scleraBright_albedo_2k.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_HS_Romytheus_3P_HD.mo.003",
+        "parent": "M_HS_Romytheus_3P_HD.ao",
+        "tris": 8954,
+        "materials": [
+          {
+            "name": "材质.010",
+            "images": [
+              {
+                "name": "M_HS_Romytheus_Face_C.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Face_C.tga"
+              },
+              {
+                "name": "M_HS_Romytheus_Face_N.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Face_N.tga"
+              },
+              {
+                "name": "M_HS_Romytheus_Face_CSAR.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Face_CSAR.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_HS_Romytheus_3P_HD.mo.004",
+        "parent": "M_HS_Romytheus_3P_HD.ao",
+        "tris": 9902,
+        "materials": [
+          {
+            "name": "材质.011",
+            "images": [
+              {
+                "name": "M_HS_Romytheus_Hair_IDRA.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\博士\\textures\\M_HS_Romytheus_Hair_IDRA.tga"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "saiyide": {
+    "blend": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\无标题.blend",
+    "objects": [
+      {
+        "name": "M_DT_Maurice_205_3P_HD.mo",
+        "parent": "M_DT_Maurice_205_3P_HD.ao",
+        "tris": 9087,
+        "materials": [
+          {
+            "name": "材质.007",
+            "images": [
+              {
+                "name": "M_Head_DT_Maurice_205_C.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Head_DT_Maurice_205_C.tga"
+              },
+              {
+                "name": "M_Head_DT_Maurice_205_N.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Head_DT_Maurice_205_N.tga"
+              },
+              {
+                "name": "M_Head_DT_Maurice_205_MRA.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Head_DT_Maurice_205_MRA.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_DT_Maurice_205_3P_HD.mo.001",
+        "parent": "M_DT_Maurice_205_3P_HD.ao",
+        "tris": 24951,
+        "materials": [
+          {
+            "name": "材质.006",
+            "images": [
+              {
+                "name": "M_DT_Maurice_205_N.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_Maurice_205_N.tga"
+              },
+              {
+                "name": "M_DT_Maurice_205_MRA.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_Maurice_205_MRA.tga"
+              },
+              {
+                "name": "M_DT_Maurice_205_C.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_DT_Maurice_205_C.tga"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "M_DT_Maurice_205_3P_HD.mo.002",
+        "parent": "M_DT_Maurice_205_3P_HD.ao",
+        "tris": 18836,
+        "materials": [
+          {
+            "name": "材质.005",
+            "images": [
+              {
+                "name": "M_Upper_DT_Maurice_205_C.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_DT_Maurice_205_C.tga"
+              },
+              {
+                "name": "M_Upper_DT_Maurice_205_N.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_DT_Maurice_205_N.tga"
+              },
+              {
+                "name": "M_Upper_DT_Maurice_205_MRA.tga",
+                "existing": "D:\\图形资产\\MW67\\三角洲人物模型\\干员+boss+小兵模型\\boss模型\\赛医德\\textures\\M_Upper_DT_Maurice_205_MRA.tga"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

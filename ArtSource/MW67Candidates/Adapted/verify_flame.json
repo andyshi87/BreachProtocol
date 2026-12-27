@@ -1,0 +1,40 @@
+[
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_flame.fbx",
+    "bytes": 4423340,
+    "meshes": 2,
+    "tris": 21224,
+    "materials": [
+      "MW67_FlameRaider",
+      "MW67_WaterInkKnife.001"
+    ],
+    "armatures": 1,
+    "bones": 101,
+    "actions": [
+      "DT_FireFlamer_01_3P_HD.ao|DT_FireFlamer_01_3P_HD.ao|Fire",
+      "DT_FireFlamer_01_3P_HD.ao|DT_FireFlamer_01_3P_HD.ao|Hit",
+      "DT_FireFlamer_01_3P_HD.ao|DT_FireFlamer_01_3P_HD.ao|Idle",
+      "DT_FireFlamer_01_3P_HD.ao|DT_FireFlamer_01_3P_HD.ao|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_flame_lod1.fbx",
+    "bytes": 3350652,
+    "meshes": 2,
+    "tris": 7717,
+    "materials": [
+      "MW67_FlameRaider",
+      "MW67_WaterInkKnife.001"
+    ],
+    "armatures": 1,
+    "bones": 101,
+    "actions": [
+      "DT_FireFlamer_01_3P_HD.ao|DT_FireFlamer_01_3P_HD.ao|Fire",
+      "DT_FireFlamer_01_3P_HD.ao|DT_FireFlamer_01_3P_HD.ao|Hit",
+      "DT_FireFlamer_01_3P_HD.ao|DT_FireFlamer_01_3P_HD.ao|Idle",
+      "DT_FireFlamer_01_3P_HD.ao|DT_FireFlamer_01_3P_HD.ao|Run"
+    ],
+    "max_vertex_influences": 4
+  }
+]

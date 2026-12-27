@@ -1,0 +1,45 @@
+{
+ "id": "Melee_WaterInkKnife",
+ "export": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\exported\\Melee_WaterInkKnife.fbx",
+ "source": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\staging\\水墨小刀\\小刀.fbx",
+ "tris": 6504,
+ "verts": 6526,
+ "size_blender_xyz": [
+  0.0658,
+  0.72,
+  0.118
+ ],
+ "bounds_min_blender": [
+  -0.0329,
+  -0.558,
+  -0.059
+ ],
+ "bounds_max_blender": [
+  0.0329,
+  0.162,
+  0.059
+ ],
+ "source_size": [
+  15.615,
+  2.559,
+  1.426
+ ],
+ "source_length": 15.615,
+ "target_length_m": 0.72,
+ "scale": 0.04611,
+ "pivot": "握柄中心；刀尖朝 Blender -Y（对应 Unity 本地 +Z），握柄尾端朝 Blender +Y",
+ "uv_layers": [
+  "uv_0",
+  "uv_1",
+  "uv_2",
+  "uv_3"
+ ],
+ "materials": [
+  {
+   "name": "MW67_WaterInkKnife",
+   "baseColor": "Textures/Melee_WaterInkKnife_BaseColor.png",
+   "normal": "Textures/Melee_WaterInkKnife_Normal.png",
+   "mra": "Textures/Melee_WaterInkKnife_MRA.png"
+  }
+ ]
+}

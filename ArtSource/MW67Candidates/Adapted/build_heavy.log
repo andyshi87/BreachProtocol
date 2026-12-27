@@ -1,0 +1,28 @@
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:34:15)
+Read blend: "D:\图形资产\MW67\三角洲人物模型\干员+boss+小兵模型\小兵模型\无标题.blend"
+Saved: 'G:\AI work\GAME\BreachProtocolUnity\ArtSource\MW67Candidates\Adapted\previews\heavy_idle.png'
+Time: 00:00.89 (Saving: 00:00.02)
+
+Saved: 'G:\AI work\GAME\BreachProtocolUnity\ArtSource\MW67Candidates\Adapted\previews\heavy_run.png'
+Time: 00:00.04 (Saving: 00:00.01)
+
+Saved: 'G:\AI work\GAME\BreachProtocolUnity\ArtSource\MW67Candidates\Adapted\previews\heavy_fire.png'
+Time: 00:00.07 (Saving: 00:00.04)
+
+Saved: 'G:\AI work\GAME\BreachProtocolUnity\ArtSource\MW67Candidates\Adapted\previews\heavy_hit.png'
+Time: 00:00.04 (Saving: 00:00.01)
+
+
+FBX export starting... 'G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_heavy.fbx'
+(bpy.data.armatures['M_HS_Heavy_Armor_216_3P_HD.ad'], 'POSE')
+(bpy.data.armatures['M_HS_Heavy_Armor_216_3P_HD.ad'], 'POSE')
+export finished in 0.9349 sec.
+
+FBX export starting... 'G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_heavy_lod1.fbx'
+(bpy.data.armatures['M_HS_Heavy_Armor_216_3P_HD.ad'], 'POSE')
+(bpy.data.armatures['M_HS_Heavy_Armor_216_3P_HD.ad'], 'POSE')
+export finished in 0.7022 sec.
+MW67_EXPORTED heavy tris 38817 -> 22123 / 3982 scale 1.17477
+MW67_BUILD_DONE 1
+
+Blender quit

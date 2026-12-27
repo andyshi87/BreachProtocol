@@ -1,0 +1,29 @@
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:34:15)
+Read blend: "D:\图形资产\MW67\三角洲人物模型\干员+boss+小兵模型\小兵模型\无标题.blend"
+Saved: 'G:\AI work\GAME\BreachProtocolUnity\ArtSource\MW67Candidates\Adapted\previews\flame_idle.png'
+Time: 00:00.82 (Saving: 00:00.03)
+
+Saved: 'G:\AI work\GAME\BreachProtocolUnity\ArtSource\MW67Candidates\Adapted\previews\flame_run.png'
+Time: 00:00.05 (Saving: 00:00.02)
+
+Saved: 'G:\AI work\GAME\BreachProtocolUnity\ArtSource\MW67Candidates\Adapted\previews\flame_fire.png'
+Time: 00:00.04 (Saving: 00:00.02)
+
+Saved: 'G:\AI work\GAME\BreachProtocolUnity\ArtSource\MW67Candidates\Adapted\previews\flame_hit.png'
+Time: 00:00.05 (Saving: 00:00.02)
+
+FBX version: 7400
+
+FBX export starting... 'G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_flame.fbx'
+(bpy.data.armatures['DT_FireFlamer_01_3P_HD.ad'], 'POSE')
+(bpy.data.armatures['DT_FireFlamer_01_3P_HD.ad'], 'POSE')
+export finished in 0.4610 sec.
+
+FBX export starting... 'G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_flame_lod1.fbx'
+(bpy.data.armatures['DT_FireFlamer_01_3P_HD.ad'], 'POSE')
+(bpy.data.armatures['DT_FireFlamer_01_3P_HD.ad'], 'POSE')
+export finished in 0.4551 sec.
+MW67_EXPORTED flame tris 20228 -> 21225 / 7718 scale 1.16424
+MW67_BUILD_DONE 1
+
+Blender quit

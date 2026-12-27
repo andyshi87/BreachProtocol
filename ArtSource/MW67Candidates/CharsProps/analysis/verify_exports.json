@@ -1,0 +1,178 @@
+[
+ {
+  "id": "Melee_WaterInkKnife",
+  "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\exported\\Melee_WaterInkKnife.fbx",
+  "bytes": 1626076,
+  "meshes": 1,
+  "armatures": 0,
+  "tris": 6504,
+  "verts": 6526,
+  "bounds_min_blender": [
+   -0.0329,
+   -0.558,
+   -0.059
+  ],
+  "bounds_max_blender": [
+   0.0329,
+   0.162,
+   0.059
+  ],
+  "size_blender_xyz": [
+   0.0658,
+   0.72,
+   0.118
+  ],
+  "materials": [
+   {
+    "name": "MW67_WaterInkKnife",
+    "images": [
+     {
+      "name": "Melee_WaterInkKnife_BaseColor.png",
+      "filepath": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\exported\\Textures\\Melee_WaterInkKnife_BaseColor.png",
+      "exists": true,
+      "size": [
+       2048,
+       2048
+      ]
+     },
+     {
+      "name": "Melee_WaterInkKnife_Normal.png",
+      "filepath": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\exported\\Textures\\Melee_WaterInkKnife_Normal.png",
+      "exists": true,
+      "size": [
+       2048,
+       2048
+      ]
+     },
+     {
+      "name": "Melee_WaterInkKnife_BaseColor.png.001",
+      "filepath": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\exported\\Textures\\Melee_WaterInkKnife_BaseColor.png",
+      "exists": true,
+      "size": [
+       2048,
+       2048
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "Prop_Helmet_HeavyArmor216",
+  "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\exported\\Prop_Helmet_HeavyArmor216.fbx",
+  "bytes": 461244,
+  "meshes": 1,
+  "armatures": 0,
+  "tris": 6494,
+  "verts": 5063,
+  "bounds_min_blender": [
+   -0.1486,
+   -0.1764,
+   0.0
+  ],
+  "bounds_max_blender": [
+   0.1486,
+   0.1764,
+   0.3042
+  ],
+  "size_blender_xyz": [
+   0.2972,
+   0.3528,
+   0.3042
+  ],
+  "materials": [
+   {
+    "name": "MW67_Helmet216",
+    "images": [
+     {
+      "name": "Prop_Helmet_HeavyArmor216_BaseColor.png",
+      "filepath": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\exported\\Textures\\Prop_Helmet_HeavyArmor216_BaseColor.png",
+      "exists": true,
+      "size": [
+       2048,
+       2048
+      ]
+     },
+     {
+      "name": "Prop_Helmet_HeavyArmor216_Normal.png",
+      "filepath": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\exported\\Textures\\Prop_Helmet_HeavyArmor216_Normal.png",
+      "exists": true,
+      "size": [
+       2048,
+       2048
+      ]
+     },
+     {
+      "name": "Prop_Helmet_HeavyArmor216_BaseColor.png.001",
+      "filepath": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\exported\\Textures\\Prop_Helmet_HeavyArmor216_BaseColor.png",
+      "exists": true,
+      "size": [
+       2048,
+       2048
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "Prop_HelmetVisor216",
+  "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\exported\\Prop_HelmetVisor216.fbx",
+  "bytes": 35356,
+  "meshes": 1,
+  "armatures": 0,
+  "tris": 228,
+  "verts": 236,
+  "bounds_min_blender": [
+   -0.1289,
+   -0.0714,
+   0.0
+  ],
+  "bounds_max_blender": [
+   0.1289,
+   0.0714,
+   0.1756
+  ],
+  "size_blender_xyz": [
+   0.2578,
+   0.1428,
+   0.1756
+  ],
+  "materials": [
+   {
+    "name": "MW67_HelmetVisor216",
+    "images": []
+   }
+  ]
+ },
+ {
+  "id": "Prop_ShieldPlate",
+  "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\CharsProps\\exported\\Prop_ShieldPlate.fbx",
+  "bytes": 38940,
+  "meshes": 1,
+  "armatures": 0,
+  "tris": 384,
+  "verts": 247,
+  "bounds_min_blender": [
+   -0.1329,
+   -0.0618,
+   -0.0
+  ],
+  "bounds_max_blender": [
+   0.1329,
+   0.0618,
+   0.1836
+  ],
+  "size_blender_xyz": [
+   0.2658,
+   0.1235,
+   0.1836
+  ],
+  "materials": [
+   {
+    "name": "MW67_ShieldPlate",
+    "images": []
+   }
+  ]
+ }
+]

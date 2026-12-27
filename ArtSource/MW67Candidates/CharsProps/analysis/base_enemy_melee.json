@@ -1,0 +1,120 @@
+{
+ "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\enemy_melee.fbx",
+ "size_mb": 0.65,
+ "mesh_count": 1,
+ "armature_count": 1,
+ "total_verts": 7988,
+ "total_polys": 7978,
+ "total_tris": 15628,
+ "bounds": {
+  "min": [
+   -0.471,
+   -0.5815,
+   -0.0
+  ],
+  "max": [
+   0.5829,
+   0.474,
+   2.1321
+  ],
+  "size": [
+   1.0539,
+   1.0555,
+   2.1321
+  ]
+ },
+ "armatures": [
+  {
+   "name": "enemy_meleeRig",
+   "bone_count": 12,
+   "sample_bones": [
+    "Pelvis",
+    "Spine",
+    "Head",
+    "Head_end",
+    "Arm.L",
+    "Arm.L_end",
+    "Arm.R",
+    "Arm.R_end",
+    "Leg.L",
+    "Leg.L_end",
+    "Leg.R",
+    "Leg.R_end"
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "name": "enemy_meleeRig|enemy_meleeRig|Fire",
+   "frame_start": 1.0,
+   "frame_end": 8.0,
+   "fcurves": 79
+  },
+  {
+   "name": "enemy_meleeRig|enemy_meleeRig|Hit",
+   "frame_start": 1.0,
+   "frame_end": 16.0,
+   "fcurves": 79
+  },
+  {
+   "name": "enemy_meleeRig|enemy_meleeRig|Idle",
+   "frame_start": 1.0,
+   "frame_end": 48.0,
+   "fcurves": 79
+  },
+  {
+   "name": "enemy_meleeRig|enemy_meleeRig|Run",
+   "frame_start": 1.0,
+   "frame_end": 24.0,
+   "fcurves": 79
+  }
+ ],
+ "objects": [
+  {
+   "name": "enemy_assault",
+   "verts": 7988,
+   "polys": 7978,
+   "tris": 15628,
+   "materials": [
+    {
+     "name": "Fabric",
+     "images": []
+    },
+    {
+     "name": "Armor",
+     "images": []
+    },
+    {
+     "name": "Mark",
+     "images": []
+    },
+    {
+     "name": "GunDark",
+     "images": []
+    },
+    {
+     "name": "Sight",
+     "images": []
+    },
+    {
+     "name": "Polymer",
+     "images": []
+    },
+    {
+     "name": "Metal",
+     "images": []
+    },
+    {
+     "name": "Accent",
+     "images": []
+    },
+    {
+     "name": "Steel",
+     "images": []
+    }
+   ],
+   "parent": "enemy_meleeRig"
+  }
+ ],
+ "images": []
+}

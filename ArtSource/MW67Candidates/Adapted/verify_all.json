@@ -1,0 +1,120 @@
+[
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_flame.fbx",
+    "bytes": 4423036,
+    "meshes": 2,
+    "tris": 21224,
+    "materials": [
+      "MW67_FlameRaider",
+      "MW67_WaterInkKnife.001"
+    ],
+    "armatures": 1,
+    "bones": 101,
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_melee_flame_lod1.fbx",
+    "bytes": 3350300,
+    "meshes": 2,
+    "tris": 7717,
+    "materials": [
+      "MW67_FlameRaider",
+      "MW67_WaterInkKnife.001"
+    ],
+    "armatures": 1,
+    "bones": 101,
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_heavy.fbx",
+    "bytes": 4933980,
+    "meshes": 2,
+    "tris": 22123,
+    "materials": [
+      "MW67_HeavyArmor",
+      "MW67_HeavyBody"
+    ],
+    "armatures": 1,
+    "bones": 149,
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_enemy_heavy_lod1.fbx",
+    "bytes": 3528188,
+    "meshes": 2,
+    "tris": 3982,
+    "materials": [
+      "MW67_HeavyArmor",
+      "MW67_HeavyBody"
+    ],
+    "armatures": 1,
+    "bones": 149,
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_breacher.fbx",
+    "bytes": 5361020,
+    "meshes": 4,
+    "tris": 25118,
+    "materials": [
+      "MW67_BreacherFace",
+      "MW67_BreacherLower",
+      "MW67_BreacherOvercoat",
+      "MW67_BreacherUpper"
+    ],
+    "armatures": 1,
+    "bones": 148,
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  },
+  {
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Models\\mw67_boss_breacher_lod1.fbx",
+    "bytes": 4040988,
+    "meshes": 4,
+    "tris": 4256,
+    "materials": [
+      "MW67_BreacherFace",
+      "MW67_BreacherLower",
+      "MW67_BreacherOvercoat",
+      "MW67_BreacherUpper"
+    ],
+    "armatures": 1,
+    "bones": 148,
+    "actions": [
+      "MW67_Rig|MW67_Rig|Fire",
+      "MW67_Rig|MW67_Rig|Hit",
+      "MW67_Rig|MW67_Rig|Idle",
+      "MW67_Rig|MW67_Rig|Run"
+    ],
+    "max_vertex_influences": 4
+  }
+]
