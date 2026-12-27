@@ -1,0 +1,144 @@
+[
+  {
+    "name": "fp_r7",
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Weapons\\exported\\fp_r7.fbx",
+    "vertices": 11205,
+    "triangles": 8468,
+    "size": [
+      0.0845,
+      1.0053,
+      0.2943
+    ],
+    "bounds_min": [
+      -0.044,
+      -0.741,
+      -0.1278
+    ],
+    "bounds_max": [
+      0.0405,
+      0.2643,
+      0.1665
+    ],
+    "materials": [
+      "MW67_MCX",
+      "GunDark",
+      "Gunmetal",
+      "Lens",
+      "Sight",
+      "Accent"
+    ]
+  },
+  {
+    "name": "fp_p9",
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Weapons\\exported\\fp_p9.fbx",
+    "vertices": 3309,
+    "triangles": 3033,
+    "size": [
+      0.043,
+      0.2671,
+      0.159
+    ],
+    "bounds_min": [
+      -0.0215,
+      -0.1595,
+      -0.1125
+    ],
+    "bounds_max": [
+      0.0215,
+      0.1076,
+      0.0465
+    ],
+    "materials": [
+      "MW67_Deagle",
+      "Sight",
+      "Accent",
+      "GunDark"
+    ]
+  },
+  {
+    "name": "fp_s12",
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Weapons\\exported\\fp_s12.fbx",
+    "vertices": 8755,
+    "triangles": 8846,
+    "size": [
+      0.0741,
+      0.9662,
+      0.2551
+    ],
+    "bounds_min": [
+      -0.0393,
+      -0.8429,
+      -0.1096
+    ],
+    "bounds_max": [
+      0.0348,
+      0.1233,
+      0.1455
+    ],
+    "materials": [
+      "MW67_Benelli",
+      "GunDark",
+      "Gunmetal",
+      "Lens",
+      "Sight",
+      "Accent"
+    ]
+  },
+  {
+    "name": "fp_v4",
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Weapons\\exported\\fp_v4.fbx",
+    "vertices": 8504,
+    "triangles": 10445,
+    "size": [
+      0.095,
+      1.1839,
+      0.3018
+    ],
+    "bounds_min": [
+      -0.0475,
+      -0.846,
+      -0.1898
+    ],
+    "bounds_max": [
+      0.0475,
+      0.3379,
+      0.112
+    ],
+    "materials": [
+      "MW67_Uzi",
+      "Gunmetal",
+      "Sight",
+      "Lens",
+      "GunDark"
+    ]
+  },
+  {
+    "name": "fp_awm",
+    "file": "G:\\AI work\\GAME\\BreachProtocolUnity\\ArtSource\\MW67Candidates\\Weapons\\exported\\fp_awm.fbx",
+    "vertices": 13469,
+    "triangles": 12956,
+    "size": [
+      0.262,
+      1.3925,
+      0.406
+    ],
+    "bounds_min": [
+      -0.131,
+      -1.12,
+      -0.193
+    ],
+    "bounds_max": [
+      0.131,
+      0.2725,
+      0.213
+    ],
+    "materials": [
+      "MW67_MCXRecon",
+      "Gunmetal",
+      "GunDark",
+      "Lens",
+      "Polymer",
+      "Accent"
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "name": "MCX",
+    "base": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Art\\Textures\\MW67\\Weapons\\MCX.png",
+    "normal": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Art\\Textures\\MW67\\Weapons\\MCX_Normal.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "mra": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Art\\Textures\\MW67\\Weapons\\MCX_MRA.png"
+  },
+  {
+    "name": "Benelli",
+    "base": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Art\\Textures\\MW67\\Weapons\\Benelli.png",
+    "normal": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Art\\Textures\\MW67\\Weapons\\Benelli_Normal.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "mra": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Art\\Textures\\MW67\\Weapons\\Benelli_MRA.png"
+  },
+  {
+    "name": "Deagle",
+    "base": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Art\\Textures\\MW67\\Weapons\\Deagle.png",
+    "normal": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Art\\Textures\\MW67\\Weapons\\Deagle_Normal.png",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "name": "Uzi",
+    "base": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Art\\Textures\\MW67\\Weapons\\Uzi.png",
+    "normal": "G:\\AI work\\GAME\\BreachProtocolUnity\\Assets\\Resources\\Art\\Textures\\MW67\\Weapons\\Uzi_Normal.png",
+    "size": [
+      1024,
+      1024
+    ]
+  }
+]
