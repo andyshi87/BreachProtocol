@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebf591b2e94f76d4ab848877743e1dd9, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: 
+  inputActions: {fileID: -944628639613478452, guid: 89b2bcf60f50fb340b7eb4aa0b627552, type: 3}
+  weapons:
+  - {fileID: 11400000, guid: 4d9298e3a4647f0449e880b406d2f74c, type: 2}
+  - {fileID: 11400000, guid: 141eff94dacd33140a80fab5f3e59082, type: 2}
+  - {fileID: 11400000, guid: 8cd99254312defa468dbeb36c21f1fc6, type: 2}
+  - {fileID: 11400000, guid: 35f267e0acba52744b3ee363394aea25, type: 2}
+  - {fileID: 11400000, guid: 7c2a0b95247d4a348c80931157356a20, type: 2}
+  heroes:
+  - {fileID: 11400000, guid: cadca311b957f984f99e8c0e21c85027, type: 2}
+  - {fileID: 11400000, guid: 4f18d82dee97b074695208727aa718c3, type: 2}
+  - {fileID: 11400000, guid: a74697ca77ea37440a8b6fc324d9d251, type: 2}
+  - {fileID: 11400000, guid: 2d791910f8835ea4abfd78760a1a16f2, type: 2}
+  enemies:
+  - {fileID: 11400000, guid: 82520060b56e17b46b7ce7de8bc515c4, type: 2}
+  - {fileID: 11400000, guid: e035440504947444abee39d73c07a4ea, type: 2}
+  - {fileID: 11400000, guid: 65de2fd153953a8468b1e95c670d4c83, type: 2}
+  - {fileID: 11400000, guid: 3d9bf677b2f9ec54f8997ec0fed29d56, type: 2}
+  - {fileID: 11400000, guid: fb713989be1455f4980304e34aec46e3, type: 2}
+  - {fileID: 11400000, guid: a338c5da632e1804a89af46451401f78, type: 2}
+  - {fileID: 11400000, guid: d447d77e5b79d7b4f80c0a133955e0a7, type: 2}
+  waves:
+  - {fileID: 11400000, guid: 76b4c2899c992ef48b4b691c69ddd4ac, type: 2}
+  - {fileID: 11400000, guid: f5275d5c2e4cbdf4fa1db1971f257a10, type: 2}
+  - {fileID: 11400000, guid: cf3c4e58df8d2894cbdc5f49659c0324, type: 2}
+  - {fileID: 11400000, guid: 63b5c25255eb3ba4c903f76e242a2a7b, type: 2}
+  - {fileID: 11400000, guid: 5c7d4249a26295844a9f4b21c81a7b7d, type: 2}
+  campaign: {fileID: 11400000, guid: 1109422edee1f804e8db9cb996604e87, type: 2}
